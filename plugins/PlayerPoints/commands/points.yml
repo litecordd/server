@@ -1,0 +1,67 @@
+enabled: true
+name: points
+aliases:
+  - p
+priority: false
+subcommands:
+  giveall:
+    name: giveall
+    aliases: []
+  give:
+    name: give
+    aliases: []
+  look:
+    name: look
+    aliases: []
+  reload:
+    name: reload
+    aliases: []
+  reset:
+    name: reset
+    aliases: []
+  take:
+    name: take
+    aliases: []
+  account:
+    name: account
+    aliases: []
+    subcommands:
+      create:
+        name: create
+        aliases: []
+      delete:
+        name: delete
+        aliases: []
+  broadcast:
+    name: broadcast
+    aliases: []
+  convert:
+    name: convert
+    aliases: []
+  export:
+    name: export
+    aliases: []
+  help:
+    name: help
+    aliases: []
+  import:
+    name: import
+    aliases: []
+  importlegacy:
+    name: importlegacy
+    aliases: []
+  lead:
+    name: lead
+    aliases: []
+  me:
+    name: me
+    aliases: []
+  pay:
+    name: pay
+    aliases: []
+  set:
+    name: set
+    aliases: []
+  version:
+    name: version
+    aliases: []

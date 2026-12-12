@@ -1,0 +1,45 @@
+voice:
+ register: true
+ command: /voice 
+ type: RUN_CONSOLE 
+ runcmd:
+ - 'tellraw $player {"text":"§6NeiroDev §7» §fСкачать голосовой чат можно тут:"}' 
+ - 'tellraw $player {"text":"§6NeiroDev §7» ","extra":[{"text":"§b§nforge 1.16.5","hoverEvent":{"action":"show_text","value":"§bКликни"},"clickEvent":  {"action":"open_url","value":"https://modrinth.com/plugin/simple-voice-chat"}},{"text":" §f|§f"},{"text":"§b §nfabric 1.16.5","hoverEvent":{"action":"show_text","value":"§bКликни"},"clickEvent":{"action":"open_url","value":"https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat"}}]}' 
+ - 'tellraw $player {"text":"§6NeiroDev §7» &fДругие версии можно найти ","extra":[{"text":"§b§nтут","hoverEvent": {"action":"show_text","value":"§bКликни"},"clickEvent":{"action":"open_url","value":"https://modrinth.com/plugin/simple-voice-chat"}}]}' 
+ permission-required: false
+link:
+  command: /link
+  type: RUN_CONSOLE
+  register: true
+  runcmd:
+  - "$text$&6NeiroDev &7» &fПолучить код можно"
+  - "$text$&6NeiroDev &7» &fОфициальных ботах проекта:"
+  - 'tellraw $player {"text":"§6NeiroDev §7» §eTelegram: ","extra":[{"text":"§b§nhttps://t.me/NeiroDevst","hoverEvent":{"action":"show_text","value":"§6Кликни"},"clickEvent":  {"action":"open_url","value":"https://t.me/NeiroDevs"}}]}' 
+  - 'tellraw $player {"text":"§6NeiroDev §7» §eВконтакте: ","extra":[{"text":"§b§nhttps://dsc.gg/NeiroDev","hoverEvent": {"action":"show_text","value":"§6Кликни"},"clickEvent":{"action":"open_url","value":"https://dsc.gg/NeiroDev"}}]}' 
+ad:
+  command: /ad
+  type: RUN_COMMAND
+  runcmd: 
+  - '/warp ad'
+  permission-required: false
+  register: true
+end:
+  command: /end
+  type: RUN_COMMAND
+  runcmd: 
+  - '/warp end'
+  permission-required: false
+  register: true
+bungeecord_example:
+  command: /hub
+  register: true
+  aliases:
+  - /lobby
+  - /lobi
+  - /loby
+  - /дщиин
+  - /рги
+  - /хаб
+  type: BUNGEE_TP
+  server_name: lobby
+  permission-required: false

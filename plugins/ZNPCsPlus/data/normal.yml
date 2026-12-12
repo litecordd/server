@@ -1,0 +1,26 @@
+id: normal
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: 7cb45a0c-b359-4c59-8a02-6f839a504edd
+world: world_spawn
+location:
+  x: -1.5
+  y: 69.0
+  z: -40.5
+  yaw: 359.3877
+  pitch: 0.21325633
+type: player
+properties:
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTcyNjMyNzA1MDIwNywKICAicHJvZmlsZUlkIiA6ICI0NDAzZGM1NDc1YmM0YjE1YTU0OGNmZGE2YjBlYjdkOSIsCiAgInByb2ZpbGVOYW1lIiA6ICI4Qml0czFCeXRlIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzhhMWRmNDE4MTliMzdiMGU2NWE2ZDQzMDY0MjIwOTU4NTAwOWIwZDEwMDIyMmFlZjg4MGQ0ZjYzYjI4NjBmYzUiCiAgICB9CiAgfQp9;szoobgJBG7zqJYPEhXSOADvGTZ8uJpn4EybCPgPlvO9CjTU+0MIMHWUYEIA1IP7L+LFizbYq3xBgrIR0YbHJuaE9HZEMuQNTc0QsPkLY2nYjkhtDKZgWQLr4lY9vvxFC5H7QHOZ9ug9oKYVSDcJfOGaLFxPUIXjb8ZZ/nC8kUXKeZ08T/kU5ma8RMSCWupmHs3WG+kNO42eGngVhs8vtOFglmbQwhf8qUcWWkVt4w8GKmSxe5V7hjcnR+YD3uW1Q14j6k2Ck+mDBg7e+cEPYHVY9fWgxqHCwK/Kj02hasEarQMfBiwzsCOfKKv3Y6k/Lpf76eCJ1Hur9fdHtU+/70ifs5b4BNtXWR2MveZq4i95TlnVWuxua4bwSWVbTZLH2Dkv/zDessWhj7YmD5ezAtEDXt+cztMgHq968DDeTVhyXlBN2DZpbs/NIeh06BtMuP4UWf0zTKLTZ15bUlZFpQGFHZNaTfBJomp5rvJ5G/gYbDfmt5tkHmfPLTvohHazxenal2vV2Ev8E0POeiepWWdKT3efk/cyGNq6ugUCm0PgFlvc76HAE3s81WtHtFWjO33auBUonkjk8VerjE6cgxb1SzMxSDosJlnOFfeG+hZx5y4xy/p7hytCUxYi4uArroLX7tgFIX5dLDgg+rSTjpUpFeUYQ157HY42YWk13bSg=;
+  skin_hat: 'true'
+  skin_right_leg: 'true'
+  skin_jacket: 'true'
+  skin_left_sleeve: 'true'
+  skin_left_leg: 'true'
+  skin_cape: 'true'
+  skin_right_sleeve: 'true'
+hologram:
+  lines: []
+actions:
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;cXVlc3Qy;0;RIGHT_CLICK;0

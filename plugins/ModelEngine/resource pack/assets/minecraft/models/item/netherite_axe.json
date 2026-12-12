@@ -1,0 +1,1 @@
+{"parent":"minecraft:item/handheld","textures":{"layer0":"minecraft:item/netherite_axe"},"overrides":[{"predicate":{"custom_model_data":100},"model":"NeiroDev:item/scythe"},{"predicate":{"custom_model_data":101},"model":"NeiroDev:item/lollypop"}]}

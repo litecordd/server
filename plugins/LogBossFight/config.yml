@@ -1,0 +1,156 @@
+auto-event:
+  - '17:00'
+  - '10:30'
+
+location:
+  join:
+    world: bossfight
+    x: 69.370
+    y: 45.0
+    z: -160.470
+  leave:
+    world: spawn
+    x: -0.500
+    y: 62
+    z: -0.500
+
+boss:
+  type-boss: HUSK
+  world: boss
+  command: mm mobs spawn Nightharrow_Wendigo 1 bossfight,55.250,36,-183.498
+
+reward-count: 20
+
+reward-drop-zone:
+  world: boss
+  center:
+    x: 55.250
+    z: 36
+  radius: 20
+  min-y: 5
+  max-y: 25
+
+bossbars:
+  starting:
+    title: '&6&lБитва с Боссом &8| &bНабор игроков &8(&6%count%&7/&6%max_player%&8) &7/boss join &c(Осталось &4%time% &cсек)'
+    color: WHITE
+    type: SEGMENTED_10
+  fighting_bar:
+    name: "&6&lБитва с Боссом &8| &cОдолейте босса"
+    color: WHITE
+    type: SEGMENTED_10
+  boss_killed:
+    title: '&6&lБитва с Боссом &8| &eБосс убит'
+    color: WHITE
+    type: SEGMENTED_10
+
+# Настройки сообщений от босса
+boss_messages:
+  enabled: true  # true - включить сообщения, false - отключить
+  messages:
+    - '&4Опустошитель Снов &8» &cСкоро вы все умрете....'
+    - '&4Опустошитель Снов &8» &cВы познаете мою силу!'
+    - '&4Опустошитель Снов &8» &cВаши души принадлежат мне!'
+    - '&4Опустошитель Снов &8» &cНикто не покинет это место живым!'
+    - '&4Опустошитель Снов &8» &cЯ вижу ваш страх...'
+    - '&4Опустошитель Снов &8» &cВы лишь жалкие смертные!'
+    - '&4Опустошитель Снов &8» &cМоя мощь безгранична!'
+    - '&4Опустошитель Снов &8» &cПришло время вашей погибели!'
+
+messages:
+  start:
+    enable: true
+    text:
+      - '&6Ивент битва с боссом начался'
+      - '&cУбейте босса!'
+      - '&cВернись выжившим'
+  no_perm:
+    enabled: true
+    text: '&6Битва с Боссом &8» &cУ вас нету прав'
+  aly_joined:
+    enabled: true
+    text: '&6Битва с Боссом &8» &cВы уже на ивенте!'
+  no_reward:
+    enabled: true
+    text: '&6Битва с Боссом &8» &cВы не получили награду так как умерли на ивенте'
+  allow_start:
+    enabled: true
+    text: '&6Битва с Боссом &8» &cВы не можете зайти на ивент так как ивент уже начался'
+  max_player:
+    enabled: true
+    text: '&6Битва с Боссом &8» &cИгроков максимум на ивенте!'
+  no_event_started:
+    enabled: true
+    text: '&6Битва с Боссом &8» &cДождитесь начала ивента!'
+  yes_reward:
+    enabled: true
+    text:
+      - '&6Битва с боссом &8» &eБитва с боссом завершена!'
+      - '&6Битва с боссом &8» &fВаша награда:'
+      - '&6Битва с боссом &8» &6100.000 &7игровой валюты'
+  no_items_to_join:
+    enabled: true
+    text: '&6Битва с боссом &8» &cДля входа на арену у вас должен быть минимум &bАлмазный сет&c!'
+  boss_fight_start:
+    enabled: true
+    text: '&6Битва с Боссом &8» &cЭтап битвы начался!'
+  boss_killed:
+    enabled: true
+    text: '&6Битва с Боссом &8» &cБосс убит!'
+  min_player:
+    enabled: true
+    text: '&6Битва с Боссом &8» &cНедостаточно игроков для начала битвы!'
+  admin_no_permission:
+    enabled: true
+    text: '&cУ вас нет прав!'
+  admin_help:
+    enabled: true
+    text: '&6Помощь: /logbossfight admin <start|stop|schedule|reload|edit>'
+  admin_event_started:
+    enabled: true
+    text: '&aИвент запущен!'
+  admin_event_stopped:
+    enabled: true
+    text: '&aИвент остановлен'
+  admin_invalid_argument:
+    enabled: true
+    text: '&cУкажите верный аргумент!'
+  admin_player_only:
+    enabled: true
+    text: '&cЭту команду может использовать только игрок!'
+  admin_reward_editor_title:
+    enabled: true
+    text: 'Редактор наград босса'
+  admin_schedule_time_format:
+    enabled: true
+    text: '&e- %time% МСК'
+  fly_disabled:
+    enabled: true
+    text: '&6Битва с Боссом &8» &cВы не можете использовать полет на ивенте!'
+  teleport_blocked:
+    enabled: true
+    text: '&cТелепортация запрещена во время битвы с боссом!'
+  command_blocked:
+    enabled: true
+    text: '&cКоманды запрещены во время ивента!'
+  join_location_not_set:
+    enabled: true
+    text: '&cЛокация для входа не настроена!'
+
+settings:
+  command_block: true
+  fly_disable: true
+  clear-inventory-on-death: false
+  block-teleport-during-event: true
+  timers:
+    player-join: 20
+    stop-event: 10
+  max_player: 140
+  min_player: 1
+  need-armor: true
+  fly_text:
+    - '&6Битва с Боссом &8» &cПолет отключен во время ивента!'
+    - '&6Битва с Боссом &8» &eДля безопасности битвы полет запрещен!'
+
+console:
+  - eco give %player% 100000

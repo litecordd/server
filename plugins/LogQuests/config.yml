@@ -1,0 +1,131 @@
+
+
+database:
+  type: "sqlite"
+  sqlite:
+    file: "quest.db"
+
+settings:
+  level: 8
+
+  customcraft:
+    limit:
+      enabled: true
+      period: "1d"
+
+  quest_conditions:
+    distance_kill:
+      min_distance: 20
+  
+  status:
+    completed: "&aВыполнено"
+    not_completed: "&cНе выполнено"
+  
+  menu:
+    names:
+      1: "§fꈁꀃ&r"
+      2: "§fꈁꀃ&r&r"
+      3: "§fꈁꀃ&r&r&r"
+      4: "§fꈁꀃ&r&r&r&r"
+      5: "§fꈁꀃ&r&r&r&r&r"
+      6: "§fꈁꀃ&r&r&r&r&r&r"
+      7: "§fꈁꀃ&r&r&r&r&r&r&r"
+      8: "§fꈁꀃ&r&r&r&r&r&r&r&r"
+    
+    quests_settings:
+      quests: "0-44"
+      rewards: "8,17,26,35,44"
+    
+    barrier:
+      material: "BARRIER"
+      name: "&c&lНЕДОСТУПНО"
+      lore:
+        - "&cДля начала выполните"
+        - "&cпредыдущие задания"
+    
+    rewards_title:
+      name: "&b&lНаграда"
+      lore: "%rewards_status%"
+      status:
+        completed: "&aНажмите, чтобы забрать свой приз"
+        need_to_go: "&cПройдите этап, чтобы получить награду"
+        passed: "&aВы уже получили награду!"
+      reward_item_konec:
+        1: "PINK_SHULKER_BOX"
+        2: "LIME_SHULKER_BOX"
+        3: "YELLOW_SHULKER_BOX"
+        4: "LIGHT_BLUE_SHULKER_BOX"
+        5: "PURPLE_SHULKER_BOX"
+
+messages:
+  skipquest:
+    skipped:
+      - "&6&l┎"
+      - "&6&l┃ &6&lЗАДАНИЕ ВЫПОЛНЕНО"
+      - "&6&l┃ &fСледующее задание "
+      - "&6&l┃ &fразблокировано."
+      - "&6&l┖"
+    skip_error: "&6Квесты &7» &cВы исчерпали лимит пропусков!"
+    no_subscription: "&6Квесты &7» &cУ вас нет подписки &6RW+"
+    next_quest_skip_error: "&6Квесты &7» &cВы не можете пропустить квест до которого не дошли!"
+
+  quests:
+    completed:
+      - "&6&l┎"
+      - "&6&l┃ &6&lЗАДАНИЕ ВЫПОЛНЕНО"
+      - "&6&l┃ &fСледующее задание "
+      - "&6&l┃ &fразблокировано."
+      - "&6&l┖"
+    passed: "&6Квесты &7» &cВы уже прошли данный квест!"
+
+  rewards:
+    completed: "&6Джамшут &7» &aВаша награда была выдана. Спасибо за прохождение этапа."
+    need_to_go: "&6Джамшут &7» &cВыполните этап, чтобы получить награду"
+    passed: "&6Джамшут &7» &cВы уже получили эту награду!"
+    no_item_in_hand: "&6Награды &7» &cУ вас в руке ничего нет!"
+  
+  quests_menu:
+    error: "&6Квесты &7» &cТы еще не готов к этим квестам."
+  
+  admins:
+    help:
+      - ""
+      - "&6/quest admin help &7- Вывод использования всех команд"
+      - "&6/quest admin reward add <уровень> command <линия> <команда> &7- Добавить команду"
+      - "&7Пример: &6/quest admin reward add 1 command 1 cases give %player% jamshut"
+      - "&6/quest admin reward remove <уровень> <линия> &7- Удалить награду"
+      - "&6/quest admin reset all_quests &7- Сбросить все квесты и обновить их"
+      - "&6/quest admin reset all_rewards &7- Сбросить все награды"
+      - "&6/quest admin skip all_quests 1,2,3 &7- Скипнуть квест конкретного уровня"
+      - "&6/quest admin shop resetdb &7- Сбросить лимиты покупок магазина"
+      - ""
+    no_perms: "&6Квесты &7» &cУ вас нет прав!"
+    reseted_all_quests: "&6Квесты &7» &fКвесты обновлены."
+    reseted_all_rewards: "&6Квесты &7» &fВсе награды удалены."
+    reward_added: "&6Квесты &7» &fНаграда добавлена."
+    reward_removed: "&6Квесты &7» &fНаграда удалена."
+    shop_resetdb: "&6Квесты &7» &fБаза данных магазина сброшена."
+    shop_usage: "&6Квесты &7» &f/quest admin shop resetdb"
+  
+  commands:
+    quest_usage:
+      - "&6Квесты &7» &cИспользуйте: &b/quest <type>"
+      - "&7Доступно: &beasy, medium, hard, fish, mine, wood, farm, alch"
+    unknown_chain: "&6Квесты &7» &cНеизвестная цепочка: <%chain%>"
+    only_player: "&6Квесты &7» &cЭта команда доступна только игроку."
+    invalid_command: "&6Квесты &7» &f/skipquest <type> <номер>"
+    usage_skipquest: "&6Квесты &7» &f/skipquest <type> <номер>"
+    invalid_quest_number: "&6Квесты &7» &cНеверный номер квеста!"
+    quest_not_found: "&6Квесты &7» &fКвест с таким номером не найден!"
+    help_quest_add: "&6Квесты &7» &f/quest admin reward add <уровень> command <линия> <команда>"
+    help_quest_add_command: "&6Квесты &7» &f/quest admin reward add <уровень> command <линия> <команда>"
+    quest_remove: "&6Квесты &7» &f/quest admin reward remove <уровень> <линия>"
+    quest_reward: "&6Квесты &7» &f/quest admin reward add или remove ..."
+    quest_reset: "&6Квесты &7» &f/quest admin reset all_quests или all_rewards"
+    unkown_number: "&6Квесты &7» &fВы указали неверный материал"
+    take_item_in_hand: "&6Квесты &7» &fВозьмите предмет в руку!"
+    skip_all_usage: "&6Квесты &7» &f/quest admin skip all_quests 1,2,3"
+    skip_all_success: "&6Квесты &7» &fВы пропустили все квесты уровня %level%."
+    skip_all_unknown_level: "&6Квесты &7» &fНеизвестный уровень квеста!"
+    skip_all_quests_ready: "&6Квесты &7» &cВы уже пропустили этот уровень квестов!"
+

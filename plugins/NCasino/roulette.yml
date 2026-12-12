@@ -1,0 +1,1815 @@
+roulettes:
+  roulette_1:
+    bet: 1000
+    jackpot: 1070000
+    jackpotBanner:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 8
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vh
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vhr
+        - ==: Pattern
+          color: GREEN
+          pattern: cbo
+        - ==: Pattern
+          color: GREEN
+          pattern: bs
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: mr
+        - ==: Pattern
+          color: GREEN
+          pattern: ts
+    defaultBanners:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vh
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vhr
+        - ==: Pattern
+          color: GREEN
+          pattern: cbo
+        - ==: Pattern
+          color: GREEN
+          pattern: bs
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: mr
+        - ==: Pattern
+          color: GREEN
+          pattern: ts
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: WHITE
+          pattern: vh
+        - ==: Pattern
+          color: WHITE
+          pattern: vhr
+        - ==: Pattern
+          color: LIME
+          pattern: flo
+        - ==: Pattern
+          color: WHITE
+          pattern: hhb
+        - ==: Pattern
+          color: WHITE
+          pattern: cre
+        - ==: Pattern
+          color: RED
+          pattern: mc
+        - ==: Pattern
+          color: RED
+          pattern: mc
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: RED
+          pattern: vh
+        - ==: Pattern
+          color: RED
+          pattern: vhr
+        - ==: Pattern
+          color: GREEN
+          pattern: moj
+        - ==: Pattern
+          color: RED
+          pattern: hhb
+        - ==: Pattern
+          color: YELLOW
+          pattern: mc
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: PURPLE
+          pattern: vh
+        - ==: Pattern
+          color: PURPLE
+          pattern: vhr
+        - ==: Pattern
+          color: LIME
+          pattern: mc
+        - ==: Pattern
+          color: BROWN
+          pattern: tt
+        - ==: Pattern
+          color: PURPLE
+          pattern: ts
+        - ==: Pattern
+          color: PURPLE
+          pattern: moj
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vh
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vhr
+        - ==: Pattern
+          color: YELLOW
+          pattern: mc
+    location:
+      ==: org.bukkit.Location
+      world: world_spawn
+      x: 158.0
+      y: 66.0
+      z: 5.0
+      pitch: 0.0
+      yaw: 0.0
+    bannerLocations:
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 158.0
+      y: 67.0
+      z: 6.0
+      pitch: 0.0
+      yaw: 0.0
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 158.0
+      y: 67.0
+      z: 5.0
+      pitch: 0.0
+      yaw: 0.0
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 158.0
+      y: 67.0
+      z: 4.0
+      pitch: 0.0
+      yaw: 0.0
+  roulette_2:
+    bet: 1000
+    jackpot: 1001000
+    jackpotBanner:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 2
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vh
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vhr
+        - ==: Pattern
+          color: GREEN
+          pattern: cbo
+        - ==: Pattern
+          color: GREEN
+          pattern: bs
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: mr
+        - ==: Pattern
+          color: GREEN
+          pattern: ts
+    defaultBanners:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 8
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vh
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vhr
+        - ==: Pattern
+          color: YELLOW
+          pattern: mc
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 8
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: PURPLE
+          pattern: vh
+        - ==: Pattern
+          color: PURPLE
+          pattern: vhr
+        - ==: Pattern
+          color: LIME
+          pattern: mc
+        - ==: Pattern
+          color: BROWN
+          pattern: tt
+        - ==: Pattern
+          color: PURPLE
+          pattern: ts
+        - ==: Pattern
+          color: PURPLE
+          pattern: moj
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 8
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: RED
+          pattern: vh
+        - ==: Pattern
+          color: RED
+          pattern: vhr
+        - ==: Pattern
+          color: GREEN
+          pattern: moj
+        - ==: Pattern
+          color: RED
+          pattern: hhb
+        - ==: Pattern
+          color: YELLOW
+          pattern: mc
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 8
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: WHITE
+          pattern: vh
+        - ==: Pattern
+          color: WHITE
+          pattern: vhr
+        - ==: Pattern
+          color: LIME
+          pattern: flo
+        - ==: Pattern
+          color: WHITE
+          pattern: hhb
+        - ==: Pattern
+          color: WHITE
+          pattern: cre
+        - ==: Pattern
+          color: RED
+          pattern: mc
+        - ==: Pattern
+          color: RED
+          pattern: mc
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 4
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vh
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vhr
+        - ==: Pattern
+          color: GREEN
+          pattern: cbo
+        - ==: Pattern
+          color: GREEN
+          pattern: bs
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: mr
+        - ==: Pattern
+          color: GREEN
+          pattern: ts
+    location:
+      ==: org.bukkit.Location
+      world: world_spawn
+      x: 158.0
+      y: 66.0
+      z: 9.0
+      pitch: 0.0
+      yaw: 0.0
+    bannerLocations:
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 158.0
+      y: 67.0
+      z: 10.0
+      pitch: 0.0
+      yaw: 0.0
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 158.0
+      y: 67.0
+      z: 9.0
+      pitch: 0.0
+      yaw: 0.0
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 158.0
+      y: 67.0
+      z: 8.0
+      pitch: 0.0
+      yaw: 0.0
+  roulette_3:
+    bet: 1000
+    jackpot: 1013000
+    jackpotBanner:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 4
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: PURPLE
+          pattern: vh
+        - ==: Pattern
+          color: PURPLE
+          pattern: vhr
+        - ==: Pattern
+          color: LIME
+          pattern: mc
+        - ==: Pattern
+          color: BROWN
+          pattern: tt
+        - ==: Pattern
+          color: PURPLE
+          pattern: ts
+        - ==: Pattern
+          color: PURPLE
+          pattern: moj
+    defaultBanners:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: RED
+          pattern: vh
+        - ==: Pattern
+          color: RED
+          pattern: vhr
+        - ==: Pattern
+          color: GREEN
+          pattern: moj
+        - ==: Pattern
+          color: RED
+          pattern: hhb
+        - ==: Pattern
+          color: YELLOW
+          pattern: mc
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: WHITE
+          pattern: vh
+        - ==: Pattern
+          color: WHITE
+          pattern: vhr
+        - ==: Pattern
+          color: LIME
+          pattern: flo
+        - ==: Pattern
+          color: WHITE
+          pattern: hhb
+        - ==: Pattern
+          color: WHITE
+          pattern: cre
+        - ==: Pattern
+          color: RED
+          pattern: mc
+        - ==: Pattern
+          color: RED
+          pattern: mc
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vh
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vhr
+        - ==: Pattern
+          color: YELLOW
+          pattern: mc
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: PURPLE
+          pattern: vh
+        - ==: Pattern
+          color: PURPLE
+          pattern: vhr
+        - ==: Pattern
+          color: LIME
+          pattern: mc
+        - ==: Pattern
+          color: BROWN
+          pattern: tt
+        - ==: Pattern
+          color: PURPLE
+          pattern: ts
+        - ==: Pattern
+          color: PURPLE
+          pattern: moj
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vh
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vhr
+        - ==: Pattern
+          color: GREEN
+          pattern: cbo
+        - ==: Pattern
+          color: GREEN
+          pattern: bs
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: mr
+        - ==: Pattern
+          color: GREEN
+          pattern: ts
+    location:
+      ==: org.bukkit.Location
+      world: world_spawn
+      x: 172.0
+      y: 66.0
+      z: 9.0
+      pitch: 0.0
+      yaw: 0.0
+    bannerLocations:
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 172.0
+      y: 67.0
+      z: 10.0
+      pitch: 0.0
+      yaw: 0.0
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 172.0
+      y: 67.0
+      z: 9.0
+      pitch: 0.0
+      yaw: 0.0
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 172.0
+      y: 67.0
+      z: 8.0
+      pitch: 0.0
+      yaw: 0.0
+  roulette_4:
+    bet: 1000
+    jackpot: 1180000
+    jackpotBanner:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: RED
+          pattern: vh
+        - ==: Pattern
+          color: RED
+          pattern: vhr
+        - ==: Pattern
+          color: GREEN
+          pattern: moj
+        - ==: Pattern
+          color: RED
+          pattern: hhb
+        - ==: Pattern
+          color: YELLOW
+          pattern: mc
+    defaultBanners:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vh
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vhr
+        - ==: Pattern
+          color: GREEN
+          pattern: cbo
+        - ==: Pattern
+          color: GREEN
+          pattern: bs
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: mr
+        - ==: Pattern
+          color: GREEN
+          pattern: ts
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: WHITE
+          pattern: vh
+        - ==: Pattern
+          color: WHITE
+          pattern: vhr
+        - ==: Pattern
+          color: LIME
+          pattern: flo
+        - ==: Pattern
+          color: WHITE
+          pattern: hhb
+        - ==: Pattern
+          color: WHITE
+          pattern: cre
+        - ==: Pattern
+          color: RED
+          pattern: mc
+        - ==: Pattern
+          color: RED
+          pattern: mc
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: RED
+          pattern: vh
+        - ==: Pattern
+          color: RED
+          pattern: vhr
+        - ==: Pattern
+          color: GREEN
+          pattern: moj
+        - ==: Pattern
+          color: RED
+          pattern: hhb
+        - ==: Pattern
+          color: YELLOW
+          pattern: mc
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vh
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vhr
+        - ==: Pattern
+          color: YELLOW
+          pattern: mc
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: PURPLE
+          pattern: vh
+        - ==: Pattern
+          color: PURPLE
+          pattern: vhr
+        - ==: Pattern
+          color: LIME
+          pattern: mc
+        - ==: Pattern
+          color: BROWN
+          pattern: tt
+        - ==: Pattern
+          color: PURPLE
+          pattern: ts
+        - ==: Pattern
+          color: PURPLE
+          pattern: moj
+    location:
+      ==: org.bukkit.Location
+      world: world_spawn
+      x: 172.0
+      y: 66.0
+      z: 5.0
+      pitch: 0.0
+      yaw: 0.0
+    bannerLocations:
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 172.0
+      y: 67.0
+      z: 6.0
+      pitch: 0.0
+      yaw: 0.0
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 172.0
+      y: 67.0
+      z: 5.0
+      pitch: 0.0
+      yaw: 0.0
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 172.0
+      y: 67.0
+      z: 4.0
+      pitch: 0.0
+      yaw: 0.0
+  roulette_5:
+    bet: 1000
+    jackpot: 1019000
+    jackpotBanner:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: PURPLE
+          pattern: vh
+        - ==: Pattern
+          color: PURPLE
+          pattern: vhr
+        - ==: Pattern
+          color: LIME
+          pattern: mc
+        - ==: Pattern
+          color: BROWN
+          pattern: tt
+        - ==: Pattern
+          color: PURPLE
+          pattern: ts
+        - ==: Pattern
+          color: PURPLE
+          pattern: moj
+    defaultBanners:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vh
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vhr
+        - ==: Pattern
+          color: GREEN
+          pattern: cbo
+        - ==: Pattern
+          color: GREEN
+          pattern: bs
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: mr
+        - ==: Pattern
+          color: GREEN
+          pattern: ts
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: WHITE
+          pattern: vh
+        - ==: Pattern
+          color: WHITE
+          pattern: vhr
+        - ==: Pattern
+          color: LIME
+          pattern: flo
+        - ==: Pattern
+          color: WHITE
+          pattern: hhb
+        - ==: Pattern
+          color: WHITE
+          pattern: cre
+        - ==: Pattern
+          color: RED
+          pattern: mc
+        - ==: Pattern
+          color: RED
+          pattern: mc
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: PURPLE
+          pattern: vh
+        - ==: Pattern
+          color: PURPLE
+          pattern: vhr
+        - ==: Pattern
+          color: LIME
+          pattern: mc
+        - ==: Pattern
+          color: BROWN
+          pattern: tt
+        - ==: Pattern
+          color: PURPLE
+          pattern: ts
+        - ==: Pattern
+          color: PURPLE
+          pattern: moj
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vh
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vhr
+        - ==: Pattern
+          color: YELLOW
+          pattern: mc
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: RED
+          pattern: vh
+        - ==: Pattern
+          color: RED
+          pattern: vhr
+        - ==: Pattern
+          color: GREEN
+          pattern: moj
+        - ==: Pattern
+          color: RED
+          pattern: hhb
+        - ==: Pattern
+          color: YELLOW
+          pattern: mc
+    location:
+      ==: org.bukkit.Location
+      world: world_spawn
+      x: 158.0
+      y: 66.0
+      z: -5.0
+      pitch: 0.0
+      yaw: 0.0
+    bannerLocations:
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 158.0
+      y: 67.0
+      z: -6.0
+      pitch: 0.0
+      yaw: 0.0
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 158.0
+      y: 67.0
+      z: -5.0
+      pitch: 0.0
+      yaw: 0.0
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 158.0
+      y: 67.0
+      z: -4.0
+      pitch: 0.0
+      yaw: 0.0
+  roulette_6:
+    bet: 1000
+    jackpot: 1012000
+    jackpotBanner:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: WHITE
+          pattern: vh
+        - ==: Pattern
+          color: WHITE
+          pattern: vhr
+        - ==: Pattern
+          color: LIME
+          pattern: flo
+        - ==: Pattern
+          color: WHITE
+          pattern: hhb
+        - ==: Pattern
+          color: WHITE
+          pattern: cre
+        - ==: Pattern
+          color: RED
+          pattern: mc
+        - ==: Pattern
+          color: RED
+          pattern: mc
+    defaultBanners:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vh
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vhr
+        - ==: Pattern
+          color: GREEN
+          pattern: cbo
+        - ==: Pattern
+          color: GREEN
+          pattern: bs
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: mr
+        - ==: Pattern
+          color: GREEN
+          pattern: ts
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: RED
+          pattern: vh
+        - ==: Pattern
+          color: RED
+          pattern: vhr
+        - ==: Pattern
+          color: GREEN
+          pattern: moj
+        - ==: Pattern
+          color: RED
+          pattern: hhb
+        - ==: Pattern
+          color: YELLOW
+          pattern: mc
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: WHITE
+          pattern: vh
+        - ==: Pattern
+          color: WHITE
+          pattern: vhr
+        - ==: Pattern
+          color: LIME
+          pattern: flo
+        - ==: Pattern
+          color: WHITE
+          pattern: hhb
+        - ==: Pattern
+          color: WHITE
+          pattern: cre
+        - ==: Pattern
+          color: RED
+          pattern: mc
+        - ==: Pattern
+          color: RED
+          pattern: mc
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: PURPLE
+          pattern: vh
+        - ==: Pattern
+          color: PURPLE
+          pattern: vhr
+        - ==: Pattern
+          color: LIME
+          pattern: mc
+        - ==: Pattern
+          color: BROWN
+          pattern: tt
+        - ==: Pattern
+          color: PURPLE
+          pattern: ts
+        - ==: Pattern
+          color: PURPLE
+          pattern: moj
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vh
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vhr
+        - ==: Pattern
+          color: YELLOW
+          pattern: mc
+    location:
+      ==: org.bukkit.Location
+      world: world_spawn
+      x: 158.0
+      y: 66.0
+      z: -9.0
+      pitch: 0.0
+      yaw: 0.0
+    bannerLocations:
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 158.0
+      y: 67.0
+      z: -10.0
+      pitch: 0.0
+      yaw: 0.0
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 158.0
+      y: 67.0
+      z: -9.0
+      pitch: 0.0
+      yaw: 0.0
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 158.0
+      y: 67.0
+      z: -8.0
+      pitch: 0.0
+      yaw: 0.0
+  roulette_7:
+    bet: 1000
+    jackpot: 1001000
+    jackpotBanner:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vh
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vhr
+        - ==: Pattern
+          color: YELLOW
+          pattern: mc
+    defaultBanners:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vh
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vhr
+        - ==: Pattern
+          color: GREEN
+          pattern: cbo
+        - ==: Pattern
+          color: GREEN
+          pattern: bs
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: mr
+        - ==: Pattern
+          color: GREEN
+          pattern: ts
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: PURPLE
+          pattern: vh
+        - ==: Pattern
+          color: PURPLE
+          pattern: vhr
+        - ==: Pattern
+          color: LIME
+          pattern: mc
+        - ==: Pattern
+          color: BROWN
+          pattern: tt
+        - ==: Pattern
+          color: PURPLE
+          pattern: ts
+        - ==: Pattern
+          color: PURPLE
+          pattern: moj
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: RED
+          pattern: vh
+        - ==: Pattern
+          color: RED
+          pattern: vhr
+        - ==: Pattern
+          color: GREEN
+          pattern: moj
+        - ==: Pattern
+          color: RED
+          pattern: hhb
+        - ==: Pattern
+          color: YELLOW
+          pattern: mc
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vh
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vhr
+        - ==: Pattern
+          color: YELLOW
+          pattern: mc
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: WHITE
+          pattern: vh
+        - ==: Pattern
+          color: WHITE
+          pattern: vhr
+        - ==: Pattern
+          color: LIME
+          pattern: flo
+        - ==: Pattern
+          color: WHITE
+          pattern: hhb
+        - ==: Pattern
+          color: WHITE
+          pattern: cre
+        - ==: Pattern
+          color: RED
+          pattern: mc
+        - ==: Pattern
+          color: RED
+          pattern: mc
+    location:
+      ==: org.bukkit.Location
+      world: world_spawn
+      x: 160.0
+      y: 66.0
+      z: -11.0
+      pitch: 0.0
+      yaw: 0.0
+    bannerLocations:
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 161.0
+      y: 67.0
+      z: -11.0
+      pitch: 0.0
+      yaw: 0.0
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 160.0
+      y: 67.0
+      z: -11.0
+      pitch: 0.0
+      yaw: 0.0
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 159.0
+      y: 67.0
+      z: -11.0
+      pitch: 0.0
+      yaw: 0.0
+  roulette_8:
+    bet: 1000
+    jackpot: 1001000
+    jackpotBanner:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: WHITE
+          pattern: vh
+        - ==: Pattern
+          color: WHITE
+          pattern: vhr
+        - ==: Pattern
+          color: LIME
+          pattern: flo
+        - ==: Pattern
+          color: WHITE
+          pattern: hhb
+        - ==: Pattern
+          color: WHITE
+          pattern: cre
+        - ==: Pattern
+          color: RED
+          pattern: mc
+        - ==: Pattern
+          color: RED
+          pattern: mc
+    defaultBanners:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vh
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vhr
+        - ==: Pattern
+          color: GREEN
+          pattern: cbo
+        - ==: Pattern
+          color: GREEN
+          pattern: bs
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: mr
+        - ==: Pattern
+          color: GREEN
+          pattern: ts
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: WHITE
+          pattern: vh
+        - ==: Pattern
+          color: WHITE
+          pattern: vhr
+        - ==: Pattern
+          color: LIME
+          pattern: flo
+        - ==: Pattern
+          color: WHITE
+          pattern: hhb
+        - ==: Pattern
+          color: WHITE
+          pattern: cre
+        - ==: Pattern
+          color: RED
+          pattern: mc
+        - ==: Pattern
+          color: RED
+          pattern: mc
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: RED
+          pattern: vh
+        - ==: Pattern
+          color: RED
+          pattern: vhr
+        - ==: Pattern
+          color: GREEN
+          pattern: moj
+        - ==: Pattern
+          color: RED
+          pattern: hhb
+        - ==: Pattern
+          color: YELLOW
+          pattern: mc
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: PURPLE
+          pattern: vh
+        - ==: Pattern
+          color: PURPLE
+          pattern: vhr
+        - ==: Pattern
+          color: LIME
+          pattern: mc
+        - ==: Pattern
+          color: BROWN
+          pattern: tt
+        - ==: Pattern
+          color: PURPLE
+          pattern: ts
+        - ==: Pattern
+          color: PURPLE
+          pattern: moj
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vh
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vhr
+        - ==: Pattern
+          color: YELLOW
+          pattern: mc
+    location:
+      ==: org.bukkit.Location
+      world: world_spawn
+      x: 170.0
+      y: 66.0
+      z: -11.0
+      pitch: 0.0
+      yaw: 0.0
+    bannerLocations:
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 169.0
+      y: 67.0
+      z: -11.0
+      pitch: 0.0
+      yaw: 0.0
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 171.0
+      y: 67.0
+      z: -11.0
+      pitch: 0.0
+      yaw: 0.0
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 170.0
+      y: 67.0
+      z: -11.0
+      pitch: 0.0
+      yaw: 0.0
+  roulette_9:
+    bet: 1000
+    jackpot: 1007000
+    jackpotBanner:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vh
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vhr
+        - ==: Pattern
+          color: GREEN
+          pattern: cbo
+        - ==: Pattern
+          color: GREEN
+          pattern: bs
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: mr
+        - ==: Pattern
+          color: GREEN
+          pattern: ts
+    defaultBanners:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vh
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vhr
+        - ==: Pattern
+          color: GREEN
+          pattern: cbo
+        - ==: Pattern
+          color: GREEN
+          pattern: bs
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: mr
+        - ==: Pattern
+          color: GREEN
+          pattern: ts
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: WHITE
+          pattern: vh
+        - ==: Pattern
+          color: WHITE
+          pattern: vhr
+        - ==: Pattern
+          color: LIME
+          pattern: flo
+        - ==: Pattern
+          color: WHITE
+          pattern: hhb
+        - ==: Pattern
+          color: WHITE
+          pattern: cre
+        - ==: Pattern
+          color: RED
+          pattern: mc
+        - ==: Pattern
+          color: RED
+          pattern: mc
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: RED
+          pattern: vh
+        - ==: Pattern
+          color: RED
+          pattern: vhr
+        - ==: Pattern
+          color: GREEN
+          pattern: moj
+        - ==: Pattern
+          color: RED
+          pattern: hhb
+        - ==: Pattern
+          color: YELLOW
+          pattern: mc
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: PURPLE
+          pattern: vh
+        - ==: Pattern
+          color: PURPLE
+          pattern: vhr
+        - ==: Pattern
+          color: LIME
+          pattern: mc
+        - ==: Pattern
+          color: BROWN
+          pattern: tt
+        - ==: Pattern
+          color: PURPLE
+          pattern: ts
+        - ==: Pattern
+          color: PURPLE
+          pattern: moj
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vh
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vhr
+        - ==: Pattern
+          color: YELLOW
+          pattern: mc
+    location:
+      ==: org.bukkit.Location
+      world: world_spawn
+      x: 172.0
+      y: 66.0
+      z: -9.0
+      pitch: 0.0
+      yaw: 0.0
+    bannerLocations:
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 172.0
+      y: 67.0
+      z: -10.0
+      pitch: 0.0
+      yaw: 0.0
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 172.0
+      y: 67.0
+      z: -8.0
+      pitch: 0.0
+      yaw: 0.0
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 172.0
+      y: 67.0
+      z: -9.0
+      pitch: 0.0
+      yaw: 0.0
+  roulette_10:
+    bet: 1000
+    jackpot: 1006000
+    jackpotBanner:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vh
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vhr
+        - ==: Pattern
+          color: GREEN
+          pattern: cbo
+        - ==: Pattern
+          color: GREEN
+          pattern: bs
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: mr
+        - ==: Pattern
+          color: GREEN
+          pattern: ts
+    defaultBanners:
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vh
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vhr
+        - ==: Pattern
+          color: GREEN
+          pattern: cbo
+        - ==: Pattern
+          color: GREEN
+          pattern: bs
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: mr
+        - ==: Pattern
+          color: GREEN
+          pattern: ts
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: WHITE
+          pattern: vh
+        - ==: Pattern
+          color: WHITE
+          pattern: vhr
+        - ==: Pattern
+          color: LIME
+          pattern: flo
+        - ==: Pattern
+          color: WHITE
+          pattern: hhb
+        - ==: Pattern
+          color: WHITE
+          pattern: cre
+        - ==: Pattern
+          color: RED
+          pattern: mc
+        - ==: Pattern
+          color: RED
+          pattern: mc
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: RED
+          pattern: vh
+        - ==: Pattern
+          color: RED
+          pattern: vhr
+        - ==: Pattern
+          color: GREEN
+          pattern: moj
+        - ==: Pattern
+          color: RED
+          pattern: hhb
+        - ==: Pattern
+          color: YELLOW
+          pattern: mc
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vh
+        - ==: Pattern
+          color: LIGHT_BLUE
+          pattern: vhr
+        - ==: Pattern
+          color: YELLOW
+          pattern: mc
+    - ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: WHITE_BANNER
+      amount: 16
+      meta:
+        ==: ItemMeta
+        meta-type: BANNER
+        patterns:
+        - ==: Pattern
+          color: PURPLE
+          pattern: vh
+        - ==: Pattern
+          color: PURPLE
+          pattern: vhr
+        - ==: Pattern
+          color: LIME
+          pattern: mc
+        - ==: Pattern
+          color: BROWN
+          pattern: tt
+        - ==: Pattern
+          color: PURPLE
+          pattern: ts
+        - ==: Pattern
+          color: PURPLE
+          pattern: moj
+    location:
+      ==: org.bukkit.Location
+      world: world_spawn
+      x: 172.0
+      y: 66.0
+      z: -5.0
+      pitch: 0.0
+      yaw: 0.0
+    bannerLocations:
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 172.0
+      y: 67.0
+      z: -6.0
+      pitch: 0.0
+      yaw: 0.0
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 172.0
+      y: 67.0
+      z: -5.0
+      pitch: 0.0
+      yaw: 0.0
+    - ==: org.bukkit.Location
+      world: world_spawn
+      x: 172.0
+      y: 67.0
+      z: -4.0
+      pitch: 0.0
+      yaw: 0.0

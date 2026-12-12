@@ -1,0 +1,44 @@
+location: world_spawn:0.511:75:13.527
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&fДонат на сервере &6&lNeiroDev'
+    height: 0.6
+  - content: '&7Цены на донат:'
+    height: 0.3
+  - content: '&f&7[&fꔶ &7+ &62000 &fꐃ&7] &8- &f&l100&fp'
+    height: 0.3
+  - content: '&f&7[&fꕖ &7+ &64000 &fꐃ&7] &8- &f&l150&fp'
+    height: 0.3
+  - content: '&f&7[&fꕄ &7+ &64500 &fꐃ&7] &8- &f&l200&fp'
+    height: 0.3
+  - content: '&f&7[&fꕀ &7+ &65000 &fꐃ&7] &8- &f&l250&fp'
+    height: 0.3
+  - content: '&f&7[&fꕒ &7+ &66000 &fꐃ&7] &8- &f&l300&fp'
+    height: 0.3
+  - content: '&f&7[&fꕈ &7+ &66500 &fꐃ&7] &8- &f&l400&fp'
+    height: 0.3
+  - content: '&f&7[&fꕅ &7+ &68000 &fꐃ&7] &8- &f&l450&fp'
+    height: 0.3
+  - content: '&f&7[&fꕁ &7+ &610000 &fꐃ&7] &8- &f&l550&fp'
+    height: 0.3
+  - content: '&f&7[&fꕉ &7+ &612500 &fꐃ&7] &8- &f&l600&fp'
+    height: 0.3
+  - content: '&f&7[&fꕠ &7+ &615000 &fꐃ&7] &8- &f&l700&fp'
+    height: 0.6
+  - content: '&7[&63 кейса с донатом&7] - &f&l100p'
+    height: 0.3
+  - content: '&7[&63 кейса с китами&7] - &f&l50p'
+    height: 0.3
+  - content: '&7[&63 кейса с рилликами&7] - &f&l80p'
+    height: 0.3
+  - content: '&7[&63 Супер донат кейса&7] - &f&l200p'
+    height: 0.6
+  - content: '&7Покупка на сайте: &6&lNeiroDev.fun'
+    height: 0.3
+  actions: {}

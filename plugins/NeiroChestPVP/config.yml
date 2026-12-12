@@ -1,0 +1,26 @@
+# Настройки голограмм
+hologram_height_default: 1.5
+hologram_height_legend: 1.5
+hologram_lines_default:
+  - "&a{time}"
+hologram_lines_legend:
+  - "&6&lЛегендарный"
+  - "&4{time}"
+
+# Настройки перезарядки
+default_max_items: 6
+legendary_max_items: 5
+default_refill_time: 1800000  # 30 минут в миллисекундах
+legend_refill_time: 21600000  # 6 часов в миллисекундах
+
+# Настраиваемые сообщения
+messages:
+  prefix: "&6NeiroDev &7» "
+  no_permission: "&cУ вас нет прав!"
+  not_chest: "&cЭто не сундук!"
+  chest_set: "&aТип сундука установлен!"
+  items_saved_random: "&aРандомные предметы сохранены!"
+  items_saved_chance: "&aПредметы с шансами сохранены!"
+  save_error: "&cОшибка при сохранении предметов!"
+  chest_deleted: "&aСундук удален!"
+  not_registered_chest: "&cЭтот сундук не зарегистрирован!"

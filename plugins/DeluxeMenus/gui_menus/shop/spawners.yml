@@ -1,0 +1,699 @@
+menu_title: '§fꈁꀀꈂꌒꈂꀁ§0ꈃꄅ'
+size: 54
+items:
+  'назад':
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+      - '[openguimenu] shop'
+
+  'информация':
+    material: CLOCK
+    model_data: 10001
+    slot: 53
+    display_name: '&6ИНФОРМАЦИЯ'
+    lore:
+      - ''
+      - '&f Ваш баланс: &6%playerpoints_points_formatted% &fꐃ'
+      - ''
+      - '&7Пополнить баланс можно'
+      - '&7на сайте: &6NeiroDev.fun'
+
+  'рассадник-1':
+    material: SPAWNER
+    slot: 2
+    amount: 1
+    display_name: '&6Рассадник'
+    lore:
+      - ''
+      - '&fЦена:&6 139 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 139
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 139'
+      - '[console] cashback give %player_name% 139'
+      - '[console] give %player_name% spawner 1'
+      - '[refresh]'
+
+  'рассадник-3':
+    material: SPAWNER
+    slot: 3
+    amount: 3
+    display_name: '&6Рассадник'
+    lore:
+      - ''
+      - '&fЦена:&6 379 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 379
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 379'
+      - '[console] cashback give %player_name% 379'
+      - '[console] give %player_name% spawner 3'
+      - '[refresh]'
+
+  'рассадник-6':
+    material: SPAWNER
+    slot: 4
+    amount: 6
+    display_name: '&6Рассадник'
+    lore:
+      - ''
+      - '&fЦена:&6 649 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 649
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 649'
+      - '[console] cashback give %player_name% 649'
+      - '[console] give %player_name% spawner 6'
+      - '[refresh]'
+
+  'рассадник-9':
+    material: SPAWNER
+    slot: 5
+    amount: 9
+    display_name: '&6Рассадник'
+    lore:
+      - ''
+      - '&fЦена:&6 899 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 899
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 899'
+      - '[console] cashback give %player_name% 899'
+      - '[console] give %player_name% spawner 9'
+      - '[refresh]'
+
+  'рассадник-12':
+    material: SPAWNER
+    slot: 6
+    amount: 12
+    display_name: '&6Рассадник'
+    lore:
+      - ''
+      - '&fЦена:&6 1099 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 1099
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 1099'
+      - '[console] cashback give %player_name% 1099'
+      - '[console] give %player_name% spawner 12'
+      - '[refresh]'
+
+  'рандомное_яйцо':
+    material: PIG_SPAWN_EGG
+    slot: 13
+    amount: 3
+    display_name: '&b&lРандомное яйцо'
+    lore:
+      - ''
+      - '  &9Призывает: &9&k1234567'
+      - ''
+      - '&fЦена:&6 119 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 119
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 119'
+      - '[console] cashback give %player_name% 119'
+      - '[console] nirw give item random_egg %player_name% 3'
+      - '[refresh]'
+
+  'COW_SPAWN_EGG':
+    material: COW_SPAWN_EGG
+    slot: 19
+    amount: 3
+    display_name: '&6Яйцо призыва коровы'
+    lore:
+      - ''
+      - '&fЦена:&6 149 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 149
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 149'
+      - '[console] cashback give %player_name% 149'
+      - '[console] give %player_name% COW_SPAWN_EGG 3'
+      - '[refresh]'
+
+  'CHICKEN_SPAWN_EGG':
+    material: CHICKEN_SPAWN_EGG
+    slot: 20
+    amount: 3
+    display_name: '&6Яйцо призыва курицы'
+    lore:
+      - ''
+      - '&fЦена:&6 89 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 89
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 89'
+      - '[console] cashback give %player_name% 89'
+      - '[console] give %player_name% CHICKEN_SPAWN_EGG 3'
+      - '[refresh]'
+
+  'SLIME_SPAWN_EGG':
+    material: SLIME_SPAWN_EGG
+    slot: 21
+    amount: 3
+    display_name: '&6Яйцо призыва слизня'
+    lore:
+      - ''
+      - '&fЦена:&6 179 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 179
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 179'
+      - '[console] cashback give %player_name% 179'
+      - '[console] give %player_name% SLIME_SPAWN_EGG 3'
+      - '[refresh]'
+
+  'BLAZE_SPAWN_EGG':
+    material: BLAZE_SPAWN_EGG
+    slot: 22
+    amount: 3
+    display_name: '&6Яйцо призыва всполоха'
+    lore:
+      - ''
+      - '&fЦена:&6 199 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 199'
+      - '[console] cashback give %player_name% 199'
+      - '[console] give %player_name% BLAZE_SPAWN_EGG 3'
+      - '[refresh]'
+
+  'SHULKER_SPAWN_EGG':
+    material: SHULKER_SPAWN_EGG
+    slot: 23
+    amount: 3
+    display_name: '&6Яйцо призыва шалкера'
+    lore:
+      - ''
+      - '&fЦена:&6 699 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 699
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 699'
+      - '[console] cashback give %player_name% 699'
+      - '[console] give %player_name% SHULKER_SPAWN_EGG 3'
+      - '[refresh]'
+
+  'SHEEP_SPAWN_EGG':
+    material: SHEEP_SPAWN_EGG
+    slot: 24
+    amount: 3
+    display_name: '&6Яйцо призыва овцы'
+    lore:
+      - ''
+      - '&fЦена:&6 149 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 149
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 149'
+      - '[console] cashback give %player_name% 149'
+      - '[console] give %player_name% SHEEP_SPAWN_EGG 3'
+      - '[refresh]'
+
+  'ENDERMAN_SPAWN_EGG':
+    material: ENDERMAN_SPAWN_EGG
+    slot: 25
+    amount: 3
+    display_name: '&6Яйцо призыва эндермена'
+    lore:
+      - ''
+      - '&fЦена:&6 379 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 379
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 379'
+      - '[console] cashback give %player_name% 379'
+      - '[console] give %player_name% ENDERMAN_SPAWN_EGG 3'
+      - '[refresh]'
+
+  'CREEPER_SPAWN_EGG':
+    material: CREEPER_SPAWN_EGG
+    slot: 28
+    amount: 3
+    display_name: '&6Яйцо призыва крипера'
+    lore:
+      - ''
+      - '&fЦена:&6 219 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 219
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 219'
+      - '[console] cashback give %player_name% 219'
+      - '[console] give %player_name% CREEPER_SPAWN_EGG 3'
+      - '[refresh]'
+
+  'MAGMA_CUBE_SPAWN_EGG':
+    material: MAGMA_CUBE_SPAWN_EGG
+    slot: 29
+    amount: 3
+    display_name: '&6Яйцо призыва магмового куба'
+    lore:
+      - ''
+      - '&fЦена:&6 249 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 249
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 249'
+      - '[console] cashback give %player_name% 249'
+      - '[console] give %player_name% MAGMA_CUBE_SPAWN_EGG 3'
+      - '[refresh]'
+
+  'VINDICATOR_SPAWN_EGG':
+    material: VINDICATOR_SPAWN_EGG
+    slot: 30
+    amount: 3
+    display_name: '&6Яйцо призыва поборника'
+    lore:
+      - ''
+      - '&fЦена:&6 1499 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 1499
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 1499'
+      - '[console] cashback give %player_name% 1499'
+      - '[console] give %player_name% VINDICATOR_SPAWN_EGG 3'
+      - '[refresh]'
+
+  'WITCH_SPAWN_EGG':
+    material: WITCH_SPAWN_EGG
+    slot: 31
+    amount: 3
+    display_name: '&6Яйцо призыва ведьмы'
+    lore:
+      - ''
+      - '&fЦена:&6 429 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 429
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 429'
+      - '[console] cashback give %player_name% 429'
+      - '[console] give %player_name% WITCH_SPAWN_EGG 3'
+      - '[refresh]'
+
+  'WITHER_SKELETON_SPAWN_EGG':
+    material: WITHER_SKELETON_SPAWN_EGG
+    slot: 32
+    amount: 3
+    display_name: '&6Яйцо призыва визер-скелета'
+    lore:
+      - ''
+      - '&fЦена:&6 699 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 699
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 699'
+      - '[console] cashback give %player_name% 699'
+      - '[console] give %player_name% WITHER_SKELETON_SPAWN_EGG 3'
+      - '[refresh]'
+
+  'HOGLIN_SPAWN_EGG':
+    material: HOGLIN_SPAWN_EGG
+    slot: 33
+    amount: 3
+    display_name: '&6Яйцо призыва хоглина'
+    lore:
+      - ''
+      - '&fЦена:&6 179 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 179
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 179'
+      - '[console] cashback give %player_name% 179'
+      - '[console] give %player_name% HOGLIN_SPAWN_EGG 3'
+      - '[refresh]'
+
+  'RABBIT_SPAWN_EGG':
+    material: RABBIT_SPAWN_EGG
+    slot: 34
+    amount: 3
+    display_name: '&6Яйцо призыва кролика'
+    lore:
+      - ''
+      - '&fЦена:&6 249 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 249
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 249'
+      - '[console] cashback give %player_name% 249'
+      - '[console] give %player_name% RABBIT_SPAWN_EGG 3'
+      - '[refresh]'
+
+  'PHANTOM_SPAWN_EGG':
+    material: PHANTOM_SPAWN_EGG
+    slot: 37
+    amount: 3
+    display_name: '&6Яйцо призыва фантома'
+    lore:
+      - ''
+      - '&fЦена:&6 179 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 179
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 179'
+      - '[console] cashback give %player_name% 179'
+      - '[console] give %player_name% PHANTOM_SPAWN_EGG 3'
+      - '[refresh]'
+
+  'PILLAGER_SPAWN_EGG':
+    material: PILLAGER_SPAWN_EGG
+    slot: 38
+    amount: 3
+    display_name: '&6Яйцо призыва разбойника'
+    lore:
+      - ''
+      - '&fЦена:&6 219 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 219
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 219'
+      - '[console] cashback give %player_name% 219'
+      - '[console] give %player_name% PILLAGER_SPAWN_EGG 3'
+      - '[refresh]'
+
+  'TROPICAL_FISH_SPAWN_EGG':
+    material: TROPICAL_FISH_SPAWN_EGG
+    slot: 39
+    amount: 3
+    display_name: '&6Яйцо призыва тропической рыбы'
+    lore:
+      - ''
+      - '&fЦена:&6 179 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 179
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 179'
+      - '[console] cashback give %player_name% 179'
+      - '[console] give %player_name% TROPICAL_FISH_SPAWN_EGG 3'
+      - '[refresh]'
+
+  'STRAY_SPAWN_EGG':
+    material: STRAY_SPAWN_EGG
+    slot: 40
+    amount: 3
+    display_name: '&6Яйцо призыва зимогора'
+    lore:
+      - ''
+      - '&fЦена:&6 119 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 119
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 119'
+      - '[console] cashback give %player_name% 119'
+      - '[console] give %player_name% STRAY_SPAWN_EGG 3'
+      - '[refresh]'
+
+  'ZOMBIE_VILLAGER_SPAWN_EGG':
+    material: ZOMBIE_VILLAGER_SPAWN_EGG
+    slot: 41
+    amount: 3
+    display_name: '&6Яйцо призыва зомби-крестьянина'
+    lore:
+      - ''
+      - '&fЦена:&6 230 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 230
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 230'
+      - '[console] cashback give %player_name% 230'
+      - '[console] give %player_name% ZOMBIE_VILLAGER_SPAWN_EGG 3'
+      - '[refresh]'
+
+  'ZOMBIE_HORSE_SPAWN_EGG':
+    material: ZOMBIE_HORSE_SPAWN_EGG
+    slot: 42
+    amount: 3
+    display_name: '&6Яйцо призыва лошади-зомби'
+    lore:
+      - ''
+      - '&fЦена:&6 240 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 240
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 240'
+      - '[console] cashback give %player_name% 240'
+      - '[console] give %player_name% ZOMBIE_HORSE_SPAWN_EGG 3'
+      - '[refresh]'
+
+  'ZOMBIFIED_PIGLIN_SPAWN_EGG':
+    material: ZOMBIFIED_PIGLIN_SPAWN_EGG
+    slot: 43
+    amount: 3
+    display_name: '&6Яйцо призыва зомбифицированного пиглина'
+    lore:
+      - ''
+      - '&fЦена:&6 240 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 240
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 240'
+      - '[console] cashback give %player_name% 240'
+      - '[console] give %player_name% ZOMBIFIED_PIGLIN_SPAWN_EGG 3'
+      - '[refresh]'

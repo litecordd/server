@@ -1,0 +1,16 @@
+# Выкачано модом HexHologramCopy
+# Автор модификации: @sputn1koff
+location: world_spawn:-1.512:71.515:-40.653
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&e&lНормальный'
+    height: 0.3
+  - content: '&b&lАбу-Бакар'
+    height: 0.3
+  actions: {}

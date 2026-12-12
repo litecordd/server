@@ -1,0 +1,58 @@
+size: 54
+title: "§fꈁꀀꈂꍒꈂꀁ§0ꈃꄃ"
+items:
+  melon_slice:
+    slot: 12
+    material: MELON_SLICE
+  end_shard:
+    slot: 21
+    display_name: "&5Осколок Энда"
+    enchantments:
+      - unbreaking;1
+    item_flags:
+      - HIDE_ENCHANTS
+    custom_model_data: 100
+    material: BUBBLE_CORAL
+  sweet_berries:
+    slot: 11
+    material: SWEET_BERRIES
+  back:
+    slot: 8
+    display_name: "&cНазад"
+    material: BARRIER
+  cake:
+    slot: 31
+    material: CAKE
+  required_chain:
+    slot: 26
+    display_name: "&7Требуется цепочка: &efarm"
+    material: WRITTEN_BOOK
+  carrot:
+    slot: 30
+    material: CARROT
+  shar_ogorodnika:
+    slot: 24
+    display_name: "&aШар огородника"
+    lore:
+      - "&7Удача III (На растения)"
+      - ""
+      - "&7Когда во второй руке"
+      - "&7При нажатии SHIFT:"
+      - "&9Выращивает растения вокруг вас"
+      - ""
+      - "&7Можно крафтить &e1 раз в сутки"
+      - "&7Нужно пройти цепочку квестов &efarm"
+    material: "basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWFmMzI4Yzg3YjA2ODUwOWFjYTk4MzRlZmFjZTE5NzcwNWZlNWQ0ZjA4NzE3MzFiN2IyMWNkOTliOWZkZGMifX19"
+    damage: 3
+  chorus_fruit:
+    slot: 13
+    material: CHORUS_FRUIT
+  potato:
+    slot: 29
+    material: POTATO
+  beetroot:
+    slot: 20
+    material: BEETROOT
+  cookie:
+    slot: 22
+    material: COOKIE

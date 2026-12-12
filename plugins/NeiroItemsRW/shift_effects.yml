@@ -1,0 +1,26 @@
+venom_tier1:
+  name: '&aОтравляет врагов ядом'
+  description: '&aОтравляет врагов ядом'
+  type: POISON_ON_HIT
+  potion-effect: POISON
+  duration: 5
+  amplifier: 0
+  radius: 0
+  particle: SLIME
+  sound: ENTITY_SLIME_SQUISH
+  cooldown: 0
+  lore:
+  - '&aОтравляет врагов ядом'
+vampirism_tier1:
+  name: '&cВампиризм'
+  description: '&cВосстанавливает здоровье при атаке'
+  type: VAMPIRISM
+  potion-effect: HEAL
+  duration: 1
+  amplifier: 0
+  radius: 0
+  particle: HEART
+  sound: ENTITY_WITCH_DRINK
+  cooldown: 0
+  lore:
+  - '&cВампиризм &7- восстанавливает здоровье при атаке'

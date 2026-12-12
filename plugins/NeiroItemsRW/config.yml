@@ -1,0 +1,128 @@
+# NeiroItemsRW - Главный конфиг
+# Автор: YThome123
+#
+
+# ==================== Общие настройки ====================
+
+# Настройки уведомлений по умолчанию
+default-notification:
+  sound: true
+  sound-type: "ENTITY_EXPERIENCE_ORB_PICKUP"
+  message: true
+  title: false
+
+# Регион (действия в регионах автоматически отменяются без сообщения)
+spawn-world: "spawn"
+
+spawn-location:
+  world: "world"
+  x: 0
+  y: 100
+  z: 0
+
+# Цвет тега опыта
+exp-color-tag: "&7"
+
+# ==================== Предметы (items) ====================
+
+# Ножницы
+items:
+  shears:
+    is-breaked: "&6&lСупер Ножницы &8» &fОсталось &6%uses% &fиспользований"
+    cant-break: "&6&lСупер Ножницы &8» &cДействие невозможно, недостаточно использований"
+    break-message: "&6&lСупер Ножницы &8» &cНожницы сломались!"
+
+# Тотемы
+witch-totem-message: "&5Тотем Ведьмы &7» &aВы сохранили свои эффекты"
+draconid-totem-message: "&6Тотем Драконида &7» &cПотрачен тотем"
+
+# Анти-полёт
+anti-fly-time: 10
+anti-fly-cooldown: 15
+anti-fly-cooldown-message: "&5Анти Полет &7» &fПерезарядка &b%time% &fсек"
+
+# Шар огородника
+farm-radius: 15
+farm-cooldown: 30
+farm-ball-cooldown-message: "&aШар огородника &8» &fПерезарядка &b%time% &fсек"
+
+# Шар регенерации
+regeneration-time: 10
+regeneration-cooldown: 30
+regeneration-ball-cooldown-message: "Вы вырастили КАРТОШКУ на носу подождите %time% секунд!"
+
+# ==================== Кулдауны шаров ====================
+
+sphere-cooldown-message: "{sphere} &8» &fПерезарядка: &c{seconds} &fсек."
+sphere-ready-message: "{sphere} &8» &aГотов к использованию!"
+
+sphere-cooldowns:
+  fire: 60
+  water: 120
+  earth: 60
+  light: 60
+  harmony: 90
+  chaos: 60
+  air: 60
+
+# ==================== Ловушка (TrapkaRW) ====================
+
+trap:
+  radius: 4
+  height: 5
+  extra-floor-depth: 2
+  duration: 15
+  cooldown: 60
+  disabled-worlds:
+    - "world_nether"
+    - "world_the_end"
+  already-in-trap: "&cТы уже находишься под действием ловушки!"
+  cooldown-message: "&cЛовушка ещё перезаряжается! Осталось %time% сек."
+
+# ==================== Dark Pulse (IoItems) ====================
+
+dark-pulse:
+  cooldown-seconds: 30
+  duration-seconds: 5
+  pulse-on-cooldown: "&cТёмный Пульс ещё перезаряжается! Осталось %seconds% сек."
+
+# ==================== MWAntiHeads ====================
+# Защита голов-шаров: запрещает ставить головы (PLAYER_HEAD) 
+# которые являются шарами/предметами плагина, на блоки
+# Чтобы игроки не потеряли свои головы-шары
+
+anti-heads:
+  enabled: true
+  block-place-message: "&cВы не можете поставить этот предмет на блок!"
+  # Запрещать выбрасывать головы-шары
+  prevent-drop: false
+  drop-message: "&cВы не можете выбросить этот предмет!"
+
+# ==================== Огородник (AnOgorodnik) ====================
+
+ogorodnik:
+  grow-radius: 20
+  cooldown: 5
+  growable-blocks:
+    - "WHEAT"
+    - "CARROTS"
+    - "POTATOES"
+    - "BEETROOTS"
+    - "PUMPKIN_STEM"
+    - "MELON_STEM"
+    - "COCOA"
+  disabled-worlds:
+    - "world_spawn"
+
+# ==================== Грабитель (Stealer) ====================
+
+stealer:
+  kill-message: "&6Грабитель &7» &fВы получили &6%money%&f монет с игрока!"
+  victim-message: "&6Грабитель &7» &fВы потеряли &6%money%&f монет!"
+  steal-percentage: 50
+
+# ==================== Телепатия ====================
+
+telepation:
+  cant-break-shulker: "&6Телепатия &7» &cНельзя ломать шалкеры!"
+

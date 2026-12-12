@@ -1,0 +1,91 @@
+# NeiroUtilsRW — Конфиг broadcast
+# Author: YThome123
+
+broadcastFormat: "&7[&6&lОБЬЯВЛЕНИЕ&7] &7Говорит {player}: {message}"
+noPermissionMessage: "&6Объявление &8» &fУ вас нет прав на эту команду!"
+reloadMessage: "&6Объявление &8» &fКонфигурация перезагружена!"
+noPlayerMessage: "&6Объявление &8» &fЭту команду может выполнить только игрок!"
+usageMessage: "&6Объявление &8» &f/bc сообщение&6..."
+
+restart:
+  restart-time: 300
+  sound: "UI_BUTTON_CLICK"
+  start-message: "&6Авто Рестарт &8» &fПерезагрузка сервера через &6%time% &fсек."
+  last-10-seconds-message: "&6Авто Рестарт &8» &fПерезагрузка сервера через &6%time% &fсек."
+  countdown-notification: "&6Авто Рестарт &8» &fПерезагрузка сервера через &6%time% &fсек."
+  taskbar-message: "&4&lВНИМАНИЕ! &fПерезагрузка сервера через &6&l%time% &fсек."
+  restart-message: "&6Авто Рестарт &8» &fПерезапуск сервера..."
+  stop-message: "&6Авто Рестарт &8» &fПерезагрузка была остановлена."
+  reload-message: "&6Авто Рестарт &8» &aКонфигурация плагина была перезагружена."
+  no-permission: "&cУ вас нет прав на использование этой команды!"
+  already-running: "&cРестарт уже запущен!"
+  no-restart: "&cАктивный рестарт отсутствует!"
+  title: "&4&lВНИМАНИЕ!"
+  subtitle: "&fПерезагрузка сервера через &6&l%time% &fсек."
+  title-fade-in: 10
+  title-stay: 20
+  title-fade-out: 10
+  usage: "&cУкажите аргументы: &e/restart <start|stop|reload|settime>"
+  invalid-argument: "&cУказан неверный аргумент. Используйте: &e/restart <start|stop|reload|settime>"
+  command-start-message: "&aРестарт запущен на &e%time% &aсекунд!"
+  settime-usage: "&cУкажите время в секундах: &e/restart settime <время>"
+  time-positive: "&cВремя должно быть положительным числом!"
+  time-number: "&cВремя должно быть числом!"
+
+messages:
+  settings:
+    enable: true
+    replay-message: 240
+    sound: "ENTITY_EXPERIENCE_ORB_PICKUP"
+  messages:
+    1:
+      text:
+        - " "
+        - " §x§F§B§5§B§2§9ꐁ §fХотите §x§F§B§5§B§2§9§lподдержать сервер§f и получить доступ"
+        - " §x§F§B§6§9§2§3ꐁ §fк экслюзивным возможностям?"
+        - " §x§F§C§7§7§1§Dꐁ §fПокупайте донатные услуги на нашем §x§F§B§6§9§2§3§lсайте"
+        - " §x§F§C§8§5§1§7ꐀ §x§F§B§6§9§2§3NeiroDev.fun"
+        - " "
+      link: "https://NeiroDev.fun  "
+    2:
+      text:
+        - " "
+        - " §x§F§B§5§B§2§9ꐁ §fХотите быть в курсе последних новостей"
+        - " §x§F§B§6§9§2§3ꐁ §fи обновлений сервера §x§F§B§6§9§2§3§lNeiroDev§f?"
+        - " §x§F§C§7§7§1§Dꐁ §fПрисоединяйтесь к нашему каналу в §x§F§B§6§9§2§3§lDiscord"
+        - " §x§F§C§8§5§1§7ꐀ §x§F§B§6§9§2§3dsc.gg/NeiroDevv"
+        - " "
+      link: "https://dsc.gg/NeiroDevv  "
+    3:
+      text:
+        - " "
+        - " §x§F§B§5§B§2§9ꐁ §fНашли §x§F§B§5§B§2§9§lбаг? §fЕсть §x§F§B§5§B§2§9§lпроблемы §fс заходом на сервер"
+        - " §x§F§B§6§9§2§3ꐁ §fили же имеется §x§F§B§6§9§2§3§lвопрос §fпо технической части?"
+        - " §x§F§C§7§7§1§Dꐁ §fМожете написать директору сервера"
+        - " §x§F§C§8§5§1§7ꐀ §x§F§B§6§9§2§3dsc.gg/NeiroDevv"
+        - " "
+      link: "https://dsc.gg/NeiroDevv  "
+    4:
+      text:
+        - " "
+        - " §x§F§B§5§B§2§9ꐁ §fХочешь наказывать нарушителей и помогать серверу?"
+        - " §x§F§B§6§9§2§3ꐁ §fПрисоединяйся к нашей команде проекта и оставляй"
+        - " §x§F§C§7§7§1§Dꐁ §fсвою заявку на форуме"
+        - " §x§F§C§8§5§1§7ꐀ §x§F§B§6§9§2§3dsc.gg/NeiroDevv"
+        - " "
+      link: "https://dsc.gg/NeiroDevv "
+    5:
+      text:
+        - " "
+        - " §x§F§B§5§B§2§9ꐁ §fХотите быть в курсе последних новостей"
+        - " §x§F§B§6§9§2§3ꐁ §fи обновлений сервера §x§F§B§6§9§2§3§lNeiroDev§f?"
+        - " §x§F§C§7§7§1§Dꐁ §fПрисоединяйтесь к нашей группе в §x§F§B§6§9§2§3§lTelegram"
+        - " §x§F§C§8§5§1§7ꐀ §x§F§B§6§9§2§3t.me/NeiroDevs"
+        - " "
+      link: "https://t.me/NeiroDevs  "
+  text:
+    - " "
+    - " §x§F§B§5§B§2§9ꐁ "
+    - " §x§F§C§7§7§1§Dꐁ §fКликни, для перехода по ссылке! "
+    - " §x§F§C§8§5§1§7ꐀ "
+    - " "

@@ -1,0 +1,219 @@
+debug: false
+
+GuiSetting:
+  title: "&fꈁꀀꈂꌗꈂꀁꈃ&0ꄙ"
+  confirmTitle: "&fꈁꀀꈂꌵꈂꀁꈃ&0ꄙ"
+  searchTitle: "&fꈁꀀꈂꌗꈂꀁꈃ&0ꄙ&r"
+  categoryTitle: "&fꈁꀀꈂꌴꈂꀁ&0ꈃꄙ"
+  myitemsTitle: "&fꈁꀀꈂꌗꈂꀁꈃ§0ꄙ&r&r"
+  itemsPerPage: 28
+  slots: [10,11,12,13,14,15,16,19,20,21,22,23,24,25,28,29,30,31,32,33,34,37,38,39,40,41,42,43]
+
+AuctionSettings:
+  listingDurationHours: 24
+
+MyItemsSettings:
+  itemsPerPage: 28
+  # Слоты предметов для меню "мои товары"
+  slots: [10,11,12,13,14,15,16,19,20,21,22,23,24,25,28,29,30,31,32,33,34,37,38,39,40,41,42,43]
+  buttonPositions:
+    nextPage: 53
+    prevPage: 45
+    back: 49
+  maxItems: 5
+
+MainMenuButtonPositions:
+  sort: 3
+  refresh: 4
+  category: 5
+  myItems: 49
+  nextPage: 53
+  prevPage: 45
+
+CategoryMenuSettings:
+  buttonPositions:
+    ALL: 10
+    ARMOR: 13
+    WEAPONS: 16
+    TOOLS: 19
+    HEADS: 22
+    SPAWNERS: 25
+    ENCHANTS: 28
+    FOOD: 31
+    POTIONS: 34
+
+Buttons:
+  sortButton:
+    material: HOPPER
+    customModelData: 10006
+    displayName: "&6&lСортировка"
+    lore:
+      - "&7Нажмите, чтобы изменить сортировку"
+      - "{sortTypes}"
+  refreshButton:
+    material: SNOWBALL
+    customModelData: 10005
+    displayName: "&6&lОбновить аукцион"
+    lore:
+      - "&7Нажмите, чтобы &6обновить"
+      - "&7список товара"
+  categoryButton:
+    material: COMPARATOR
+    customModelData: 10007
+    displayName: "&6&lВыбрать категорию"
+    lore:
+      - "&7Нажмите, чтобы выбрать категорию"
+      - "&7Сейчас выбрана: {current}"
+  myItemsButton:
+    material: OAK_DOOR
+    customModelData: 10004
+    displayName: "&6&lВАШИ ТОВАРЫ"
+    back: "§6§lГлавная"
+    lore:
+      - " &7Истекшие товары: &6{expired}"
+      - " &7Товары на продаже: &6{active}&7/&6{maxItems}"
+      - ""
+      - "&6Нажмите, чтобы посмотреть свои товары"
+  nextPageButton:
+    material: ARROW
+    customModelData: 10003
+    displayName: "&6&lСледующая страница"
+    lore:
+      - "&7Нажмите, чтобы перейти на"
+      - "&6следующую &7страницу"
+  prevPageButton:
+    material: ARROW
+    customModelData: 10002
+    displayName: "&6&lПредыдущая страница"
+    lore:
+      - "&7Нажмите, чтобы перейти на"
+      - "&6предыдущую &7страницу"
+
+CategoryButtons:
+  ALL:
+    material: BARRIER
+    displayName: "&6&lВсе Предметы"
+    lore:
+      - "&7Нажмите, чтобы выбрать"
+  ARMOR:
+    material: TOTEM_OF_UNDYING
+    displayName: "&6&lБроня"
+    lore:
+      - "&7Нажмите, чтобы выбрать"
+  WEAPONS:
+    material: BOW
+    displayName: "&6&lОружие"
+    lore:
+      - "&7Нажмите, чтобы выбрать"
+  TOOLS:
+    material: DIAMOND_PICKAXE
+    displayName: "&6&lИнструменты"
+    lore:
+      - "&7Нажмите, чтобы выбрать"
+  HEADS:
+    material: PLAYER_HEAD
+    displayName: "&6&lШары&8/&6&lГоловы"
+    lore:
+      - "&7Нажмите, чтобы выбрать"
+  SPAWNERS:
+    material: SPAWNER
+    displayName: "&6&lСпавнера"
+    lore:
+      - "&7Нажмите, чтобы выбрать"
+  ENCHANTS:
+    material: ENCHANTED_BOOK
+    displayName: "&6&lЗачарования"
+    lore:
+      - "&7Нажмите, чтобы выбрать"
+  FOOD:
+    material: APPLE
+    displayName: "&6&lЕда"
+    lore:
+      - "&7Нажмите, чтобы выбрать"
+  POTIONS:
+    material: POTION
+    displayName: "&6&lЗелья"
+    lore:
+      - "&7Нажмите, чтобы выбрать"
+
+ConfirmGUI:
+  title: "&fꈁꀀꈂꌵꈂꀁꈃ&0ꄙ"
+  confirmButton:
+    material: LIME_STAINED_GLASS_PANE
+    displayName: "&6&lКупить"
+  cancelButton:
+    material: RED_STAINED_GLASS_PANE
+    displayName: "&c&lОтменить"
+  confirmSlots: [19, 20, 28, 29]
+  cancelSlots: [24, 25, 33, 34]
+  itemSlot: 22
+
+Messages:
+  reloadConfig: "&6Аукцион &7» &aВы перезагрузили конфиг!"
+  itemSold: "&6Аукцион &7» &6{buyer} &fкупил у вас &6{item} &fза &6{price}$"
+  notEnoughMoney: "&6Аукцион &7» &cНедостаточно средств для совершения этой покупки"
+  cantBuyOwnItem: "&6Аукцион &7» &cВы не можете купить свой же товар"
+  itemAlreadySold: "&6Аукцион &7» &cЭтот предмет уже был продан."
+  inventoryFull: "&6Аукцион &7» &cУ вас полный инвентарь"
+  transactionError: "&6Аукцион &7» &cОшибка при списании средств: &6{error}"
+  onlyForPlayers: "&6Аукцион &7» &cИспользовать с консоли нельзя"
+  tridentInUse: "&6Аукцион &7» &cНельзя выставить трезубец, пока он брошен или используется."
+  unknownCommand: "&6Аукцион &7» &6/auc &7- открыть товары\n&6Аукцион: &6/auc search [Предмет] &7- поиск по аукциону\n&6Аукцион: &6/auc sell (Цена) &7- выставить предмет на продажу\n&6Аукцион: &6/auc my &7- просмотреть свои товары"
+  noSoldItems: "&6Аукцион &7» &cНет проданных предметов."
+  soldItemsHeader: "&6Аукцион &7» &fПроданные предметы:"
+  soldItemLine: "&6Аукцион &7» &fПредмет &6{item} &fбыл куплен за &6{price}$ §7| &fПродавец: &6{seller} &7| &fПокупатель: §6{buyer}"
+  noItemInHand: "&6Аукцион &7» &cВозьмите предмет в руку, который хотите продать"
+  maxItemsReached: "&6Аукцион &7» &cВы достигли лимита на продажу предметов"
+  itemListed: "&6Аукцион &7» &aВы успешно выставили предмет на продажу"
+  priceMustBeNumber: "&6Аукцион &7» &cЦена указана некорректно"
+  itemPurchased: "&6Аукцион &7» &aВы успешно купили предмет!"
+  itemReturned: "&6Аукцион &7» &aПредмет возвращен в ваш инвентарь"
+  specifyPrice: "&6Аукцион &7» &cУкажите цену для продажи"
+  specifySearch: "&6Аукцион &7» &cУкажите запрос для поиска"
+  noPermission: "&cУ вас нет прав для использования этой команды!"
+  playerNotFound: "&cИгрок {player} не найден или не в сети!"
+  invalidSlotsNumber: "&cУкажите корректное число слотов!"
+  slotsMustBePositive: "&cКоличество слотов должно быть больше нуля!"
+  slotsAddedAdmin: "&aДобавлено &f{slots} &aслотов для игрока &f{player}"
+  slotsSummaryAdmin: "&aТеперь у игрока &f{player} &aвсего &f{total} &aслотов"
+  slotsAddedPlayer: "&aВам добавлено &f{slots} &aслотов для аукциона!"
+  slotsSummaryPlayer: "&aТеперь у вас всего &f{total} &aслотов"
+  configReloaded: "&6Аукцион &7» Конфиг перезагружен!"
+
+
+  error:
+    openMenu: "&cПроизошла ошибка!"
+    openCategoryMenu: "&cПроизошла ошибка!"
+    openMyItemsMenu: "&cПроизошла ошибка!"
+    openConfirmMenu: "&cПроизошла ошибка!"
+    addToAuction: "&cПроизошла ошибка!"
+
+
+  time:
+    expired: "Истекло"
+    daysSuffix: " д."
+    hoursSuffix: " ч."
+    minutesSuffix: " мин."
+    secondsSuffix: " сек."
+
+  # Названия типов сортировки (можно менять)
+  sortTypes:
+    NEWEST: "&6▪ Сначала новые"
+    OLDEST: "&6▪ Сначала старые"
+    CHEAPEST: "&6▪ Сначала дешевые"
+    EXPENSIVE: "&6▪ Сначала дорогие"
+
+ItemDisplay:
+  loreFormat:
+    - ""
+    - " &7Продавец: &6{seller} &7({status}&7)"
+    - " &7Цена: &6{price}"
+    - " &7Истекает через: &6{timeLeft}"
+    - " &6{clickAction}"
+    - "&6 Нажмите, чтобы купить"
+  status:
+    online: "&aОнлайн"
+    offline: "&cОффлайн"
+
+group-perms:
+  - "auction.default.999"

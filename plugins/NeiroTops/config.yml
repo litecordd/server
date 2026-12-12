@@ -1,0 +1,43 @@
+# Интервал обновления топов в тиках (20 тиков = 1 секунда)
+update-interval: 600
+
+# Включение/отключение топов
+enabled:
+  online: true
+  kills: true
+  eco: true
+  bp: true
+  clan: true
+  duels: true
+  points: true
+
+# Максимальная ширина строки (в пикселях) для каждого топа
+widths:
+  online: 150
+  kills: 120
+  eco: 150
+  bp: 125
+  clan: 123
+  duels: 120
+  points: 180
+
+# Символы (значки) и их цвет/градиент для каждого топа
+# char  - сам символ (значок из ресурс-пака)
+# color - цвет значка. Поддерживается:
+#         сплошной цвет:  "&a", "&9", "&e" (legacy-коды)
+#         сплошной HEX:   "#ff0000"
+#         градиент:       "f3b700-f35723" или "#f3b700-#f35723"
+symbols:
+  eco:
+    char: "ꐂ"
+    color: "&f"
+  bp:
+    char: "ꐇ"
+    color: "&f"
+  clan:
+    char: "ꐆ"
+    color: "&f"
+  points:
+    char: "ꐃ"
+    color: "f3b700-f35723"
+

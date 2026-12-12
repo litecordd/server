@@ -1,0 +1,207 @@
+items:
+  '0':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: DARK_OAK_LOG
+    amount: 64
+  '1':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: GRAY_STAINED_GLASS
+    amount: 64
+  '2':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TIPPED_ARROW
+    amount: 32
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_healing
+  '3':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ENDER_PEARL
+    amount: 16
+  '4':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TIPPED_ARROW
+    amount: 8
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"aqua","text":"Стрела
+        Бури"}],"text":""}'
+      lore:
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"dark_red","text":"Тошнота
+        "},{"italic":false,"color":"gray","text":"(00:12)"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"dark_red","text":"Регенирация
+        "},{"italic":false,"color":"gray","text":"(00:10)"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"dark_red","text":"Слепота
+        "},{"italic":false,"color":"gray","text":"(00:12)"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"dark_red","text":"Утомление
+        "},{"italic":false,"color":"gray","text":"(00:12)"}],"text":""}'
+      ItemFlags:
+      - HIDE_PLACED_ON
+      - HIDE_POTION_EFFECTS
+      - HIDE_DYE
+      internal: H4sIAAAAAAAA/+NiYOBg4Coqj88sSc21ykxh4E4qLcpMjE8sKsovZwAA4FEjdB4AAAA=
+      PublicBukkitValues:
+        SNDev:owner: flanksalka
+        SNDev:uuid: ed929e84-b0e1-4a9d-85e0-7bb62ea50399
+      potion-type: minecraft:water
+      custom-effects:
+      - ==: PotionEffect
+        effect: 9
+        duration: 200
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 4
+        duration: 240
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 10
+        duration: 240
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 15
+        duration: 240
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+  '5':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  '6':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  '7':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: CHORUS_FRUIT
+    amount: 64
+  '8':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ELYTRA
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"dark_aqua","text":"Крылья
+        Ангела"}],"text":""}'
+      enchants:
+        MENDING: 1
+        THORNS: 1
+        DURABILITY: 5
+      attribute-modifiers:
+        GENERIC_MAX_HEALTH:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 6.0
+          name: generic.maxHealth
+          slot: CHEST
+          uuid: 837c49a6-4609-4ecd-9fad-932fb8134ea8
+          operation: 0
+      ItemFlags:
+      - HIDE_ATTRIBUTES
+      internal: H4sIAAAAAAAA/+NiYOBg4Coqj88sSc21ykxh4EnNqSwpSoxPzEtPzWEAAFVIWMQfAAAA
+      PublicBukkitValues:
+        NeiroDev:uuid: 9e788021-3fd4-4f93-a711-9310884842ea
+        NeiroDev:owner: MRgenniy
+  '9':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ENCHANTED_GOLDEN_APPLE
+    amount: 5
+  '10':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: FIREWORK_ROCKET
+    amount: 64
+  '11':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: BROWN_CONCRETE
+    amount: 64
+  '12':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: DIAMOND_BLOCK
+    amount: 32
+  '13':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: BROWN_TERRACOTTA
+    amount: 64
+  '14':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: GOLD_BLOCK
+    amount: 32
+  '15':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: BROWN_WOOL
+    amount: 64
+  '16':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: IRON_BLOCK
+    amount: 32
+  '17':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: END_CRYSTAL
+    amount: 22
+  '18':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: OBSIDIAN
+    amount: 64
+  '19':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: BROWN_SHULKER_BOX
+  '20':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ARROW
+    amount: 64
+  '21':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: LAPIS_BLOCK
+    amount: 32
+  '22':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ENDER_PEARL
+    amount: 16
+  '23':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  '24':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: STONE_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"italic":false,"color":"gray","text":"Nightharrow Sword"}'
+      custom-model-data: 58500
+      ItemFlags:
+      - HIDE_ATTRIBUTES
+      internal: H4sIAAAAAAAA/+NiYGBmEPaNDPHwdI73DHH1jQ9zDQr29PdjYGBg5GDghsqERAa4MgjmZaZnlGQkFhXll8cXl+cXpTAAAMUocz0/AAAA

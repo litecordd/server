@@ -1,0 +1,37 @@
+size: 54
+title: "§fꈁꀀꈂꍒꈂꀁ§0ꈃꄃ"
+items:
+  ender_pearl:
+    slot: 12
+    material: ENDER_PEARL
+  diamond_boots:
+    slots: [ 29, 31 ]
+    material: DIAMOND_BOOTS
+  bystree_vetra:
+    slot: 24
+    display_name: "Быстрее ветра"
+    lore:
+      - "&7Можно крафтить &e1 раз в сутки"
+      - "&7Нужно пройти цепочку квестов &ealch"
+    color: '#FFFFFF'
+    material: POTION
+  feather:
+    slots: [ 11, 13 ]
+    material: FEATHER
+  back:
+    slot: 8
+    display_name: "&cНазад"
+    material: BARRIER
+  glass_bottle:
+    slot: 21
+    material: GLASS_BOTTLE
+  required_chain:
+    slot: 26
+    display_name: "&7Требуется цепочка: &ealch"
+    material: WRITTEN_BOOK
+  nether_star:
+    slot: 30
+    material: NETHER_STAR
+  ghast_tear:
+    slots: [ 20, 22 ]
+    material: GHAST_TEAR

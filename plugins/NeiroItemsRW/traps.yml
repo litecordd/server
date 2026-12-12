@@ -1,0 +1,243 @@
+# NeiroItemsRW - Ловушки (трапки)
+# Источники: TrapkaRW, LumyTraps, UtilsTrapka
+
+# Общие настройки ловушек
+whitelist-regions:
+  - pvp
+  - test
+selfregion-spawn: false
+same-active-trap: false
+same-cooldown: true
+
+# Миры, в которых НЕЛЬЗЯ ставить трапки.
+# Запрет молчаливый — в чат ничего не пишется, просто нельзя поставить.
+# Укажи названия миров (как в /world или папке мира):
+disabled-worlds:
+  - spawn
+  - world_spawn
+  - world_nether
+  - world_end
+
+actionbar-cooldown:
+  enabled: true
+  type: delay
+  actionbar-format: "&a{bar} &f{time_left}s"
+  actionbar:
+    start: "&a▶ &fКулдаун начался!"
+    show-start: true
+    end: "&a✓ &fКулдаун завершён!"
+    show-end: true
+    show-progress: true
+  bar-length: 20
+  sound:
+    enabled: true
+    type: UI_BUTTON_CLICK
+    volume: 0.5
+    pitch: 1.0
+
+title-start: "&aТрапка активирована"
+show-title-start: false
+title-end: "&cТрапка деактивирована"
+show-title-end: false
+subtitle-start: "&aТрапка активирована"
+show-subtitle-start: true
+subtitle-end: "&cТрапка деактивирована"
+show-subtitle-end: true
+
+# ==================== Ловушки ====================
+
+traps:
+  leto:
+    name: "◀ Пустынная трапка ▶"
+    material: YELLOW_GLAZED_TERRACOTTA
+    lore:
+      - ""
+      - "&6Добавляет:"
+      - " &7- При использовании создает куб &65х5х5"
+      - " &7- на &630 &7секунд."
+      - " &7- кулдаун &645 секунд"
+      - ""
+    schem: leto.schem
+    remove-delay: 30
+    cooldown: 45
+    hideAttributes: true
+    use-on-join: true
+    enchant: false
+    flags:
+      - pvp allow
+      - mob-spawning deny
+      - water-flow deny
+    activation-sound: ENTITY_BLAZE_SHOOT
+    deactivation-sound: ENTITY_ITEM_BREAK
+    effects:
+      user: []
+      other: []
+    commands:
+      user:
+        on_join: []
+        on_leave: []
+      other:
+        on_join: []
+        on_leave: []
+
+  ad:
+    name: "◀ Адская трапка ▶"
+    material: NETHER_STAR
+    lore:
+      - ""
+      - "&6Добавляет:"
+      - " &7- При использовании создает куб &66х6х6"
+      - " &7- на &645 &7секунд."
+      - " &7- кулдаун &660 секунд"
+      - ""
+    schem: ad.schem
+    remove-delay: 45
+    cooldown: 60
+    hideAttributes: false
+    use-on-join: true
+    enchant: false
+    flags:
+      - pvp allow
+      - mob-spawning deny
+      - water-flow deny
+    activation-sound: ENTITY_BLAZE_SHOOT
+    deactivation-sound: ENTITY_ITEM_BREAK
+    effects:
+      user:
+        - FIRE_RESISTANCE;0;inf
+      other:
+        - GLOWING;0;inf
+    commands:
+      user:
+        on_join: []
+        on_leave: []
+      other:
+        on_join:
+          - burn %other% 1 -s
+        on_leave: []
+
+  end:
+    name: "&5&lЭндер Ловушка"
+    material: HEART_OF_THE_SEA
+    model-data: 10104
+    lore:
+      - "&cПроклятие утраты"
+      - ""
+      - "&7При нажатии ПКМ:"
+      - "&r&#5555ffСтавит ловушку вокруг игрока&r"
+      - "&r&#5555ffЗапрещает телепортацию хорусом и перлами&r"
+    schem: ""
+    remove-delay: 30
+    cooldown: 30
+    hideAttributes: true
+    use-on-join: true
+    enchant: false
+    show-messages: false
+    flags:
+      - pvp allow
+      - mob-spawning deny
+      - water-flow deny
+      - enderpearl deny
+      - chorus-fruit-teleport deny
+      - no-break-below
+    activation-sound: ENTITY_BLAZE_SHOOT
+    deactivation-sound: ENTITY_ITEM_BREAK
+    effects:
+      user: []
+      other: []
+    commands:
+      user:
+        on_join: []
+        on_leave: []
+      other:
+        on_join: []
+        on_leave: []
+
+  # Ловушка из LumyTraps (простая)
+  trap:
+    name: "&b&lЛовушка"
+    material: HEART_OF_THE_SEA
+    lore:
+      - "&cПроклятие утраты"
+      - ""
+      - "&7При нажатии ПКМ:"
+      - "&9Ставить ловушку вокруг игрока"
+      - ""
+    schem: trap.schem
+    remove-delay: 30
+    cooldown: 15
+    hideAttributes: true
+    use-on-join: true
+    enchant: false
+    flags:
+      - pvp allow
+      - mob-spawning deny
+      - water-flow deny
+    activation-sound: ENTITY_BLAZE_SHOOT
+    deactivation-sound: ENTITY_ITEM_BREAK
+    effects:
+      user: []
+      other: []
+    commands:
+      user:
+        on_join: []
+        on_leave: []
+      other:
+        on_join: []
+        on_leave: []
+
+  # Эндер Ловушка (новая)
+  ender_trap:
+    name: "&5&lЭндер Ловушка"
+    material: HEART_OF_THE_SEA
+    model-data: 10104
+    lore:
+      - "&cПроклятие утраты"
+      - ""
+      - "&7При нажатии ПКМ:"
+      - "&r&#5555ffСтавит ловушку вокруг игрока&r"
+      - "&r&#5555ffЗапрещает телепортацию хорусом и перлами&r"
+    schem: trap.schem
+    remove-delay: 30
+    cooldown: 15
+    hideAttributes: true
+    use-on-join: true
+    enchant: false
+    flags:
+      - pvp allow
+      - mob-spawning deny
+      - water-flow deny
+      - enderpearl deny
+      - chorus-fruit-teleport deny
+    activation-sound: ENTITY_BLAZE_SHOOT
+    deactivation-sound: ENTITY_ITEM_BREAK
+    effects:
+      user: []
+      other: []
+    commands:
+      user:
+        on_join: []
+        on_leave: []
+      other:
+        on_join: []
+        on_leave: []
+
+# ==================== Сообщения ====================
+
+messages:
+  trap-activated: "&fЛовушка &aактивирована&f! Она исчезнет через &6%duration% &fсекунд!"
+  trap-deactivated: "&fЛовушка &cдеактивировалась&f!"
+  cooldown: "&fВы &cне можете&f использовать ловушку ещё &c%seconds% &fсекунд!"
+  trap-still-active: "&fВы &cне можете&f установить ловушку, пока предыдущая &cактивна&f!"
+  no-permission: "&fВы &cне можете&f активировать ловушки &cздесь&f!"
+  no-admin-permission: "&cУ вас нет прав для выполнения этой команды!"
+  invalid-schematic: "&cОшибка&f: &cне удалось&f загрузить схему!"
+  invalid-position: "&cОшибка&f: &cне удалось&f определить позицию!"
+  invalid-trap: "&cСхема &c%schem% &cне найдена&f!"
+  trap-given: "&aЛовушка &aвыдана&f игроку &a%player%&f!"
+  received-trap: "&aВы &aполучили&f ловушку: &a%trap%&f!"
+  invalid-player: "&cИгрок &c%player% &cне найден&f!"
+  invalid-args: "&cИспользование&f: &c/givetrap <игрок> <трапка> [количество]&f"
+  reload-success: "&aКонфигурация успешно перезагружена!"
+  reload-failed: "&cОшибка при перезагрузке конфигурации!"
+  teleport-denied: "&5&lЭндер Ловушка &7» &cТелепортация запрещена внутри ловушки!"

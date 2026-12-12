@@ -1,0 +1,589 @@
+# NeiroItemsRW - Предметы
+# Источники: NItems, TopkaItems, nikas-items, IoItems, TrapkaRW, LumyTraps
+
+# ==================== NItems / TopkaItems ====================
+
+shears:
+  material: SHEARS
+  name: "&6&lСупер Ножницы &7- &63 &7использований"
+  lore:
+    - "&7Использований: 3"
+    - "&7Этими ножницами можно &6ломать &7спавнера"
+    - "&7Время ломания: &625 секунд"
+    - ""
+  uses: 3
+
+draconid_totem:
+  material: TOTEM_OF_UNDYING
+  name: "&6Тотем Драконида"
+  lore:
+    - "&7Срабатывает, когда"
+    - "&7лежит в инвентаре"
+
+witch_totem:
+  material: TOTEM_OF_UNDYING
+  name: "&5Тотем Ведьмы"
+  lore:
+    - "&7Сохраняет эффекты"
+
+random_potion:
+  material: POTION
+  name: "&b&lРандомное зелье"
+  lore:
+    - "&9&kРандомное зелье"
+    - "&9Дает 3 случайных эффекта"
+
+random_egg:
+  material: PIG_SPAWN_EGG
+  name: "&b&lРандомное яйцо"
+  lore:
+    - ""
+    - "  &9Призывает: &k1234567"
+    - ""
+
+neptune_trident:
+  material: TRIDENT
+  name: "&b&lТрезубец Нептуна"
+  lore:
+    - "&7Починка"
+    - "&7Пронзание V"
+    - "&7Верность III"
+    - "&7Канал I"
+    - "&7Прочность III"
+    - "&7Даёт рывок к цели, при успешном попадании трезубцем на расстоянии"
+  enchantments:
+    IMPALING: 5
+    LOYALTY: 3
+    CHANNELING: 1
+    MENDING: 1
+    DURABILITY: 3
+  hide-enchants: true
+
+clear_arrow:
+  material: TIPPED_ARROW
+  name: "&f&lКлирик"
+  lore:
+    - "&9Очищает все эффекты c врага"
+  potion-color: "FFFFFF"
+
+heart_of_hydra:
+  material: HEART_OF_THE_SEA
+  name: "&5Сердце Гидры"
+  lore:
+    - "При использовании сохраняет ваши вещи"
+
+kratos_axe:
+  material: NETHERITE_AXE
+  name: "&c&lТопор Кратоса"
+  lore:
+    - ""
+    - "&7Когда в руке"
+    - "&cЗамедление II"
+
+scroll_of_exp:
+  material: FLOWER_BANNER_PATTERN
+  name: "&eСвиток опыта"
+  lore:
+    - ""
+    - "  &e%bar%  "
+    - "  &70 &fꐇ  "
+    - ""
+    - ""
+    - "&9Когда во второй руке:"
+    - "  &eСобирает в себя весь опыт"
+    - ""
+    - "&9Когда в основной руке:"
+    - "&9При нажатии ПКМ:"
+    - "  &eДает вам 5 опыта"
+    - ""
+
+anti_fly:
+  material: FIREWORK_STAR
+  name: "&5Анти Полет"
+  lore:
+    - "&cПроклятье утраты"
+    - ""
+    - "&7Когда во второй руке"
+    - "&7При нажатии SHIFT:"
+    - "&9Запрещает полеты в радиусе 16 блоков"
+  victimMessage: "&5Анти Полет &7» &cВы не можете взлететь!"
+  notification:
+    sound: false
+    message: true
+    messageText: "&5Анти Полет &7» &fВы использовали &5Анти Полет"
+    title: false
+
+healing_potion:
+  material: POTION
+  name: "Целительное зелье"
+  lore:
+    - "чет там"
+
+# ==================== TrapkaRW ====================
+
+# Ловушки настраиваются в traps.yml, а не здесь.
+
+
+# ==================== IoItems (оружие и зелья) ====================
+
+rose_sword:
+  material: NETHERITE_SWORD
+  name: "&d&lМеч из Розы"
+  model-data: 103
+  lore:
+    - "&7Острота VI"
+    - "&7Прочность III"
+    - "&cПроклятие утраты"
+  enchantments:
+    DAMAGE_ALL: 6
+    DURABILITY: 3
+    VANISHING_CURSE: 1
+  hide-enchants: true
+
+easter_sword:
+  material: NETHERITE_SWORD
+  name: "&d&lПА&5&lСХ&9&lАЛ&3&lЬН&b&lЫЙ МЕЧ"
+  model-data: 104
+  lore:
+    - "&7Заговор огня II"
+    - "&7Острота VII"
+    - "&7Прочность III"
+  enchantments:
+    FIRE_ASPECT: 2
+    DAMAGE_ALL: 7
+    DURABILITY: 3
+  hide-enchants: true
+
+easter_axe:
+  material: NETHERITE_AXE
+  name: "&d&lПА&5&lСХ&9&lАЛ&3&lЬН&b&lЫЙ ТОПОР"
+  model-data: 104
+  lore:
+    - "&7Заговор огня II"
+    - "&7Острота VI"
+    - "&7Прочность III"
+  enchantments:
+    FIRE_ASPECT: 2
+    DAMAGE_ALL: 6
+    DURABILITY: 3
+  hide-enchants: true
+
+titans_armor:
+  material: POTION
+  name: "&e&lБроня Титанов"
+  lore:
+    - "&9Неизготавливаемое зелье"
+    - "&9Сопротивление III (00:45)"
+    - "&9Огнестойкость (08:20)"
+    - "&9Невидимость (01:00)"
+    - "&9Удача IV (03:20)"
+  potion-effects:
+    - "DAMAGE_RESISTANCE:2:45"
+    - "FIRE_RESISTANCE:0:500"
+    - "INVISIBILITY:0:60"
+    - "LUCK:3:200"
+  potion-color: "FFFF55"
+
+hulk_radiation:
+  material: POTION
+  name: "&a&lРадиация ХАЛКА"
+  lore:
+    - "&9Неизготавливаемое зелье"
+    - "&9Сила III (00:50)"
+    - "&9Прыгучесть (00:35)"
+    - "&9Регенерация (00:15)"
+  potion-effects:
+    - "INCREASE_DAMAGE:2:50"
+    - "JUMP:0:35"
+    - "REGENERATION:0:15"
+  potion-color: "55FF55"
+
+kryptonite:
+  material: SPLASH_POTION
+  name: "&2&lКриптонит"
+  lore:
+    - "&9Неизготавливаемое зелье"
+    - "&9Усталость (00:15)"
+    - "&9Мгновенный урон (00:00)"
+    - "&9Тошнота (01:30)"
+  potion-effects:
+    - "SLOW_DIGGING:0:15"
+    - "HARM:0:1"
+    - "CONFUSION:0:90"
+  potion-color: "00AA00"
+
+thor_healing:
+  material: POTION
+  name: "&d&lЛечение Тора"
+  lore:
+    - "&9Неизготавливаемое зелье"
+    - "&9Сила (00:50)"
+    - "&9Мгновенное исцеление III (00:00)"
+    - "&9Регенерация (00:25)"
+    - "&9Прибавка здоровья (01:00)"
+  potion-effects:
+    - "INCREASE_DAMAGE:0:50"
+    - "HEAL:2:1"
+    - "REGENERATION:0:25"
+    - "HEALTH_BOOST:0:60"
+  potion-color: "FF55FF"
+
+spider_power:
+  material: POTION
+  name: "&c&lПаучья Сила"
+  lore:
+    - "&9Неизготавливаемое зелье"
+    - "&9Скорость II (02:00)"
+    - "&9Сила II (02:00)"
+    - "&9Огнестойкость (13:20)"
+  potion-effects:
+    - "SPEED:1:120"
+    - "INCREASE_DAMAGE:1:120"
+    - "FIRE_RESISTANCE:0:800"
+  potion-color: "FF5555"
+
+# Тёмный Пульс (из IoItems)
+darkpulse:
+  material: FIREWORK_STAR
+  name: "&5&lТёмный Пульс"
+  lore:
+    - ""
+    - "&7Когда во второй руке"
+    - "&7При нажатии SHIFT:"
+    - "&9В радиусе 16 блоков"
+    - "&9Будут ослеплены все сущности"
+  cooldown: 60
+  radius: 16
+  effects:
+    - "BLINDNESS:1:15"
+  disabled-worlds:
+    - "world_spawn"
+    - "spawn"
+    - "world_boss"
+    - "boss"
+
+# ==================== nikas-items ====================
+
+trident:
+  material: TRIDENT
+  name: "&b&lТрезубец нептуна"
+  lore:
+    - "&7Починка"
+    - "&7Пронзание V"
+    - "&7Верность III"
+    - "&7Прочность III"
+    - "&7Дает рывок к цели при успешном попадании трезубцом"
+    - "&7На расстоянии"
+  enchantments:
+    CHANNELING: 1
+    IMPALING: 5
+    LOYALTY: 3
+    MENDING: 1
+    DURABILITY: 3
+  hide-enchants: true
+
+netherite_axe:
+  material: NETHERITE_AXE
+  name: "&c&lТопор кратоса"
+  lore:
+    - "&7Заговор огня II"
+    - "&7Острота VI"
+    - "&7Прочность III"
+    - ""
+    - "&7Когда в руке:"
+    - "&cЗамедление II"
+  enchantments:
+    FIRE_ASPECT: 2
+    DAMAGE_ALL: 6
+    DURABILITY: 3
+  hide-enchants: false
+
+# ==================== AnItems (доп. предметы) ====================
+
+elytra:
+  material: ELYTRA
+  name: "&3&lКрылья Ангела"
+  lore:
+    - "&7Починка"
+    - "&7Шипы I"
+    - "&7Прочность V"
+    - "&cПроклятье утраты"
+  enchantments:
+    MENDING: 1
+    THORNS: 1
+    DURABILITY: 5
+    CURSE_OF_VANISHING: 1
+  hide-enchants: true
+
+vezyn:
+  material: NETHERITE_PICKAXE
+  name: "&5&lВезунчик"
+  lore:
+    - "&7Починка"
+    - "&7Удача V"
+    - "&7Прочность III"
+    - "&cПроклятье утраты"
+  enchantments:
+    LOOT_BONUS_BLOCKS: 5
+    MENDING: 5
+    DAMAGE_ALL: 1
+    DURABILITY: 3
+    CURSE_OF_VANISHING: 1
+  hide-enchants: true
+
+firework:
+  material: FIREWORK_ROCKET
+  name: "&6Фейерверк"
+  amount: 64
+
+# ==================== Новые предметы ====================
+
+ender_axe:
+  material: NETHERITE_AXE
+  name: "&d&lЭндер-Топор"
+  model-data: 10001
+  lore:
+    - "&7Заговор огня II"
+    - "&7Острота VI"
+    - "&7Прочность III"
+  enchantments:
+    FIRE_ASPECT: 2
+    DAMAGE_ALL: 6
+    DURABILITY: 3
+  hide-enchants: true
+
+unbreakable_helmet:
+  material: GOLDEN_HELMET
+  name: "&e&lНерушимый Шлем"
+  lore:
+    - "&7Защита V"
+    - "&7Подводное дыхание III"
+    - "&cПроклятие утраты"
+    - ""
+    - "&7Неразрушаемый"
+  enchantments:
+    PROTECTION_ENVIRONMENTAL: 5
+    WATER_WORKER: 3
+    VANISHING_CURSE: 1
+  hide-enchants: true
+  unbreakable: true
+
+crimson_lotus:
+  material: NETHERITE_SWORD
+  name: "&4&lАлый Лотос"
+  model-data: 105
+  lore:
+    - "&7Заговор огня II"
+    - "&7Добыча III"
+    - "&7Острота VI"
+    - "&7Прочность III"
+  enchantments:
+    FIRE_ASPECT: 2
+    LOOT_BONUS_MOBS: 3
+    DAMAGE_ALL: 6
+    DURABILITY: 3
+  hide-enchants: true
+
+# ==================== Season (зелья) ====================
+
+summer_potion:
+  material: POTION
+  name: "&c&lЛетнее Зелье"
+  lore:
+    - "&9Неизготавливаемое зелье"
+    - "&9Скорость II (02:00)"
+    - "&9Сила II (02:00)"
+    - "&9Огнестойкость II (02:00)"
+  potion-effects:
+    - "SPEED:1:120"
+    - "INCREASE_DAMAGE:1:120"
+    - "FIRE_RESISTANCE:1:120"
+  potion-color: "FF5555"
+
+zeni_potion:
+  material: POTION
+  name: "&6&lЗелье Зени"
+  lore:
+    - "&9Неизготавливаемое зелье"
+    - "&9Сопротивление III (00:45)"
+    - "&9Прибавка здоровья IV (00:30)"
+    - "&9Слепота III (00:30)"
+    - "&7&lЗелье разработано Зени"
+  potion-effects:
+    - "DAMAGE_RESISTANCE:2:45"
+    - "HEALTH_BOOST:3:30"
+    - "BLINDNESS:2:30"
+  potion-color: "FFAA00"
+
+andreypl_potion:
+  material: POTION
+  name: "&c&lЗелье АндрейПЛа"
+  lore:
+    - "&9Неизготавливаемое зелье"
+    - "&9Скорость III (01:00)"
+    - "&9Невидимость (01:30)"
+    - "&9Сила (01:00)"
+    - "&9Прибавка здоровья (01:00)"
+    - "&7&lЗелье разработано АндреемПЛ"
+  potion-effects:
+    - "SPEED:2:60"
+    - "INVISIBILITY:0:90"
+    - "INCREASE_DAMAGE:0:60"
+    - "HEALTH_BOOST:0:60"
+  potion-color: "FF5555"
+
+netherplay_potion:
+  material: SPLASH_POTION
+  name: "&2&lЗелье НезерПлея"
+  lore:
+    - "&9Неизготавливаемое зелье"
+    - "&9Слепота III (00:30)"
+    - "&9Отравление III (00:30)"
+    - "&9Тошнота (00:30)"
+    - "&7&lЗелье разработано НезерПлеем"
+  potion-effects:
+    - "BLINDNESS:2:30"
+    - "POISON:2:30"
+    - "CONFUSION:0:30"
+  potion-color: "00AA00"
+
+domer_potion:
+  material: POTION
+  name: "&f&lЗелье Домера"
+  lore:
+    - "&9Неизготавливаемое зелье"
+    - "&9Сила III (01:00)"
+    - "&9Свечение (05:00)"
+    - "&9Скорость III (01:00)"
+    - "&9Иссушение (00:40)"
+    - "&7&lЗелье разработано Домером"
+  potion-effects:
+    - "INCREASE_DAMAGE:2:60"
+    - "GLOWING:0:300"
+    - "SPEED:2:60"
+    - "WITHER:0:40"
+  potion-color: "FFFFFF"
+
+beff_potion:
+  material: SPLASH_POTION
+  name: "&d&lЗелье Беффа"
+  lore:
+    - "&9Неизготавливаемое зелье"
+    - "&9Прибавка здоровья III (00:30)"
+    - "&9Мгновенное исцеление IV (00:00)"
+    - "&9Регенерация III (00:30)"
+    - "&9Слабость (01:00)"
+    - "&7&lЗелье разработано Беффом"
+  potion-effects:
+    - "HEALTH_BOOST:2:30"
+    - "HEAL:3:1"
+    - "REGENERATION:2:30"
+    - "WEAKNESS:0:60"
+  potion-color: "FF55FF"
+
+# ==================== Из папки Предметы (недостающие) ====================
+
+gloom_essence:
+  material: SPLASH_POTION
+  name: "&8&lЭссенция Кромешника"
+  lore:
+    - "&8Мощное зелье тьмы"
+    - "&7Эффекты:"
+    - "&c- Slowness III (1:00)"
+    - "&c- Instant Damage"
+    - "&c- Nausea (1:00)"
+    - "&c- Blindness (0:45)"
+    - "&c- Wither (0:45)"
+  potion-effects:
+    - "SLOW:2:60"
+    - "HARM:0:1"
+    - "CONFUSION:0:60"
+    - "BLINDNESS:0:45"
+    - "WITHER:0:45"
+  potion-color: "1A1A1A"
+
+# ==================== Оружие ====================
+
+reaper_scythe:
+  material: NETHERITE_AXE
+  name: "&c&lКоса Жнеца"
+  model-data: 100
+  lore:
+    - "&7Заговор Огня II"
+    - "&7Острота VI"
+    - "&cЛегендарный предмет выкованный Богом Смерти"
+  enchantments:
+    FIRE_ASPECT: 2
+    DAMAGE_ALL: 6
+  hide-enchants: true
+
+# ==================== Хеллоуинские зелья ====================
+
+garlic_potion:
+  material: POTION
+  name: "&f&lЧесночное Зелье"
+  lore:
+    - "&9Неизготавливаемое зелье"
+    - "&9Невидимость (02:00)"
+    - "&9Огнестойкость (08:20)"
+    - "&9Регенерация (01:20)"
+    - "&9Прибавка здоровья (01:20)"
+    - "&9Сопротивление (01:20)"
+    - "&9Отравление (01:20)"
+  potion-effects:
+    - "INVISIBILITY:0:120"
+    - "FIRE_RESISTANCE:0:500"
+    - "REGENERATION:0:80"
+    - "HEALTH_BOOST:0:80"
+    - "DAMAGE_RESISTANCE:0:80"
+    - "POISON:0:80"
+  potion-color: "FFFFEE"
+
+alucard_potion:
+  material: POTION
+  name: "&c&lЗелье Алукарда"
+  lore:
+    - "&9Неизготавливаемое зелье"
+    - "&9Скорость III (02:30)"
+    - "&9Сила III (02:30)"
+    - "&9Регенерация (00:15)"
+    - "&9Огнестойкость (09:20)"
+    - "&9Слепота (00:45)"
+  potion-effects:
+    - "SPEED:2:150"
+    - "INCREASE_DAMAGE:2:150"
+    - "REGENERATION:0:15"
+    - "FIRE_RESISTANCE:0:560"
+    - "BLINDNESS:0:45"
+  potion-color: "FF5555"
+
+nightmare_essence:
+  material: SPLASH_POTION
+  name: "&5&lЭссенция Кошмара"
+  lore:
+    - "&9Неизготавливаемое зелье"
+    - "&9Медлительность III (01:00)"
+    - "&9Мгновенный урон (∞)"
+    - "&9Тошнота (01:00)"
+    - "&9Слепота (00:45)"
+    - "&9Иссушение (00:45)"
+  potion-effects:
+    - "SLOW:2:60"
+    - "HARM:0:1"
+    - "CONFUSION:0:60"
+    - "BLINDNESS:0:45"
+    - "WITHER:0:45"
+  potion-color: "AA00AA"
+
+shrek_arrow:
+  material: TIPPED_ARROW
+  name: "&6&lСтрела Шрека"
+  lore:
+    - "&cЗамедление (0:16)"
+    - "&cТошнота (0:16)"
+    - "&cСлепота (0:16)"
+  potion-effects:
+    - "SLOW:0:16"
+    - "CONFUSION:0:16"
+    - "BLINDNESS:0:16"
+  potion-color: "55AA00"

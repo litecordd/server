@@ -1,0 +1,51 @@
+id: kirka_kamenschika
+required_chain: mine
+result:
+  ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: NETHERITE_PICKAXE
+  meta:
+    ==: ItemMeta
+    meta-type: UNSPECIFIC
+    display-name: '{"extra":[{"text":"Кирка Каменщика"}],"text":""}'
+    enchants:
+      DIG_SPEED: 10
+      DURABILITY: 3
+    internal: H4sIAAAAAAAA/+NiYOBg4Coqj88sSc21ykxhYC/ITM5OrEhlAADD9Ig3GgAAAA==
+ingredients:
+  '0':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: RESPAWN_ANCHOR
+  '1':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHER_STAR
+  '2':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: RESPAWN_ANCHOR
+  '3':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHERITE_PICKAXE
+  '4':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: BEACON
+  '5':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHERITE_PICKAXE
+  '6':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHERITE_INGOT
+  '7':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHERITE_INGOT
+  '8':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHERITE_INGOT

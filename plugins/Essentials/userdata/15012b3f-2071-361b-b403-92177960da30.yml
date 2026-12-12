@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 5.44.170.160
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1783624477221
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1783627887413
+  login: 1783627773509
+money: '28.0'
+last-account-name: parasnomia
+lastlocation:
+  world: 3041ef1a-21e9-40c1-9357-32a250de480c
+  world-name: world_spawn
+  x: -0.7511841221214166
+  y: 69.48249998688698
+  z: 13.77527253541927
+  yaw: 226.29052734375
+  pitch: -35.81958770751953
+logoutlocation:
+  world: 3041ef1a-21e9-40c1-9357-32a250de480c
+  world-name: world_spawn
+  x: -15.474529903506989
+  y: 68.5
+  z: 0.5045855720393237
+  yaw: 88.49560546875
+  pitch: 54.599639892578125

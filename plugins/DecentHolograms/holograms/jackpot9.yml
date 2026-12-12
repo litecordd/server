@@ -1,0 +1,18 @@
+location: world_spawn:172.162:68.486:-8.506
+enabled: true
+display-range: 24
+update-range: 24
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&6&lТри в ряд'
+    height: 0.3
+  - content: '&r'
+    height: 0.3
+  - content: '&b&lТекущий джекпот: &6%nCasino_jackpot_9%'
+    height: 0.3
+  - content: '&b&lСтавка: &61.000'
+    height: 0.3
+  actions: {}

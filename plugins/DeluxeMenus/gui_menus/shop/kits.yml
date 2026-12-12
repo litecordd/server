@@ -1,0 +1,242 @@
+menu_title: '&r&#ffffffꈁꀀꈂꌶꈂꀁ&r&0ꈃꄅ&r'
+open_command: kitshop
+size: 53
+items:
+  'start':
+    material: light_gray_shulker_box
+    slot: 20
+    display_name: '&7Начальный набор'
+    lore:
+    - ''
+    - ' &fЦена: &69 &6ꐃ'
+    - ''
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 9'
+    - '[console] rwkits give %player_name% start'
+    - '[close]'
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 9
+          deny_commands:
+          - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+          - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+  'hero':
+    material: blue_shulker_box
+    slot: 21
+    display_name: '&7Набор &9&lHERO'
+    lore:
+    - ''
+    - ' &fЦена: &619 &6ꐃ'
+    - ''
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 19'
+    - '[console] rwkits give %player_name% hero'
+    - '[close]'
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 19
+          deny_commands:
+          - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+          - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+  'titan':
+    material: yellow_shulker_box
+    slot: 22
+    display_name: '&7Набор &e&lTITAN'
+    lore:
+    - ''
+    - ' &fЦена: &649 &6ꐃ'
+    - ''
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 49'
+    - '[console] rwkits give %player_name% titan'
+    - '[close]'
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 49
+          deny_commands:
+          - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+          - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+  'avenger':
+    material: lime_shulker_box
+    slot: 23
+    display_name: '&7Набор &a&lAVENGER'
+    lore:
+    - ''
+    - ' &fЦена: &679 &6ꐃ'
+    - ''
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 79'
+    - '[console] rwkits give %player_name% avenger'
+    - '[close]'
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 79
+          deny_commands:
+          - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+          - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+  'overlord':
+    material: cyan_shulker_box
+    slot: 24
+    display_name: '&7Набор &b&lOVERLORD'
+    lore:
+    - ''
+    - ' &fЦена: &6109 &6ꐃ'
+    - ''
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 109'
+    - '[console] rwkits give %player_name% overlord'
+    - '[close]'
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 109
+          deny_commands:
+          - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+          - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+  'magister':
+    material: orange_shulker_box
+    slot: 29
+    display_name: '&7Набор &6&lMAGISTER'
+    lore:
+    - ''
+    - ' &fЦена: &6249 &6ꐃ'
+    - ''
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 249'
+    - '[console] rwkits give %player_name% magister'
+    - '[close]'
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 249
+          deny_commands:
+          - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+          - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+  'imperator':
+    material: red_shulker_box
+    slot: 30
+    display_name: '&7Набор &c&lIMPERATOR'
+    lore:
+    - ''
+    - ' &fЦена: &6499 &6ꐃ'
+    - ''
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 499'
+    - '[console] rwkits give %player_name% imperator'
+    - '[close]'
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 499
+          deny_commands:
+          - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+          - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+  'dragon':
+    material: purple_shulker_box
+    slot: 31
+    display_name: '&7Набор &d&lDRAGON'
+    lore:
+    - ''
+    - ' &fЦена: &6699 &6ꐃ'
+    - ''
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 699'
+    - '[console] rwkits give %player_name% dragon'
+    - '[close]'
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 699
+          deny_commands:
+          - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+          - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+  'plus':
+    material: orange_shulker_box
+    slot: 32
+    display_name: '&7Набор &4&lPLUS'
+    lore:
+    - ''
+    - ' &fЦена: &6399 &6ꐃ'
+    - ''
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 399'
+    - '[console] rwkits give %player_name% plus'
+    - '[close]'
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 399
+          deny_commands:
+          - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+          - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+  'pluspro':
+    material: red_shulker_box
+    slot: 33
+    display_name: '&7Набор &4&lPLUSPRO'
+    lore:
+    - ''
+    - ' &fЦена: &6999 &6ꐃ'
+    - ''
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 999'
+    - '[console] rwkits give %player_name% pluspro'
+    - '[close]'
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 999
+          deny_commands:
+          - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+          - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+  'back':
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+      - '[openguimenu] shop'
+  'info':
+    material: CLOCK
+    model_data: 10001
+    slot: 53
+    display_name: '&6ИНФОРМАЦИЯ'
+    lore:
+      - ''
+      - '&f Ваш баланс: &6%playerpoints_points_formatted% &fꐃ'
+      - ''
+      - '&7Пополнить баланс можно'
+      - '&7на сайте: &6NeiroDev.fun'

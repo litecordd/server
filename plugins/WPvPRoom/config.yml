@@ -1,0 +1,87 @@
+# ============================================================ #
+#                 Конфигурация WPvPRoom                      #
+# ============================================================ #
+
+spawn:
+  world: "world_spawn"
+  x: 0
+  y: 69
+  z: 0
+  yaw: 90
+  pitch: 0
+
+game:
+  play_time: 300
+  time_left: 30
+
+cancel_teleport: true
+cancel_commands: true
+
+rooms:
+  room_1:
+    room:
+      pos1:
+        world: "world_spawn"
+        x: -34
+        y: 61
+        z: 20
+      pos2:
+        world: "world_spawn"
+        x: -41
+        y: 67
+        z: 8
+    door:
+      block: LIGHT_GRAY_STAINED_GLASS
+      pos1:
+        world: "world_spawn"
+        x: -40
+        y: 66
+        z: 8
+      pos2:
+        world: "world_spawn"
+        x: -36
+        y: 61
+        z: 8
+  room_2:
+    room:
+      pos1:
+        world: "world_spawn"
+        x: -42
+        y: 61
+        z: -20
+      pos2:
+        world: "world_spawn"
+        x: -35
+        y: 67
+        z: -8
+    door:
+      block: LIGHT_GRAY_STAINED_GLASS
+      pos1:
+        world: "world_spawn"
+        x: -40
+        y: 61
+        z: -8
+      pos2:
+        world: "world_spawn"
+        x: -36
+        y: 66
+        z: -8
+
+messages:
+  join: "&6NeiroDev &7» &fВы вошли в PVP кабинку!"
+  exit: "&6NeiroDev &7» &fВы покинули PVP кабинку!"
+  busy: "&6NeiroDev &7» &fКабинка занята!"
+  start: "&6NeiroDev &7» &fPVP началось!"
+  info: "&6NeiroDev &7» &fPVP закончится через &6{time} &fсек."
+  win: "&6NeiroDev &7» &fВы выиграли своего оппонента."
+  lose: "&6NeiroDev &7» &fВы проиграли своему оппоненту."
+  draw: "&6NeiroDev &7» &fВремя вышло! Ничья."
+  teleport: "&6NeiroDev &7» &fУ вас осталось &6{time} &fсек. чтобы подобрать ресурсы."
+  no_teleport: "&6NeiroDev &7» &fНельзя телепортироваться из кабинки."
+  no_command: "&6NeiroDev &7» &cНельзя использовать команды во время PVP."
+  opponent_left: "&6NeiroDev &7» &fВаш оппонент покинул кабинку, вы победили!"
+  third_player: "&6NeiroDev &7» &fКомната уже заполнена!"
+  command_blocked: "&6NeiroDev &7» &cКоманды заблокированы во время PVP!"
+  teleport_blocked: "&6NeiroDev &7» &cТелепортация заблокирована во время PVP!"
+  item_blocked: "&6NeiroDev &7» &cИспользование этого предмета заблокировано во время PVP!"
+  drop_blocked: "&6NeiroDev &7» &cВ этой зоне нельзя выбрасывать предметы!" 

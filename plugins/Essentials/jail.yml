@@ -1,0 +1,33 @@
+jails:
+  '1':
+    world: 80401bfc-50f0-479f-b28b-3a1c2b5accfa
+    world-name: world
+    x: -1268.5680358995553
+    y: 64.0
+    z: -1570.8811491943723
+    yaw: 57.0587158203125
+    pitch: 14.87988567352295
+  obezm:
+    world: d86ec1ab-9580-4f42-9edf-6badc97ecfcc
+    world-name: spawn
+    x: -31.69999998807907
+    y: 83.0
+    z: 9.664917243904135
+    yaw: 270.8763427734375
+    pitch: -4.5381317138671875
+  soft:
+    world: 2f6d988a-d5ad-481a-ab67-6f3d40c41308
+    world-name: world
+    x: -479.5
+    y: 67.0
+    z: 1860.5
+    yaw: -137.25071716308594
+    pitch: 20.69997787475586
+  spawn:
+    world: 12402fe7-6d0c-444f-80f5-d1e79e8143ee
+    world-name: world_spawn
+    x: 149.5282530728749
+    y: 47.0
+    z: 150.44024354416604
+    yaw: -181.09478759765625
+    pitch: 4.811656475067139

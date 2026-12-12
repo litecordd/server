@@ -1,0 +1,16 @@
+location: world_spawn:12.441:71.896:-5.413
+enabled: true
+display-range: 24
+update-range: 24
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&7[&#FB5B29&lХалява&7]'
+    height: 0.3
+  - content: '&fКликай &#FB5B29&lПКМ &fпо &#AAAAAA&lП&#9C9C9C&lр&#8E8E8E&lи&#808080&lз&#717171&lр&#636363&lа&#555555&lк&#555555&lу&f!'
+    height: 0.3
+  - content: '&fБесплатные &nнаграды'
+    height: 0.3
+  actions: {}

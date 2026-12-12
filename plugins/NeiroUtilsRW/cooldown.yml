@@ -1,0 +1,38 @@
+# NeiroUtilsRW — Конфиг клоудаунов
+# Authors: YThome123
+
+in-cooldown: "&6NeiroDev &7» &fПожалуйста, подождите еще &6%cooldown%&f!"
+permission: "&6NeiroDev &7» &cУ вас нет прав"
+
+second: "сек."
+minute: "мин."
+hours: "ч."
+day: "д."
+
+commands:
+  /bc:
+    cooldown: 3600
+  /broadcast:
+    cooldown: 3600
+  /msg:
+    cooldown: 5
+  /m:
+    cooldown: 5
+  /tell:
+    cooldown: 5
+  /fly:
+    cooldown: 15
+  /god:
+    cooldown: 15
+  /warp:
+    cooldown: 5
+  /spec:
+    cooldown: 30
+  /lightning:
+    cooldown: 60
+  /thor:
+    cooldown: 60
+  /thunder:
+    cooldown: 60
+  /home:
+    cooldown: 3

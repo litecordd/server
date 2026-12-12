@@ -1,0 +1,40 @@
+menu_title: '&fꈁꀀꈂꌨꈂꀁ&0ꈃꄢ'
+size: 54
+items:
+  confirm:
+    material: lime_concrete
+    slots:
+    - 20
+    - 21
+    - 29
+    - 30
+    display_name: '&a&lПодтвердить'
+    lore:
+    - ''
+    - ' &fНажмите чтобы &aподтвердить &fпокупку'
+    click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 299
+          deny_commands:
+            - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+            - '[message] &6Риллики &7» &fПриобрести рилики можно на сайте &6reallyworld.ru'    
+    click_commands:  
+      - '[console] points take %player_name% 299'
+      - '[console] logsub give %player_name% 1month '
+      - '[close]'
+  dont_confirm:
+    material: red_concrete
+    slots:
+    - 23
+    - 24
+    - 32
+    - 33
+    display_name: '&c&lОтказаться'
+    lore:
+    - ''
+    - ' &fНажмите чтобы &cотказаться от &fпокупки'
+    click_commands: 
+    - '[openguimenu] sub_menu'

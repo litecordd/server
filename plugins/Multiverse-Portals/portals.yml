@@ -1,0 +1,31 @@
+portals:
+  end:
+    entryfee:
+      amount: 0.0
+    safeteleport: true
+    teleportnonplayers: false
+    handlerscript: ''
+    location: 2.0,65.0,29.0:11.0,65.0,37.0
+    world: world_spawn
+    destination: world_the_end
+    owner: ''
+  rtp:
+    entryfee:
+      amount: 0.0
+    safeteleport: true
+    teleportnonplayers: false
+    handlerscript: ''
+    location: -14.0,65.0,35.0:-4.0,65.0,43.0
+    world: world_spawn
+    destination: world
+    owner: ''
+  nether:
+    entryfee:
+      amount: 0.0
+    safeteleport: true
+    teleportnonplayers: false
+    handlerscript: ''
+    location: -21.0,65.0,19.0:-11.0,65.0,27.0
+    world: world_spawn
+    destination: world_nether
+    owner: ''

@@ -1,0 +1,168 @@
+menu_title: "§fꈁꀀꈂꌀꈂꀁ§0ꈃꄅ"
+open_command: shop
+size: 54
+items:
+  'a':
+    material: TUBE_CORAL
+    slot: 22
+    display_name: "&6&lСезонные предметы"
+    lore:
+      - ""
+      - "&7В этом разделе ты сможешь купить уникальные"
+      - "&7сезонные предметы для успешного пвп"
+      - ""
+      - "&eНажми, чтобы открыть"
+    click_commands:
+      - '[openguimenu] shop_season'
+  'b':
+    material: PAPER
+    slot: 21
+    display_name: "&6&lОружие и инструменты"
+    lore:
+      - ""
+      - "&7Здесь вы можете купить"
+      - "&7Уникальное оружие и инструменты"
+      - ""
+      - "&eНажми, чтобы открыть"
+    model_data: 10102
+    click_commands:
+      - '[openguimenu] shop_weapon'
+  'c':
+    material: END_PORTAL_FRAME
+    slot: 30
+    display_name: "&6&lПрокачка Эндерчеста"
+    lore:
+      - ""
+      - "&7Не хватает слотов в эндерчесте?"
+      - "&7Здесь можно прокачать кол-во"
+      - "&7строк в сундуке"
+      - ""
+      - "&eНажми, чтобы открыть"
+    model_data: 10111
+    click_commands:
+      - '[player] nenderchest buy'
+  'd':
+    material: WHEAT
+    slot: 20
+    display_name: "&6&lВсе для PVE"
+    lore:
+      - ""
+      - "&7Печки, зельеварки и шары"
+      - "&7Которые помогут вам с"
+      - "&7Развитием на сервере"
+      - ""
+      - "&eНажми, чтобы открыть"
+    model_data: 10101
+    click_commands:
+      - '[openguimenu] shop_pve'
+  'e':
+    material: ENDER_EYE
+    slot: 13
+    display_name: "&6&lШары"
+    lore:
+      - ""
+      - "&7Хочешь быть сильнее в ПВП?"
+      - "&7Эффекты данных шаров"
+      - "&7тебе несомненно помогут"
+      - ""
+      - "&eНажми, чтобы открыть"
+    model_data: 10104
+    click_commands:
+      - '[openguimenu] shop_balls'
+  'f':
+    material: EGG
+    slot: 14
+    display_name: "&6&lСпавнеры"
+    lore:
+      - ""
+      - "&7Нужна фармилка с мобов?"
+      - "&7Спавнеры продаются"
+      - "&7здесь"
+      - ""
+      - "&eНажми, чтобы открыть"
+    model_data: 10103
+    click_commands:
+      - '[openguimenu] shop_spawners'
+  'g':
+    material: CLAY_BALL
+    slot: 24
+    display_name: "&6&lАуры"
+    lore:
+      - ""
+      - "&7Хочешь купить себе ауры?"
+      - "&7Тут ты сможешь их себе купить"
+      - ""
+      - "&eНажми, чтобы открыть"
+    model_data: 10109
+    click_commands:
+      - '[openguimenu] shop_auras'
+  'h':
+    material: DIAMOND_SWORD
+    slot: 12
+    display_name: "&6&lВсё для грифа"
+    lore:
+      - ""
+      - "&7Тут всё самое необходимое"
+      - "&7Для успешного грифа"
+      - ""
+      - "&eНажми, чтобы открыть"
+    model_data: 10100
+    click_commands:
+      - '[openguimenu] shop_grief'
+  'i':
+    material: BOOK
+    slot: 23
+    display_name: "&6&lТёмный маг"
+    lore:
+      - ""
+      - "&7Хочешь улучшить предмет на особое зачарование?"
+      - "&7Тут ты сможешь его себе купить"
+      - ""
+      - "&eНажми, чтобы открыть"
+    model_data: 10107
+    click_commands:
+      - '[openguimenu] shop_mage'
+  'j':
+    material: SHULKER_SHELL
+    slot: 32
+    display_name: "&6&lКиты"
+    lore:
+      - ""
+      - "&7Здесь можно приобрести"
+      - "&7любой кит с сервера"
+      - ""
+      - "&eНажми, чтобы открыть"
+    model_data: 10105
+    click_commands:
+      - '[openguimenu] shop_kits'
+  'k':
+    material: CLOCK
+    slot: 53
+    display_name: "&6ИНФОРМАЦИЯ"
+    lore:
+      - ""
+      - "&8 &fВаш баланс: &63 &fꐃ"
+      - ""
+      - "&7Пополнить баланс можно"
+      - "&7на сайте: &6NeiroDev.fun"
+    model_data: 10001
+  'l':
+    material: ARROW
+    slot: 45
+    display_name: "&6Назад"
+    model_data: 10002
+  'm':
+    material: GLASS_BOTTLE
+    slot: 31
+    display_name: "&6&lДонат зелья"
+    lore:
+      - ""
+      - "&7Хочешь получить преимущество"
+      - "&7в PvP и PvE?"
+      - "&7Тут ты можешь купить самые полезные"
+      - "&7зелья и стрелы"
+      - ""
+      - "&eНажми, чтобы открыть"
+    model_data: 10110
+    click_commands:
+      - '[openguimenu] shop_potions'

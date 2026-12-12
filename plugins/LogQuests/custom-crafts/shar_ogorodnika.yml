@@ -1,0 +1,68 @@
+id: shar_ogorodnika
+required_chain: farm
+result:
+  ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: PLAYER_HEAD
+  meta:
+    ==: ItemMeta
+    meta-type: SKULL
+    display-name: '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"green","text":"Шар
+      Огородника"}],"text":""}'
+    lore:
+    - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Удача
+      III (На растения)"}],"text":""}'
+    - '{"text":""}'
+    - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Когда
+      во второй руке"}],"text":""}'
+    - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"При
+      нажатии SHIFT:"}],"text":""}'
+    - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"Выращивает
+      растения вокруг вас"}],"text":""}'
+    internal: H4sIAAAAAAAA/02PsVKDQBRFn47ORNTOsbHxE0ggOCkZDckyYTGEsLBdQjYGeMQMgUS28hssrWystfZLtPBfpLS799zTXAVAgbNJViHeF4/LBIUCSpM2oigTsT2BVimeyqoQWwUADlpwHMywEvApalvl4UpdhDbGNTGa7k9UdEm6uSHroJ7fEoPkzT40jVHd++d2yxnrYqTZK74eV/M8UEeah2LoteN8unOZlTuS6JF80KLU7Lh3033D0sjPdEd6yHMr5X6/S2W8p4wjZWOVp6ZOZV9zpJXQDqkdRjPXx8RlPOMDJ1mG7R7AKRySRXPi6OL9+uvlcvD99vx6/vNx9QvwBx3LsHQGAQAA
+ingredients:
+  '0':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: SWEET_BERRIES
+  '1':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: MELON_SLICE
+  '2':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: CHORUS_FRUIT
+  '3':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: BEETROOT
+  '4':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: BUBBLE_CORAL
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"dark_purple","text":"Осколок
+        Энда"}],"text":""}'
+      enchants:
+        DURABILITY: 1
+      ItemFlags:
+      - HIDE_ENCHANTS
+  '5':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: COOKIE
+  '6':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: POTATO
+  '7':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: CARROT
+  '8':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: CAKE

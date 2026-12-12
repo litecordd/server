@@ -1,0 +1,81 @@
+# DeluxeMenus 1.14.0-Release main configuration file
+# 
+# A full wiki on how to use this plugin can be found at:
+# https://wiki.helpch.at/clips-plugins/deluxemenus
+
+check_updates: false
+debug: LOW
+use_admin_commands_in_menus_list: false
+menus_list_page_size: 10
+metas_list_page_size: 15
+gui_menus:
+  free_reward:
+    file: free_reward.yml
+  codes:
+    file: codes.yml
+  main_free:
+    file: main_free.yml
+  case:
+    file: case.yml
+  kits:
+    file: kits/kits.yml
+  menu:
+    file: menu.yml
+  events:
+    file: events.yml
+  rewards:
+    file: rewards.yml
+  enderchest:
+    file: enderchest.yml
+  jobs:
+    file: jobs.yml
+  donate:
+    file: donate.yml
+  shop:
+    file: shop.yml
+  rtp:
+    file: rtp.yml
+  guide:
+    file: guide.yml
+  contracts:
+    file: contracts.yml
+  warps:
+    file: warps.yml
+  donateservice:
+    file: donateservice.yml
+  sub_menu:
+    file: rwplus/sub_menu.yml
+  sub_buy:
+    file: rwplus/sub_buy.yml
+  1_month:
+    file: rwplus/1_month.yml
+  3_month:
+    file: rwplus/3_month.yml
+  6_month:
+    file: rwplus/6_month.yml
+  warps_server:
+    file: warps_server.yml
+  shop_grief:
+    file: shop/grief.yml
+  shop_balls:
+    file: shop/balls.yml
+  shop_spawners:
+    file: shop/spawners.yml
+  shop_pve:
+    file: shop/pve.yml
+  shop_weapon:
+    file: shop/weapon.yml
+  shop_trident:
+    file: shop/trident.yml
+  shop_season:
+    file: shop/season.yml
+  shop_mage:
+    file: shop/mage.yml
+  shop_auras:
+    file: shop/auras.yml
+  shop_potions:
+    file: shop/potions.yml
+  shop_boosters:
+    file: shop/boosters.yml
+  shop_kits:
+    file: shop/kits.yml

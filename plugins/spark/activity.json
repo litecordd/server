@@ -1,0 +1,15 @@
+[
+  {
+    "user": {
+      "type": "player",
+      "name": "neizvestni",
+      "uniqueId": "b55c2f8b-8b59-3834-9366-6a428b595770"
+    },
+    "time": 1780653022987,
+    "type": "Profiler (live)",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/68H95WYDZ5"
+    }
+  }
+]

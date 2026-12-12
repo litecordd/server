@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 78.140.39.98
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1783677197493
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1783680029900
+  login: 1783679997575
+money: '100000.0'
+last-account-name: YThome123
+lastlocation:
+  world: 3041ef1a-21e9-40c1-9357-32a250de480c
+  world-name: world_spawn
+  x: -80.26985330916425
+  y: 21.0
+  z: -1.7491936526181022
+  yaw: 85.4206771850586
+  pitch: 24.563119888305664
+logoutlocation:
+  world: 3041ef1a-21e9-40c1-9357-32a250de480c
+  world-name: world_spawn
+  x: -38.770945427054016
+  y: 61.0
+  z: -0.9354617483870495
+  yaw: -257.38641357421875
+  pitch: 14.726917266845703

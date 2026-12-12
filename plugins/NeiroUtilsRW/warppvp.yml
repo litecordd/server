@@ -1,0 +1,25 @@
+# NeiroUtilsRW — Конфиг warppvp и /pvp
+# Authors: YThome123
+
+region: pvp
+pvp-command-control:
+  enabled: true
+  blocked-commands:
+  - fly
+  - god
+  disabled-message: '&6PVP &7» &cЭта команда отключена в PvP регионе!'
+matchmaking:
+  enabled: true
+  world: world
+  spawn-radius: 120
+  waiting-message: '&6PVP &7» &fВы встали в очередь. Ожидайте соперника...'
+  already-in-queue: '&6PVP &7» &cВы уже в очереди!'
+  opponent-found: '&6PVP &7» &aСоперник найден!'
+  world-not-found: '&6PVP &7» &cМир для PvP не найден.'
+  queue-left-message: '&6PVP &7» &fВы покинули очередь PvP.'
+headLore:
+- ''
+- §cНажмите, чтобы начать PVP
+- ' '
+pvpTitle: §0§lPVP §6 §8Ожидание...
+selfPvp: ''

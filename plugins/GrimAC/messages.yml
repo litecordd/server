@@ -1,0 +1,69 @@
+prefix: "&6NeiroDev &8»"
+
+alerts-enabled: "%prefix% &aОповещения включены"
+alerts-disabled: "%prefix% &cОповещения отключены"
+
+verbose-enabled: "%prefix% &aVerbose включён"
+verbose-disabled: "%prefix% &cVerbose выключен"
+
+brands-enabled: "%prefix% &aПоказ клиентов включён"
+brands-disabled: "%prefix% &cПоказ клиентов выключен"
+
+client-brand-format: "%prefix% &fИгрок &e%player% &fзашёл с клиентом &b%brand%"
+
+console-specify-target: "%prefix% &cКонсоль должна указать игрока!"
+reloading: "%prefix% &7Перезагрузка конфигурации..."
+reloaded: "%prefix% &aКонфигурация перезагружена."
+reload-failed: "%prefix% &cОшибка перезагрузки."
+
+player-not-found: "%prefix% &cИгрок не найден!"
+player-not-this-server: "%prefix% &cИгрок не на этом сервере!"
+
+cannot-run-on-self: "%prefix% &cНельзя использовать на себе!"
+run-as-player: "%prefix% &cКоманда только для игроков!"
+run-as-player-or-console: "%prefix% &cКоманда только для игрока или консоли!"
+
+upload-log: "%prefix% &aЛог загружен: %url%"
+upload-log-start: "%prefix% &7Загрузка лога..."
+upload-log-not-found: "%prefix% &cЛог не найден."
+upload-log-upload-failure: "%prefix% &cОшибка загрузки лога."
+
+disconnect:
+  timeout: "&6NeiroDev &8» &cВы были кикнуты за тайм-аут."
+  closed: "&6NeiroDev &8» &cСоединение закрыто."
+  error: "&6NeiroDev &8» &cОшибка обработки пакетов."
+  blacklisted-forge: "&6NeiroDev &8» &cЭта версия Forge запрещена."
+
+alerts-format: "%prefix% &f%player% &cобнаружен &f%check_name% &7(x&c%vl%&7) &8%verbose%"
+alerts-format-proxy: "%prefix% &c[proxy] &f%player% &cобнаружен &f%check_name% &7(x&c%vl%&7)"
+
+experimental-symbol: "*"
+
+profile:
+  - "&7&m-------------------------"
+  - "%prefix% &fПрофиль игрока &e%player%"
+  - "&6Пинг: &f%ping%"
+  - "&6Версия: &f%version%"
+  - "&6Клиент: &f%brand%"
+  - "&6Чувствительность X: &f%h_sensitivity%%"
+  - "&6Чувствительность Y: &f%v_sensitivity%%"
+  - "&7&m-------------------------"
+
+help:
+  - "&7&m-------------------------"
+  - "&6/grim alerts &7- включить/выключить оповещения"
+  - "&6/grim brands &7- показать клиент игрока"
+  - "&6/grim profile <игрок> &7- информация о игроке"
+  - "&6/grim help &7- помощь"
+  - "&6/grim reload &7- перезагрузить конфиг"
+  - "&6/grim spectate <игрок> &7- наблюдать за игроком"
+  - "&6/grim verbose &7- показать все детекты"
+  - "&6/grim history <player> &7- история нарушений"
+  - "&7&m-------------------------"
+
+grim-history-load-failure: "%prefix% &cОшибка загрузки истории!"
+grim-history-disabled: "%prefix% &cИстория отключена!"
+
+grim-history-header: "%prefix% &fИстория игрока &e%player% &7(%page%/%maxPages%)"
+
+grim-history-entry: "%prefix% &7[&f%server%&7] &c%check% &7(x&c%vl%&7) &8%verbose% &7(&f%timeago% назад&7)"

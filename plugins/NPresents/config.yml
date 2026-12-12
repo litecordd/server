@@ -1,0 +1,55 @@
+# ====================================
+#    NPresents v2.0 - Easter Edition
+# ====================================
+
+# --- Language: "ru" or "en" ---
+language: "ru"
+
+# --- Cooldown settings ---
+cooldownForNew: true          # Require cooldown for new players
+timeForBreak: 900             # Cooldown in seconds
+reloadOnQuit: false           # Reset cooldown on disconnect
+
+# --- Database ---
+database: "SQLite"            # "SQLite" or "YAML"
+
+# --- Final reward (when all eggs collected) ---
+finalReward: true
+finalRewardCommand: "ncase give %player% leto 3"
+
+# --- Reward settings ---
+reward:
+  sendMessage: true
+  sendTitle: true
+  playSound: true
+  sound: "ENTITY_FIREWORK_ROCKET_BLAST"
+  animation: true
+  animationParticle: "FLAME"
+
+  # ═══════════════════════════════════════════
+  #  ANIMATION TYPES — 19 variants
+  # ═══════════════════════════════════════════
+  #
+  # ── Universal (4) ──
+  #  RISE_AND_EXPLODE   — Rise with spiral particles + explosion
+  #  SPIRAL_UP          — Spiral rise with END_ROD
+  #  FIREWORK_BURST     — Quick launch + firework
+  #  BOUNCE_FADE        — Bounces with fading
+  #
+  # ── Halloween (5) ──
+  #  GHOST_FLOAT / SOUL_DRAIN / BAT_SWARM / WITCH_CAULDRON / PUMPKIN_SMASH
+  #
+  # ── New Year (5) ──
+  #  CONFETTI_POP / SNOWFLAKE_RISE / CHAMPAGNE_BURST / CLOCK_COUNTDOWN / STAR_TRAIL
+  #
+  # ── Easter (5) ──
+  #  EGG_CRACK / RAINBOW_ARC / BUNNY_HOP / FLOWER_BLOOM / SPRING_BREEZE
+  #
+  # Test: /nPresent test list
+  #       /nPresent test GHOST_FLOAT
+  # ═══════════════════════════════════════════
+  animationType: "EGG_CRACK"
+
+# --- Egg texture (base64) ---
+present:
+  texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjYxYTUxYmMxMTA2MDY5NjRmZTJhZTFlMzE1MTZkN2Y1MWJlYWJjYzU4ZDE0NDFiNjhjNWM0NzM3MjQ5NjkyMiJ9fX0="

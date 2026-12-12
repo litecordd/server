@@ -1,0 +1,24 @@
+# NeiroUtilsRW — Конфиг бассейнов (Pool)
+# Authors: YThome123
+
+pools:
+  default:
+    region: afk
+    command:
+      enabled: false
+      default: "give %p diamond 1"
+    interval: 600
+    reward-title: "&aВы получили награду!"
+    messages:
+      enter: "&aВы вошли в обычный бассейн!"
+      exit: "&cВы вышли из обычного бассейна!"
+  premium:
+    region: afk_premium
+    command:
+      enabled: false
+      default: "give %p emerald 1"
+    interval: 600
+    reward-title: "&bПремиум награда!"
+    messages:
+      enter: "&bВы вошли в премиум бассейн!"
+      exit: "&cВы вышли из премиум бассейна!"

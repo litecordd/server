@@ -1,0 +1,28 @@
+id: опытный-кузнец
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: 3cd41e27-df72-4ebe-8709-7338b2b15060
+world: world_spawn
+location:
+  x: 30.444287663752498
+  y: 61.0
+  z: 37.50484446889428
+  yaw: 268.79337
+  pitch: 0.4631776
+type: player
+properties:
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTYyMTc5Njk1MjMxMCwKICAicHJvZmlsZUlkIiA6ICJmZDQ3Y2I4YjgzNjQ0YmY3YWIyYmUxODZkYjI1ZmMwZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJDVUNGTDEyIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2NmYmQ3OGI0OGNmMjllNGNmOGFkMzU5NmUwYjE2ZDdlYzkxNmUzYzRmODU0NDIzODg1NmNkYjkwYjk0ZmI5NjEiCiAgICB9CiAgfQp9;MLuUpzzjff150cZhBmm4z8p6jnQpCKGqLgmnEPodPRof1MduYwPW8GX9c4rqMd76w32kAxd6WPrfp1C/1JfIeG39EyTyDK55e9NxOcKvZdcpNKhamvz+s0weNqVAFawAfGfITI4/eNNv1nBl3KMcWa/2Cxxd0MAi0+Vx0odv4uChuY38Q4q7bXb/0RX+Xi+496PxU1yTexFYF1lRrfohBoETwzGMJQXElwgOykeogbeWqbfWefBijfVjsmk88g5qO/GA47ZIS4K5PRHOSEcpgvzuy5F+vbap9SIP9vyVZXgNPwVV1R189W7LTYbCGpFMElzAkJrC7U6jvVi06DSwAgRCyvpZLZYLoXPDmEqyimYUUbN05GnU/o+c5nvNWAzI1zQOF5Fvd1HrhuE8GmnazXCFmzMGqc3SKrvJQDFXFBrscHXt4YUxKNNDcwm5mTudfbLvb/2+oWVNTYM3jZlncbepFxdBusiKlqXThPyMcqzktFIEr3sFiFPnuWGp17ZbKTowHry5TQ+4Dpelt3jRaGIDd9hpGhJPE+i4SG3/lyAMMjhKOO2vswQczfB/h0+c/DfSpM770S4y2EQcuRJCbS43p+ryZrURMK1XeOVV3feMn8bQfsbPUrbsV4CElJcSfekfnCQNFiYROYaLyfFqYz1HCUGhRLKnc87H9OX66nc=;
+  skin_hat: 'true'
+  skin_right_leg: 'true'
+  force_body_rotation: 'true'
+  skin_jacket: 'true'
+  skin_left_sleeve: 'true'
+  skin_left_leg: 'true'
+  skin_cape: 'true'
+  skin_right_sleeve: 'true'
+hologram:
+  lines:
+  - '&9&lОпытный Кузнец'
+actions:
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;c2hvZXI=;1000;RIGHT_CLICK;0

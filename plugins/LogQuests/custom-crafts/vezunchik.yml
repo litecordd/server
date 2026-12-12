@@ -1,0 +1,75 @@
+id: vezunchik
+required_chain: mine
+result:
+  ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: NETHERITE_PICKAXE
+  meta:
+    ==: ItemMeta
+    meta-type: UNSPECIFIC
+    display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"dark_purple","text":"Везунчик"}],"text":""}'
+    enchants:
+      LOOT_BONUS_BLOCKS: 5
+      MENDING: 1
+      DURABILITY: 3
+    internal: H4sIAAAAAAAA/+NiYOBg4Coqj88sSc21ykxh4CxLrSrNS87IzGYAAGF8lCMcAAAA
+    PublicBukkitValues:
+      reallyworld:uuid: 662243e3-3463-448a-91fa-03d4abda3018
+      reallyworld:owner: yatyt222
+ingredients:
+  '0':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: BUBBLE_CORAL
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"dark_purple","text":"Осколок
+        Энда"}],"text":""}'
+      custom-model-data: 100
+      enchants:
+        DURABILITY: 1
+      ItemFlags:
+      - HIDE_ENCHANTS
+  '1':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: BEACON
+  '2':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: BUBBLE_CORAL
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"dark_purple","text":"Осколок
+        Энда"}],"text":""}'
+      custom-model-data: 100
+      enchants:
+        DURABILITY: 1
+      ItemFlags:
+      - HIDE_ENCHANTS
+  '3':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHERITE_PICKAXE
+  '4':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHER_STAR
+  '5':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHERITE_PICKAXE
+  '6':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHERITE_INGOT
+  '7':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHERITE_INGOT
+  '8':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHERITE_INGOT

@@ -1,0 +1,406 @@
+menu_title: '§fꈁꀀꈂꌘꈂꀁ§0ꈃꄅ'
+size: 54
+items:
+  'назад':
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+      - '[openguimenu] shop'
+
+  'информация':
+    material: CLOCK
+    model_data: 10001
+    slot: 53
+    display_name: '&6ИНФОРМАЦИЯ'
+    lore:
+      - ''
+      - '&f Ваш баланс: &6%playerpoints_points_formatted% &fꐃ'
+      - ''
+      - '&7Пополнить баланс можно'
+      - '&7на сайте: &6NeiroDev.fun'
+
+  'флакон_раздора':
+    material: POTION
+    item_flags: [HIDE_ENCHANTS, HIDE_POTION_EFFECTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 13
+    display_name: '&4&lФлакон Раздора'
+    lore:
+      - '&9Сила III (01:00)'
+      - '&9Медлительность (01:30)'
+      - '&9Регенерация (00:15)'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена:&6 59 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 59
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 59'
+      - '[console] cashback give %player_name% 59'
+      - '[console] ik give флакон_раздора %player_name%'
+      - '[refresh]'
+
+  'зелье_бездны':
+    material: POTION
+    item_flags: [HIDE_ENCHANTS, HIDE_POTION_EFFECTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 21
+    display_name: '&c&lЗелье Бездны'
+    lore:
+      - '&9Сила III (00:45)'
+      - '&9Скорость III (00:45)'
+      - '&9Огнестойкость III (08:00)'
+      - '&9Отравление (00:45)'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена:&6 89 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 89
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 89'
+      - '[console] cashback give %player_name% 89'
+      - '[console] ik give зелье_бездны %player_name%'
+      - '[refresh]'
+
+  'зелье_целителя':
+    material: POTION
+    rgb: 158, 170, 182
+    item_flags: [HIDE_ENCHANTS, HIDE_POTION_EFFECTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 22
+    display_name: '&d&lЗелье Целителя '
+    lore:
+      - '&9Прибавка здоровья III (00:30)'
+      - '&9Скорость (01:20)'
+      - '&9Регенерация III (00:15)'
+      - '&9Усталость IV (00:15)'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена:&6 69 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 69
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 69'
+      - '[console] cashback give %player_name% 69'
+      - '[console] ik give зелье_целителя %player_name%'
+      - '[refresh]'
+
+  'рандомное_зелье':
+    material: POTION
+    item_flags: [HIDE_ENCHANTS, HIDE_POTION_EFFECTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 23
+    display_name: '&b&lРандомное зелье'
+    lore:
+      - '&9&kРандомное зелье'
+      - '&9Дает 3 случайных эффекта'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена:&6 49 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 49
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 49'
+      - '[console] cashback give %player_name% 49'
+      - '[console] nirw give item random_potion %player_name%'
+      - '[refresh]'
+
+  'стрела_мгновенный_урон':
+    material: TIPPED_ARROW
+    rgb: 67, 10, 9
+    item_flags: [HIDE_POTION_EFFECTS]
+    slot: 29
+    amount: 32
+    display_name: '&6Обработанная стрела'
+    lore:
+      - '&9Стрела мгновенного урона II'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена:&6 49 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 49
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 49'
+      - '[console] cashback give %player_name% 49'
+      - '[console] ik give стрела_мгновенный_урон %player_name%'
+      - '[refresh]'
+
+  'быстрее_ветра':
+    material: POTION
+    rgb: 238, 237, 236
+    item_flags: [HIDE_ENCHANTS, HIDE_POTION_EFFECTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 30
+    display_name: '&6Быстрее ветра'
+    lore:
+      - '&9Левитация II (00:12)'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена:&6 49 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 49
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 49'
+      - '[console] cashback give %player_name% 49'
+      - '[console] ik give быстрее_ветра %player_name%'
+      - '[refresh]'
+
+  'зелье_разлома':
+    material: POTION
+    rgb: 238, 237, 236
+    item_flags: [HIDE_ENCHANTS, HIDE_POTION_EFFECTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 31
+    display_name: '&5&lЗелье Разлома'
+    lore:
+      - '&9Огнестойкость (10:00)'
+      - '&9Невидимость (04:00)'
+      - '&9Голод IV (00:30)'
+      - '&9Сила (01:30)'
+      - '&9Скорость (01:30)'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена:&6 69 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 69
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 69'
+      - '[console] cashback give %player_name% 69'
+      - '[console] ik give зелье_разлома %player_name%'
+      - '[refresh]'
+
+  'зелье_гармонии':
+    material: POTION
+    rgb: 238, 237, 236
+    item_flags: [HIDE_ENCHANTS, HIDE_POTION_EFFECTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 32
+    display_name: '&d&lЗелье Гармонии'
+    lore:
+      - '&9Прибавка здоровья III (00:17)'
+      - '&9Регенерация III (00:17)'
+      - '&9Сопротивление (00:30)'
+      - '&9Медленное падение (00:30)'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена:&6 79 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 79
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 79'
+      - '[console] cashback give %player_name% 79'
+      - '[console] ik give зелье_гармонии %player_name%'
+      - '[refresh]'
+
+  'гравитационная_стрела':
+    material: TIPPED_ARROW
+    rgb: 206, 255, 255
+    item_flags: [HIDE_POTION_EFFECTS]
+    slot: 33
+    amount: 8
+    display_name: '&6Гравитационная стрела'
+    lore:
+      - '&9Левитация II (00:12)'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена:&6 99 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 99
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 99'
+      - '[console] cashback give %player_name% 99'
+      - '[console] ik give гравитационная_стрела %player_name%'
+      - '[refresh]'
+
+  'стрела_обморожения':
+    material: TIPPED_ARROW
+    rgb: 92, 110, 131
+    item_flags: [HIDE_POTION_EFFECTS]
+    slot: 39
+    amount: 8
+    display_name: '&bСтрела обморожения'
+    lore:
+      - '&9Слепота (0:04)'
+      - '&9Стан (0:04)'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена:&6 109 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 109
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 109'
+      - '[console] cashback give %player_name% 109'
+      - '[console] ik give стрела_обморожения %player_name%'
+      - '[refresh]'
+
+  'стрела_бури':
+    material: TIPPED_ARROW
+    rgb: 101, 55, 77
+    item_flags: [HIDE_POTION_EFFECTS]
+    slot: 40
+    amount: 8
+    display_name: '&b&lСтрела Бури'
+    lore:
+      - '&4Тошнота &7(00:12)'
+      - '&4Регенерация &7(00:10)'
+      - '&4Слепота &7(00:12)'
+      - '&4Утомление &7(00:12)'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена:&6 99 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 99
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 99'
+      - '[console] cashback give %player_name% 99'
+      - '[console] ik give стрела_бури %player_name%'
+      - '[refresh]'
+
+  'клирик':
+    material: TIPPED_ARROW
+    rgb: 255, 255, 255
+    item_flags: [HIDE_POTION_EFFECTS]
+    slot: 41
+    amount: 2
+    display_name: '&f&lКлирик'
+    lore:
+      - '&9Очищает все эффекты c врага'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена:&6 49 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 49
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 49'
+      - '[console] cashback give %player_name% 49'
+      - '[console] nirw give item clear_arrow %player_name% 2'
+      - '[refresh]'

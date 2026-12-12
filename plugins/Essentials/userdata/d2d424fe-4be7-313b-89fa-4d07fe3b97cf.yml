@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 78.140.39.98
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1783622469479
+  login: 1783622416876
+money: '0'
+last-account-name: Sabertyu12w3
+lastlocation:
+  world: d43353c5-2328-4568-975e-aad6f900d309
+  world-name: world
+  x: -231.65471228335534
+  y: 30.0
+  z: -1025.3760834700377
+  yaw: 165.0220947265625
+  pitch: -2.4033915996551514
+logoutlocation:
+  world: 3041ef1a-21e9-40c1-9357-32a250de480c
+  world-name: world_spawn
+  x: -11.489364114479985
+  y: 68.92159999847412
+  z: -10.39685976645301
+  yaw: -129.53173828125
+  pitch: 15.85629940032959

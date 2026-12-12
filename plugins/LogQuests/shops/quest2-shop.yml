@@ -1,0 +1,149 @@
+menu:
+  title: "&fꈁꀃ"
+  size: 54
+
+items:
+  hunter:
+    slot: 20
+    material: SUNFLOWER
+    name: "&e&lАура Охотника"
+    lore:
+      - "&7Увеличивает количество"
+      - "&7ресурсов с убитого моба"
+      - ""
+      - "&8Одновременно работает только одна аура!"
+      - ""
+      - "&7Цена: &6{price}"
+      - "&7Продано: &6{purchased}/{limit}"
+      - ""
+      - "&6Нажмите, чтобы купить предмет"
+    price: 479000
+    limit: 5
+    command: "ib give {player} saved:hunter_aura 1"
+
+  armor:
+    slot: 21
+    material: CLAY_BALL
+    name: "&bАура Твёрдости Брони"
+    lore:
+      - "&7Уменьшает входящий урон от игрока"
+      - ""
+      - "&8Одновременно работает только одна аура!"
+      - ""
+      - "&7Цена: &6{price}"
+      - "&7Продано: &6{purchased}/{limit}"
+      - ""
+      - "&6Нажмите, чтобы купить предмет"
+    price: 81900
+    limit: 5
+    command: "ib give {player} saved:armor_aura 1"
+
+  teleport:
+    slot: 22
+    material: POPPED_CHORUS_FRUIT
+    name: "&5&lАура Телепортации"
+    lore:
+      - "&7Увеличивает радиус"
+      - "&7телепортации хоруса до &616 блоков"
+      - ""
+      - "&8Одновременно работает только одна аура!"
+      - ""
+      - "&7Цена: &6{price}"
+      - "&7Продано: &6{purchased}/{limit}"
+      - ""
+      - "&6Нажмите, чтобы купить предмет"
+    price: 39900
+    limit: 5
+    command: "ib give {player} saved:teleport_aura 1"
+
+  rich:
+    slot: 23
+    material: GOLD_NUGGET
+    name: "&bАура Богача"
+    lore:
+      - "&7Увеличивает множитель добычи"
+      - "&7денег с мобов на &61.0"
+      - ""
+      - "&8Одновременно работает только одна аура!"
+      - ""
+      - "&7Цена: &6{price}"
+      - "&7Продано: &6{purchased}/{limit}"
+      - ""
+      - "&6Нажмите, чтобы купить предмет"
+    price: 10990
+    limit: 5
+    command: "ib give {player} saved:rich_aura 1"
+
+  fall:
+    slot: 24
+    material: WHITE_DYE
+    name: "&bАура Защиты От Падения"
+    lore:
+      - "&7Уменьшает урона от падения на &680%"
+      - ""
+      - "&8Одновременно работает только одна аура!"
+      - ""
+      - "&7Цена: &6{price}"
+      - "&7Продано: &6{purchased}/{limit}"
+      - ""
+      - "&6Нажмите, чтобы купить предмет"
+    price: 199000
+    limit: 5
+    command: "ib give {player} saved:fall_protection_aura 1"
+
+  crystal:
+    slot: 30
+    material: GHAST_TEAR
+    name: "&bАура Защиты От Кристаллов"
+    lore:
+      - "&7Уменьшает урона от кристаллов на &620%"
+      - ""
+      - "&8Одновременно работает только одна аура!"
+      - ""
+      - "&7Цена: &6{price}"
+      - "&7Продано: &6{purchased}/{limit}"
+      - ""
+      - "&6Нажмите, чтобы купить предмет"
+    price: 219000
+    limit: 5
+    command: "ib give {player} saved:crystal_protection_aura 1"
+
+  harmony_potion:
+    slot: 31
+    material: POTION
+    name: "&d&lЗелье Гармонии"
+    lore:
+      - "&9Прибавка здоровья III (00:17)"
+      - "&9Регенерация III (00:17)"
+      - "&9Сопротивление (00:30)"
+      - "&9Медленное падение (00:30)"
+      - ""
+      - "&7Цена: &6{price}"
+      - "&7Продано: &6{purchased}/{limit}"
+      - ""
+      - "&6Нажмите, чтобы купить предмет"
+    price: 79000
+    limit: 10
+    command: "ib give {player} saved:harmony_potion 1"
+
+  razdor_potion:
+    slot: 32
+    material: POTION
+    name: "&4&lФлакон Раздора"
+    lore:
+      - "&9Сила III (01:00)"
+      - "&9Медлительность (01:30)"
+      - "&9Регенерация (00:15)"
+      - ""
+      - "&7Цена: &6{price}"
+      - "&7Продано: &6{purchased}/{limit}"
+      - ""
+      - "&6Нажмите, чтобы купить предмет"
+    price: 89000
+    limit: 10
+    command: "ib give {player} saved:razdor_potion 1"
+
+messages:
+  success_purchase: "&6Квесты &7» &fУспешная покупка!"
+  not_enough_money: "&6Квесты &7» &cУ вас недостаточно монет!"
+  limit_reached: "&6Квесты &7» &cВы достигли лимита покупок этого предмета!"

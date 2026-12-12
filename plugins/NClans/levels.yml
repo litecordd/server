@@ -1,0 +1,41 @@
+levels:
+  1:
+    exp: 0
+    max_members: 10
+    color: "&8" # DARK_GRAY
+  2:
+    exp: 1000
+    max_members: 12
+    color: "&7" # GRAY
+  3:
+    exp: 2000
+    max_members: 14
+    color: "&x&3&F&D&8&F&F"
+  4:
+    exp: 3500
+    max_members: 16
+    color: "&x&6&A&F&F&8&0"
+  5:
+    exp: 5000
+    max_members: 18
+    color: "&x&3&F&F&F&C&9"
+  6:
+    exp: 7000
+    max_members: 20
+    color: "&b"
+  7:
+    exp: 9000
+    max_members: 22
+    color: "&x&0&8&4&C&F&B"
+  8:
+    exp: 12000
+    max_members: 24
+    color: "&c&l"
+  9:
+    exp: 15000
+    max_members: 26
+    color: "&4&l"
+  10:
+    exp: 20000
+    max_members: 28
+    color: "&4&l&o&n"

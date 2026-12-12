@@ -1,0 +1,14 @@
+Success: "&6NeiroDev &7» &fМаксимальное количество игроков установлено на &6%n"
+
+NoNumber: "&6NeiroDev &7» &fВведите корректное число"
+
+Error: "&cAn error occurred while changing max players"
+
+NoPermission: "&6NeiroDev &7» &fКоманда не найдена"
+
+# If true, the server.properties (on Bukkit/Spigot) or the config.yml (on Bungee) will be update
+# And the new slots will be keep after the restart
+SaveOnRestart: true
+
+# BungeeCord only: Does the plugin display real max players when you ping the server on server list?
+UpdateServerPing: true

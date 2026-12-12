@@ -1,0 +1,16 @@
+#Player:
+#  tabprefix: "&0&l[&7&lPlayer&0&l] &3"
+#  tagprefix: "&2&lPlayer &3"
+
+_DEFAULT_:
+  tabprefix: " %voicechat_installed%%voicechat_not_installed% &f%luckperms-prefix%&7"
+  tagprefix: " %voicechat_installed%%voicechat_not_installed% &f%luckperms-prefix%&7"
+  customtabname: "&7%player%%luckperms-suffix%"
+  tabsuffix: "%logsub_end% %javascript_tabClan%"
+  tagsuffix: "%logsub_end% %javascript_tabClan%"
+
+per-world:
+  world1:
+    Owner:
+      tabprefix: "&0&l[&a&lOwner&0&l] &a"
+      tagprefix: "&2&lOwner &a"

@@ -1,0 +1,115 @@
+# growgarden.admin - admin prava
+
+# grougarden.open - права чтобы открывать меню грогардена. по идее надо выдавать право игроку когда проходит джамшута
+
+progression:
+  starting-level: 0
+  starting-experience: 0
+  reward-unlock-level: 1
+  experience-thresholds:
+    tier_1: 60
+    tier_2: 120
+    tier_3: 180
+    tier_4: 240
+    tier_5: 300
+    tier_6: 360
+    tier_7: 420
+    tier_8: 480
+    tier_9: 540
+    tier_10: 600
+    tier_11: 660
+    tier_12: 720
+    tier_13: 780
+    tier_14: 840
+    tier_15: 900
+    tier_16: 960
+    tier_17: 1020
+    tier_18: 1080
+    tier_19: 1140
+    tier_20: 1200
+
+experience-gain:
+  playtime-minutes: 10
+  experience-amount: 10
+
+access-control:
+  permission-node: "quests.ready"
+
+interface:
+  main-menu:
+    display-title: "§fꈁꀀꈂꍉꈂꀁ§0ꈃꄥ&r"
+    inventory-size: 54
+  editor-menu:
+    display-title: "&0Редактор"
+    inventory-size: 54
+
+display-items:
+  progress-info:
+    display-name: "&6&lГроу Гарден Блок"
+    item-type: STRUCTURE_VOID
+    custom-model: 10001
+    position: 4
+    description:
+      - "&7Играя на сервере, вы получаете опыт"
+      - "&7за отыгранное время."
+      - "&7Чем больше опыта, тем лучше награда!"
+      - ""
+      - "&f✦ &aВаш опыт: &e%exp%"
+      - "&f✦ &aУровень: &6%level% &7(&e%next_lvl_exp% &7опыта)"
+      - ""
+      - "&7▸ Выберите один из трех предметов"
+      - "&7▸ После получения уровень сбрасывается"
+      - ""
+      - "&6⚡ &e&lBattlePass &6квесты дают бонусный опыт!"
+      - ""
+      - "&d⟲ &fАссортимент обновляется каждый час"
+      - "&d⟲ &fили при достижении нового уровня"
+
+rewards-config:
+  randomize-selection: true
+  randomize-quantity: true
+  auto-refresh: true
+  refresh-interval: 60
+  display-slots:
+    - 30
+    - 31
+    - 32
+  item-description:
+    - "&bНажмите, чтобы забрать награду"
+  locked-display-name: "&c&lНет доступных наград"
+  locked-description:
+    - ""
+    - "&7На данный момент нет подходящих"
+    - "&7наград для вашего уровня опыта"
+    - ""
+    - "&d⟲ &fНаграды обновляются каждый час"
+    - "&d⟲ &fили при достижении нового уровня"
+    - ""
+
+notifications:
+  experience-gained:
+    - "&6&lГроу-Гарден &7» &fПолучен опыт: &e%exp-gived%"
+  reward-claimed:
+    - "&a&l⚠ Вы получили награду!"
+  no-rewards-available: "&c&l⚠ Нет доступных наград!"
+  admin-exp-given: "&6&lГроу-Гарден &7» &fВы выдали игроку &6%player% %amount% &fопыта!"
+  exp-received: "&6&lГроу-Гарден &7» &fВам выдано &6%amount% &fопыта!"
+  admin-exp-set: "&6&lГроу-Гарден &7» &fВы установили игроку %player% %amount% опыта!"
+  exp-updated: "&6&lГроу-Гарден &7» &fВам установлено %amount% опыта!"
+  player-offline: "&6&lГроу-Гарден &7» &fИгрок %player% не найден!"
+  insufficient-permissions: "&6&lГроу-Гарден &7» &fПрав нет"
+  invalid-number: "&6&lГроу-Гарден &7» &fНекорректное число!"
+  invalid-command:
+    - "&fLightGrowGarden \\ Помощь /"
+    - "&f/growgarden &7- &fОткрыть главное меню"
+    - "&f/growgarden open &7- &fОткрыть главное меню"
+    - "&f/growgarden admin edit &7- &fОткрыть редактор наград"
+    - "&f/growgarden admin give exp <игрок> <кол-во> &7- &fВыдать опыт игроку"
+    - "&f/growgarden admin set exp <игрок> <кол-во> &7- &fУстановить опыт игроку"
+  quest-not-completed: "&6&lГроу-Гарден &7» &fНеобходимо пройти &2&lДжамшута"
+  console-menu-blocked: "&fОткрыть меню можно только игроку."
+  console-editor-blocked: "&cМеню можно открыть только игроку."
+  editor-item-added: "&6&lГроу-Гарден &7» &fПредмет добавлен в меню редактора!"
+  editor-no-slots: "&6&lГроу-Гарден &7» &fОшибка!"
+  editor-item-removed: "&6&lГроу-Гарден &7» &fПредмет перемещён в ваш инвентарь!"
+  editor-saved: "&6&lГроу-Гарден &7» &fПредметы сохранены!"

@@ -1,0 +1,43 @@
+'0':
+  world: world_spawn
+  x: -82
+  y: 87
+  z: 0
+  type: legendary
+  lastRefill: 1783665201992
+'1':
+  world: world_spawn
+  x: -80
+  y: 45
+  z: -11
+  type: default
+'2':
+  world: world_spawn
+  x: -49
+  y: 47
+  z: -2
+  type: default
+'3':
+  world: world_spawn
+  x: -77
+  y: 47
+  z: 34
+  type: default
+'4':
+  world: world_spawn
+  x: -91
+  y: 23
+  z: 1
+  type: default
+'5':
+  world: world_spawn
+  x: -89
+  y: 20
+  z: -21
+  type: default
+'6':
+  world: world_spawn
+  x: -62
+  y: 26
+  z: -12
+  type: default

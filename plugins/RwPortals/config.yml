@@ -1,0 +1,24 @@
+settings:
+  world: "world_spawn"
+
+rtp:
+  region: "portal_rtp"
+  command: "rtp safe"
+
+nether:
+  region: "portal_nether"
+  world: "world_nether"
+  x: 0.0
+  y: 64.0
+  z: 0.0
+  yaw: 0.0
+  pitch: 0.0
+
+end:
+  region: "portal_end"
+  world: "world_the_end"
+  x: 0.0
+  y: 64.0
+  z: 0.0
+  yaw: 0.0
+  pitch: 0.0

@@ -1,0 +1,37 @@
+size: 54
+title: "§fꈁꀀꈂꍒꈂꀁ§0ꈃꄃ"
+items:
+  blue_stained_glass:
+    slots: [ 11, 13, 29, 31 ]
+    material: BLUE_STAINED_GLASS
+  heart_of_the_sea:
+    slot: 21
+    material: HEART_OF_THE_SEA
+  back:
+    slot: 8
+    display_name: "&cНазад"
+    material: BARRIER
+  nether_star:
+    slot: 12
+    material: NETHER_STAR
+  lovushka:
+    slot: 24
+    display_name: "&b&lЛовушка"
+    lore:
+      - ""
+      - "&7При нажатии ПКМ:"
+      - "&9Ставит ловушку вокруг игрока"
+      - ""
+      - "&7Можно крафтить &e1 раз в сутки"
+      - "&7Нужно пройти цепочку квестов &efish"
+    enchantments:
+      - vanishing_curse;1
+    material: HEART_OF_THE_SEA
+    damage: 3
+  chorus_flower:
+    slots: [ 20, 22, 30 ]
+    material: CHORUS_FLOWER
+  required_chain:
+    slot: 26
+    display_name: "&7Требуется цепочка: &efish"
+    material: WRITTEN_BOOK

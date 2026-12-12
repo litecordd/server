@@ -1,0 +1,32 @@
+id: рынок
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: c425c9d0-4166-4b77-b183-876907380620
+world: world_spawn
+location:
+  x: -7.421680579464811
+  y: 69.0
+  z: 8.413266645077044
+  yaw: -135.21536
+  pitch: -8.7683665E-4
+type: player
+properties:
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTc2NjUyMjc2NDk4NiwKICAicHJvZmlsZUlkIiA6ICIwZGM0MmZhY2M1ODI0YmQ0OTE2NzllMGJjMmM5NzJjZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJOYXJ1dG8iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzk0NDFkMTRjZDZmOWZkMzAxN2RmNTAyNWE2MjAyN2I1MTM3NWUzNjRlNGM0OTYwNTZjYWM0MTZkNmJiZTBkNSIKICAgIH0sCiAgICAiQ0FQRSIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjhkZTRhODE2ODhhZDE4YjQ5ZTczNWEyNzNlMDg2YzE4ZjFlMzk2Njk1NjEyM2NjYjU3NDAzNGMwNmY1ZDMzNiIKICAgIH0KICB9Cn0=;BbqKsDIMfaZKxfFuQZU+5BV7e+r6yzLr3JT1aBtLQb975UEOuJ8Ga7Pq7UFjZOQuzeSIDCcAuXi/X0UymqsO86/H3erGCUaK330+LxGH3jywrp7kbs29VxfXT5yeRfLqC0cYasuKWK8BJtE/cu+iGPRhWiB502lTwPqr3092cS23uTxksqy3Ki8skv3eRoTl1IQCm2lPPNm2Ruqr4HZg0r+uuYrVMUVslPIVnxlbTz9lQGpy/YK44OKBQwpk7ibUNn6Q0fGs+9tr/bNhNlyj8SFjelSsw2f5CswWpHQ9Qbv3g/qGV7AxpHbkDtSo5Nd9AaSudRdISgZOHXKVPERy597dypT/zai5Q8mQD3qFhzfI6rnyF28P3s5K10esYTUbkSBkY6PTMacVjBY7OCinu9o0gye7AcXdvQdAvx3OImzT6UrP31bUDdnxYfcleZkSEYrUgCEBwbmTlSyG57dHJUifiGC5mzhE502npnICEcQ8cjoSsFJAJ/FDCEZ63K2lbZARA24i63lULjkqKtYIgUiDLjqebzQkS5nWM358hYU2opvUSom1gyJGvg2TvM5HgSUEOh34xmnk78cUvxyf/B8TGrJkyGP25VaSBUxn2WfKwsPp6xKc3kwBpFKLgigj/hmbbcBXmdaQe6W6Co4XfAveLTsRbhBgGcPIMpb+77M=;
+  skin_hat: 'true'
+  skin_right_leg: 'true'
+  force_body_rotation: 'true'
+  skin_jacket: 'true'
+  skin_left_sleeve: 'true'
+  skin_left_leg: 'true'
+  skin_cape: 'true'
+  skin_right_sleeve: 'true'
+hologram:
+  lines:
+  - '&6/market &7- Открыть маркет'
+  - '&6/market my &7- Посмотреть свои товары'
+  - '&6/market sell <цена за штуку> &7- Выставить предмет на продажу'
+  - '&6/market search <запрос> &7- Поиск по предметам'
+  - '&e&lРЫНОК'
+actions:
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;bWFya2V0;1000;ANY_CLICK;0

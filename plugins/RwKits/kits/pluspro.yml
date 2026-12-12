@@ -1,0 +1,107 @@
+name: pluspro
+cooldown: 3d
+permission: rwkits.kit.pluspro
+items:
+  inventory:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: WHITE_SHULKER_BOX
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: DRAGON_HEAD
+    amount: 2
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ENDER_CHEST
+    amount: 4
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: GOLDEN_CARROT
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: DRAGON_BREATH
+    amount: 30
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: LIME_SHULKER_BOX
+    meta:
+      ==: ItemMeta
+      meta-type: TILE_ENTITY
+      display-name: '{"italic":false,"extra":[{"text":"Книги"}],"text":""}'
+      internal: H4sIAAAAAAAA/8WUTVPCMBCGF0uVFkVB/ED/iUcdDp7x3gnplmaaJky6Rfj3RnAgozOSTg/cOt1n+yRvtokBYhi8Ss2LqSJBmw+26MGZSKFf5bUs0CRzvY4gfCcsqxgAnnflSIoSk0+tZQDhm64V2VoHAujOpN4+u+9/9zjcmcvFEBBbRDCakTaYThXPmaISFW3dP98Zl0IhNyyjl6XRhJyEVgEEciUt1AXYYQPctWNq96ALxxmcwNn9m8cQ10s0wragpYkkOnx4gjWen8B54TknPU8u8uRiT67vyV02z254yM6WUqEW++A6x4O7anVYlZBFQrrmeRPnoLlzcnCumBJVbreZ8NpU2ER87XkKN57c0JMbeXK3ntzYk7trFXSGjHJ7dWdMSneqPH7H+1ZTVau5QVa4zuC486GVE7NM8O9LdLN3hsedj54HMfHknv7lAL4AvQqPCmkHAAA=
+      blockMaterial: LIME_SHULKER_BOX
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: SPAWNER
+    amount: 2
+    meta:
+      ==: ItemMeta
+      meta-type: TILE_ENTITY
+      display-name: '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"text":"pig
+        Spawner"}],"text":""}'
+      blockMaterial: SPAWNER
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: CREEPER_SPAWN_EGG
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: GOLDEN_APPLE
+    amount: 12
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ENCHANTED_GOLDEN_APPLE
+    amount: 2
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: VILLAGER_SPAWN_EGG
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: CHORUS_FRUIT
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: MAGENTA_SHULKER_BOX
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+claim-access-line: '&fДоступен &x&2&4&2&4&2&4&lB&x&3&3&3&3&3&3&lU&x&4&1&4&1&4&1&lN&x&5&0&5&0&5&0&lN&x&5&E&5&E&5&E&lY'

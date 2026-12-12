@@ -1,0 +1,78 @@
+shopMenuName: "&fꈁꀀꈂꌄꈂꀁ&0ꈃꄆ"
+enderMenuName: "Эндер-Сундук Игрока %player%"
+shopRowsName: "&fꈁꀀꈂꌖꈂꀁ&0ꈃꄆ"
+
+buyPreviousRow: "&6Эндерчест &7» &cКупите предыдущую строку"
+unlockedRow: "&6Эндерчест &7» &cЭта строка уже разблокирована"
+clearedSuccessfully: "&6Эндерчест &7» &aБазы данных плагина ПОЛНОСТЬЮ были очищены!"
+withoutPermission: "&6Эндерчест &7» &cНедостаточно прав"
+giveUsage: "&6Эндерчест &7» &fИспользуйте: /nEnderChest give <Ник> <Время>"
+playerDontOnline: "&6Эндерчест &7» &cИгрок не в сети!"
+enderChestLimit: "&6Эндерчест &7» &cУ игрока максимальный уровень эндер-сундука!"
+possibleTypes: "&6Эндерчест &7» &cДоступные типы: WIPE, FOREVER!"
+givedSuccessfully: "&6Эндерчест &7» &aВы расширили Эндер-Сундук игрока %target%! Теперь его размер: %size%"
+wipedSuccessfully: "&6Эндерчест &7» &aБазы данных были вайпнуты!"
+checkUsage: "&6Эндерчест &7» &fИспользуйте: /nEnderChest check <Ник>"
+withoutEnderChest: "&6Эндерчест &7» &cУ игрока не обнаружен эндер-сундук"
+notEnoughMoney: "&6Риллики &7» &cНедостаточно рилликов\n&6Риллики &7» &fПополнить баланс можно на сайте: &6reallyworld.ru"
+reloaded: "Конфиг успешно перезагружен"
+buyedSuccessfully: "&6Эндерчест &7» &fУспешная покупка!"
+
+interactCommand: "nEnderchest open"
+backCommand: "nEnderchest buy"
+backItemModelData: 10002
+backItemName: "&6Назад"
+backItemLore:
+  - ""
+backItemSlot: 45
+backMaterial: "ARROW"
+forWipeMaterial: "REDSTONE"
+buyForWipeName: "&cУлучшить до след. вайпа"
+buyForeverName: "&cУлучшить навсегда"
+foreverMaterial: "EMERALD"
+buyForWipeSlot: 21
+
+buyForeverSlot: 23
+buyForWipeLore:
+  - "&r"
+  - "   &fПокупаемая строка будет доступна"
+  - "   &fдо &cследующего вайпа"
+  - "&r"
+  - "   &fЦена улучшения: &c100 рилликов"
+  - "&r"
+  - "&aНажмите, чтобы улучшить эндерчест"
+buyForeverLore:
+  - "&r"
+  - "   &fПокупаемая строка &cНЕ БУДЕТ"
+  - "   &fпропадать после вайпа"
+  - "&r"
+  - "   &fЦена улучшения: &c1000 рилликов"
+  - "&r"
+  - "&aНажмите, чтобы улучшить эндерчест"
+buyForWipePrice: 100
+buyForeverPrice: 1000
+
+buyedItemName: "&c%row% Строка"
+buyedItemLore:
+  - '&r'
+  - '  &fДанная строка &aразблокирована'
+  - '&r'
+  - '  &fИстечение: &c%time%'
+  - '&r'
+  - '  &fВернитесь в &eЭндер-сундук&f,'
+  - '  &fчтобы положить туда предметы.'
+  - '&r'
+unbuyedItemName: "&c%row% Строка"
+unbuyedItemLore:
+  - '&r'
+  - '  &fДанная строка &f&cзаблокирована'
+  - '&r'
+  - '  &fЦены разблокировки &c+9 слотов:'
+  - '  &fДо след. вайпа &8- &c10 рилликов'
+  - '  &fНавсегда &f&8- &f&c100 рилликов'
+  - '&r'
+  - '  &f&cНажмите&f, чтобы увеличить'
+  - '  &fколичество строк в сундуке'
+  - '&r'
+leftForever: "&cНикогда"
+leftWipe: "&cВ следующем вайпе"

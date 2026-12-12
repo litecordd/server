@@ -1,0 +1,45 @@
+size: 54
+title: "§fꈁꀀꈂꍒꈂꀁ§0ꈃꄃ"
+items:
+  feather:
+    slots: [ 20, 22 ]
+    material: FEATHER
+  end_shard:
+    slots: [ 13, 29 ]
+    display_name: "&5Осколок Энда"
+    enchantments:
+      - unbreaking;1
+    item_flags:
+      - HIDE_ENCHANTS
+    custom_model_data: 100
+    material: BUBBLE_CORAL
+  back:
+    slot: 8
+    display_name: "&cНазад"
+    material: BARRIER
+  beacon:
+    slot: 21
+    material: BEACON
+  arrow:
+    slots: [ 11, 31 ]
+    material: ARROW
+  required_chain:
+    slot: 26
+    display_name: "&7Требуется цепочка: &ealch"
+    material: WRITTEN_BOOK
+  nether_star:
+    slots: [ 12, 30 ]
+    material: NETHER_STAR
+  klirik:
+    slot: 24
+    display_name: "&f&lКлирик"
+    lore:
+      - "&9Очищает все эффекты c врага"
+      - ""
+      - "&7Можно крафтить &e1 раз в сутки"
+      - "&7Нужно пройти цепочку квестов &ealch"
+    color: '#FFFFFF'
+    item_flags:
+      - HIDE_POTION_EFFECTS
+    amount: 2
+    material: TIPPED_ARROW

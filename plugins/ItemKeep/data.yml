@@ -1,0 +1,2106 @@
+крылья_ангела:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ELYTRA
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"dark_aqua","text":"Крылья
+        Ангела"}],"text":""}'
+      enchants:
+        MENDING: 1
+        THORNS: 1
+        DURABILITY: 5
+      attribute-modifiers:
+        GENERIC_MAX_HEALTH:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 6.0
+          name: 47fa394d-8fb4-4892-96b4-c0c4ca1aff4d
+          slot: CHEST
+          uuid: 47fa394d-8fb4-4892-96b4-c0c4ca1aff4d
+          operation: 0
+цыганский_щит:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: SHIELD
+    meta:
+      ==: ItemMeta
+      meta-type: TILE_ENTITY
+      display-name: '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"Цыганский
+        щит"}],"text":""}'
+      enchants:
+        THORNS: 10
+      Unbreakable: true
+      blockMaterial: SHIELD
+шар_огня:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"red","text":"Шар
+        Огня"}],"text":""}'
+      lore:
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"red","text":"Проклятие
+        утраты "}],"text":""}'
+      - '{"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Когда
+        в руке"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Огнеупорность"}],"text":""}'
+      - '{"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"При
+        экипировке в левой руке:"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        +2.5 Урон атаки"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        +0.3 Скорость атаки"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        +4 Макс. здоровье"}],"text":""}'
+      custom-model-data: 5003
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_MAX_HEALTH:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 4.0
+          name: 9c8d5123-5109-4ddb-beb7-1721d29f1afa
+          slot: OFF_HAND
+          uuid: 9c8d5123-5109-4ddb-beb7-1721d29f1afa
+          operation: 0
+        GENERIC_ATTACK_SPEED:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.3
+          name: 6380c7c8-bf4c-4053-8c7b-264b30e4a06f
+          slot: OFF_HAND
+          uuid: 6380c7c8-bf4c-4053-8c7b-264b30e4a06f
+          operation: 0
+        GENERIC_ATTACK_DAMAGE:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 2.5
+          name: 4361ae76-2474-45a6-a869-50cab53b2a92
+          slot: OFF_HAND
+          uuid: 4361ae76-2474-45a6-a869-50cab53b2a92
+          operation: 0
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      - HIDE_UNBREAKABLE
+      - HIDE_DESTROYS
+      - HIDE_PLACED_ON
+      - HIDE_POTION_EFFECTS
+      - HIDE_DYE
+      internal: H4sIAAAAAAAA/02PTU7DMBhEPxBIJXAF7uAQEtRFF0CR6rROSJvEtXdt6pIfO1RtUtU5CIgjsGeNkBDXQnjJat7ozWYsAAsuZlUr5eP2eV1IYYFlaCO2TSF2Z9BrxKFpt2JnAcBRD07ThWwFfAjtIz7P0Wruy0xjz/R4hmSIy80NrlO9vMceVsaPbr2J7v/bus2CupI5fs7rqF2qFE2cqRSjqZ2pZE+u0orQu4LFWcdL1oWUIaYIIqVfBcOnQxjzMugebBJXDlOJNqxZFxRhzExWDqe+Cmnichpdc8pzMsQ2ru3+OhoMAM7hGK/MkRM3H3+9uOPv9/zn8/f17RLgD0ib3XsKAQAA
+      PublicBukkitValues:
+        minecraft:fire_ball: FIRE_BALL
+шар_света:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"yellow","text":"Шар
+        Света"}],"text":""}'
+      lore:
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"red","text":"Проклятие
+        утраты "}],"text":""}'
+      - '{"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Когда
+        во второй руке"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"При
+        нажатии SHIFT:"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"В
+        радиусе 16 блоков"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Светлячок
+        (01:00)"}],"text":""}'
+      - '{"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"При
+        экипировке в левой руке:"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        +2 Урон атаки"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        +3.5 Удача"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        +3 Броня"}],"text":""}'
+      custom-model-data: 5004
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_LUCK:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 3.5
+          name: e505b0ba-5f6c-4f73-80e1-275eafe29130
+          slot: OFF_HAND
+          uuid: e505b0ba-5f6c-4f73-80e1-275eafe29130
+          operation: 0
+        GENERIC_ARMOR:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 3.0
+          name: 7eacef67-d28e-4327-9cc5-84a4e68fec0a
+          slot: OFF_HAND
+          uuid: 7eacef67-d28e-4327-9cc5-84a4e68fec0a
+          operation: 0
+        GENERIC_ATTACK_DAMAGE:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 2.0
+          name: 63848cd2-83cc-46ac-9cf5-43c3123c16c0
+          slot: OFF_HAND
+          uuid: 63848cd2-83cc-46ac-9cf5-43c3123c16c0
+          operation: 0
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      - HIDE_UNBREAKABLE
+      - HIDE_DESTROYS
+      - HIDE_PLACED_ON
+      - HIDE_POTION_EFFECTS
+      - HIDE_DYE
+      internal: H4sIAAAAAAAA/02PP07DMByFfyCQSuAEnAA2hzRBlehAKVId1UnTJnHsrU1d8scuVZqgOhPH4CCMrNwLj0zve/re8iwAC25WdSflonnflVJYYBk6iKYtxfEKBq04tV0jjhYAnA3gMl3LTsC30D7iWYG2mS9zjT3T4xWSIa4Oj3if6s0L9rAyfvbszfXo39Zt19SVzPELvo+6jUrR3FlKMVvauUo+yENaEzopWZz3vGJ9SBliiiBS+XUwfTuFMa+C/tUmce0wlWjDmvVBGcbMZO1w6quQJi6n0ZBTXpAptvHeHu2i8RjgGs7x1hy5+H26x+XnBH2pYba4/bkD+AMLgtLqCgEAAA==
+      PublicBukkitValues:
+        minecraft:light_ball: LIGHT_BALL
+шар_воды:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"Шар
+        Воды"}],"text":""}'
+      lore:
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"red","text":"Проклятие
+        утраты "}],"text":""}'
+      - '{"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Когда
+        во второй руке"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"При
+        нажатии SHIFT:"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Подводное
+        дыхание (01:00)"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Грация
+        дельфина (00:10)"}],"text":""}'
+      - '{"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"При
+        экипировке в левой руке:"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        +30% Скорость передвижения"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        +12 Макс. здоровье"}],"text":""}'
+      custom-model-data: 5005
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_MAX_HEALTH:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 12.0
+          name: c1af70d5-a97b-4cb6-bec8-7144be7499bb
+          slot: OFF_HAND
+          uuid: c1af70d5-a97b-4cb6-bec8-7144be7499bb
+          operation: 0
+        GENERIC_MOVEMENT_SPEED:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.3
+          name: ef52983e-e595-4faf-98e9-1cc4dff602cc
+          slot: OFF_HAND
+          uuid: ef52983e-e595-4faf-98e9-1cc4dff602cc
+          operation: 1
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      - HIDE_UNBREAKABLE
+      - HIDE_DESTROYS
+      - HIDE_PLACED_ON
+      - HIDE_POTION_EFFECTS
+      - HIDE_DYE
+      internal: H4sIAAAAAAAA/02PTU6DQBzF/xqbVHTjxrVHGEQwTWziByYd0gFpgelM3LR0Kh8z2FAwHW7gKVx5ABMP5d4LyNLV+7383uYZAAaczstWyqf6dZNLYYDR01bUTS52xzBsxL5pa7EzAOBgCINkKVsB30J7iC8ytF54MtXY6Xs0RzLAxfYaV4lePWAHq95P7pypHv3b2s2S2pJZXsarsF2pBE2tmRSTmZmq+I1cJiWh9zmL0o4XrAsoQ0wRRAqv9N2XfRDxwu8eTRKVFlOx7lmzzs+DiPVZWpx6KqCxzWl4xSnPiItNXJmjTTgeA5zAIV73R45+nn8H5x+3+P2r/bw5cy8A/gAfOf0BCgEAAA==
+      PublicBukkitValues:
+        minecraft:water_ball: WATER_BALL
+шар_порядка:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"light_purple","text":"Шар
+        Порядка"}],"text":""}'
+      lore:
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"red","text":"Проклятие
+        утраты "}],"text":""}'
+      - '{"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Когда
+        во второй руке"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"При
+        нажатии SHIFT:"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Регенерация
+        II (00:08)"}],"text":""}'
+      - '{"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"При
+        экипировке в левой руке:"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        +15% Скорость передвижения"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        +2 Броня"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        +20 Макс. здоровье"}],"text":""}'
+      custom-model-data: 5006
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_MAX_HEALTH:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 20.0
+          name: 79a6e812-d34a-45d4-a904-402e0835e40e
+          slot: OFF_HAND
+          uuid: 79a6e812-d34a-45d4-a904-402e0835e40e
+          operation: 0
+        GENERIC_ARMOR:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 2.0
+          name: f2c124c2-b309-488d-8c16-1c7f90f6ec07
+          slot: OFF_HAND
+          uuid: f2c124c2-b309-488d-8c16-1c7f90f6ec07
+          operation: 0
+        GENERIC_MOVEMENT_SPEED:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.15
+          name: d1733fba-1720-4754-b570-a7940e8c2374
+          slot: OFF_HAND
+          uuid: d1733fba-1720-4754-b570-a7940e8c2374
+          operation: 1
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      - HIDE_UNBREAKABLE
+      - HIDE_DESTROYS
+      - HIDE_PLACED_ON
+      - HIDE_POTION_EFFECTS
+      - HIDE_DYE
+      internal: H4sIAAAAAAAA/02PzU6DQBhFP41NKvoErl2YuBlE0C66sNaEIR2QFpjOxE2hU/mZwYaC6fBa+kq+g0tZurrn5tzNNQAMuFxVnZSvzceukMIAY6C9aNpCHM5h3Ipj2zXiYADAyRhGyUZ2Ar6F9hBf52i79mSmsTP0aIVkgMv9A64TnT5jB6vBu0/OQk/+be12Q23JLC/nddilKkELaymFuzQzFX+Su6QidFawKOt5yfqAMsQUQaT0Kn/+fgwiXvr9i0miymIq1gNr1vtFELEhK4tTTwU0tjkN7znlOZljE9fmZBdOpwAXcIq3w5GzK57+5Mgdff1e3z7O3m4A/gCl3AIgCgEAAA==
+      PublicBukkitValues:
+        minecraft:harmony_ball: HARMONY_BALL
+шар_воздуха:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"white","text":"Шар
+        Воздуха"}],"text":""}'
+      lore:
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"red","text":"Проклятие
+        утраты "}],"text":""}'
+      - '{"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Когда
+        во второй руке"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"При
+        нажатии SHIFT:"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Левитация
+        II (00:08)"}],"text":""}'
+      - '{"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"При
+        экипировке в левой руке:"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        +2.3 Урон атаки"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        +35% Скорость передвижения"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        +1.5 Отбрасывание атаки"}],"text":""}'
+      custom-model-data: 5001
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_ATTACK_KNOCKBACK:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 1.5
+          name: 52749fca-e22c-466b-80d6-11f80cc4de56
+          slot: OFF_HAND
+          uuid: 52749fca-e22c-466b-80d6-11f80cc4de56
+          operation: 0
+        GENERIC_ATTACK_DAMAGE:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 2.3
+          name: 9855dfbc-05fa-4874-a997-437a8843b104
+          slot: OFF_HAND
+          uuid: 9855dfbc-05fa-4874-a997-437a8843b104
+          operation: 0
+        GENERIC_MOVEMENT_SPEED:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.35
+          name: fc7fc8c8-299c-409f-866d-f9347669b889
+          slot: OFF_HAND
+          uuid: fc7fc8c8-299c-409f-866d-f9347669b889
+          operation: 1
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      - HIDE_UNBREAKABLE
+      - HIDE_DESTROYS
+      - HIDE_PLACED_ON
+      - HIDE_POTION_EFFECTS
+      - HIDE_DYE
+      internal: H4sIAAAAAAAA/02PT06DQByFfxpNKnoVzSCC6aILtSYd0gFpgenMrqVT+TMgodB0OIrncONC41Vc1gO4dpau3vfyvc0zAAy4mBedlE/NyyaTwgBDUy2aNhPbMxi0Yt92jdgaAHA0gNN4KTsBb0K5iC9StF64MlHY0T2cI+njvL7FVaxWD9jBpfaTO2eqhv+2druktmSWm/Iq6FZljKbWTIrJzEzKaEeu44LQ+4yFSc9z1vuUIVYSRHK38MbPez/kudc/miQsLFZGSrNivZf5IdNZWJy6pU8jm9PghlOekjE2cWUON8FoBHAOx3itj5y8X/18fL/6h8/oN7v8OtQAfw1mtboKAQAA
+      PublicBukkitValues:
+        minecraft:air_ball: AIR_BALL
+шар_земли:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"Шар
+        Земли"}],"text":""}'
+      lore:
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"red","text":"Проклятие
+        утраты "}],"text":""}'
+      - '{"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Когда
+        во второй руке"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"При
+        нажатии SHIFT:"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Спешка
+        II (00:08)"}],"text":""}'
+      - '{"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"При
+        экипировке в левой руке:"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        +2 Сопротивление отбрасыванию"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        +4 Прочность брони"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        +4.5 Броня"}],"text":""}'
+      custom-model-data: 5002
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_ARMOR_TOUGHNESS:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 4.0
+          name: 933660b7-c684-4774-a168-52235b7fe3b4
+          slot: OFF_HAND
+          uuid: 933660b7-c684-4774-a168-52235b7fe3b4
+          operation: 0
+        GENERIC_KNOCKBACK_RESISTANCE:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.2
+          name: 88ffa1b6-75c4-42b4-9c39-513ca24e0d63
+          slot: OFF_HAND
+          uuid: 88ffa1b6-75c4-42b4-9c39-513ca24e0d63
+          operation: 0
+        GENERIC_ARMOR:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 4.5
+          name: 4adb8222-85ed-431c-9dfd-c4e84c9c0a57
+          slot: OFF_HAND
+          uuid: 4adb8222-85ed-431c-9dfd-c4e84c9c0a57
+          operation: 0
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      - HIDE_UNBREAKABLE
+      - HIDE_DESTROYS
+      - HIDE_PLACED_ON
+      - HIDE_POTION_EFFECTS
+      - HIDE_DYE
+      internal: H4sIAAAAAAAA/02PP07DMByFfyCQSuASDOwOIUEdOgCtVIcmIW0S197a1CF/7FClSVWHgZsgcQcGrsItWNjxyPS+p+8tzwAw4GJRdUI8NS9ZIbgBhqYtb9qC785g0PJD2zV8ZwDA0QBOk5XoOHxy5SK2zNFm6YpUYUf3aIFEgMvtLa4TtX7ADpbaT++cmRr+29rtitiCWm7O6rBbywTNrLng07mZynjvXSeVR+4LGqU9K2kfEIqo9JBXupU/fj4EESv9fmJ6UWVRGSvNivZ+EURUZ2Ux4sqAxDYj4Q0jLPfG2MS1OczC0QjgHI7xRh85uXr/vkw+HrOvH/vVnLz9AvwBCrt/rQoBAAA=
+      PublicBukkitValues:
+        minecraft:earth_ball: EARTH_BALL
+шар_хаоса:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"dark_purple","text":"Шар
+        Хаоса"}],"text":""}'
+      lore:
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"red","text":"Проклятие
+        утраты "}],"text":""}'
+      - '{"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Когда
+        во второй руке"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"При
+        нажатии SHIFT:"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"В
+        радиусе 8 блоков"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Слабость
+        II (00:10)"}],"text":""}'
+      - '{"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"При
+        экипировке в левой руке:"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        +2.5 Броня"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        -10 Макс. здоровье"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        +3 Урон атаки"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        +0.4 Скорость атаки"}],"text":""}'
+      custom-model-data: 10001
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_MAX_HEALTH:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: -10.0
+          name: 6c93a16e-3acf-4a70-966a-ee5d3584c81f
+          slot: OFF_HAND
+          uuid: 6c93a16e-3acf-4a70-966a-ee5d3584c81f
+          operation: 0
+        GENERIC_ATTACK_SPEED:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.4
+          name: 1bf98d9b-5729-435e-b23c-383fbc50f86b
+          slot: OFF_HAND
+          uuid: 1bf98d9b-5729-435e-b23c-383fbc50f86b
+          operation: 0
+        GENERIC_ARMOR:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 2.5
+          name: 220d2d88-b6c7-49fa-9468-79a5506e1e0b
+          slot: OFF_HAND
+          uuid: 220d2d88-b6c7-49fa-9468-79a5506e1e0b
+          operation: 0
+        GENERIC_ATTACK_DAMAGE:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 3.0
+          name: c7ce79c7-659e-427b-a3c9-7f7eca3cd94e
+          slot: OFF_HAND
+          uuid: c7ce79c7-659e-427b-a3c9-7f7eca3cd94e
+          operation: 0
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      - HIDE_UNBREAKABLE
+      - HIDE_DESTROYS
+      - HIDE_PLACED_ON
+      - HIDE_POTION_EFFECTS
+      - HIDE_DYE
+      internal: H4sIAAAAAAAA/02PP07DMByFfyCQSuAEiIkTJIQEVaIDUKQ4qhPSJnHtrU1d8scOVZqgOkeASzCwsrFyKTYWhEem9z19b3kGgAEns6oT4qF5WheCG2Bo2vCmLfj2CAYt37Vdw7cGAOwN4DBdiI7DJ1e+yea5uZr7IlPI1T2emSJE5eYK1ala3iEXSe29G3eihv+2TrsgjqC2n7M66pYyNSf2VHBvamUyecYXaYXJbUHjrGcl7UNCTSqxiUu/CsaPuzBmZdDfWziubCoTpVnRPijCmOqsbEZ8GZLEYSS6ZITleIwsVFvDdTQaARzDPlrpIwebs/dfce2dv32/fPycfr0C/AEV8pfSCgEAAA==
+      PublicBukkitValues:
+        minecraft:chaos_ball: CHAOS_BALL
+шар_tiger:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"Тигринная
+        голова"}],"text":""}'
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_ATTACK_DAMAGE:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 2.5
+          name: 0ca4f6f1-097c-4f06-a651-c6ab808565d6
+          slot: OFF_HAND
+          uuid: 0ca4f6f1-097c-4f06-a651-c6ab808565d6
+          operation: 0
+        GENERIC_MOVEMENT_SPEED:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.25
+          name: 126a4029-cde1-416b-b0ee-33de01179e86
+          slot: OFF_HAND
+          uuid: 126a4029-cde1-416b-b0ee-33de01179e86
+          operation: 1
+        GENERIC_MAX_HEALTH:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 1.0
+          name: c612b0a3-8518-4821-ae24-737df44d2d3f
+          slot: OFF_HAND
+          uuid: c612b0a3-8518-4821-ae24-737df44d2d3f
+          operation: 0
+      internal: H4sIAAAAAAAA/62S35KaMBTG0512Zkv3tu8RWe3U3iEghnpiUSAkd4uwEgir9R/CM/Q9+xa10XU67X0vMsnky5zvd74TAyEDPSyqg1LftutnqXIDGfq0ybd7me/eo/t9ftoftvnOQAi9uUfv4id1yO+SvFmviO3jJ9ZTy8d5kSaWJM56BSHH4ACmYdRAWA1g0XwltiWXE/8oarUTkaqItD4Rm5hQ+5KWVitKF9Ou0ktIXqoK6gADE5I6S0wdq8cXZGdLa0VeRm1qik3qxTOufV/r+GFq0g1np83S7B2JvPmZ6iWtxzhLfBXV8SljqhUsuDJmE78nblyZF/ezSdyKBK7aa1/aS9HpIur/e3d5n/i7m+86m8ybmfx8/KvGIWXqIBhtORN4Wg9UZg+xSIorx7TzS51PyzvXFKF1og50vKQVD7lJu3lFy0BrVHFGMK+jgQhFRbuxgnJUQAetztSkHmDhWB0PVycoeUNrV16zsUfDqXXjrOgocqP/zE466oxK8PRczXkF5byAcCwhjIuZRzowoeVhpmYs6qAe6zmShl70MugDCxpeu4/Ci2vh6A4ZLajpDnRPf9gv+3OwGSL0Ad2RTH+2t+dfH2OEHr4ghL+fzz9/IPQbIMo8hK4CAAA=
+шар_bunny:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"dark_gray","text":"Шар
+        BUNNY"}],"text":""}'
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_MOVEMENT_SPEED:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.21
+          name: b12d1625-426a-4bea-8942-6fb25c0d5a9b
+          slot: OFF_HAND
+          uuid: b12d1625-426a-4bea-8942-6fb25c0d5a9b
+          operation: 1
+        GENERIC_ARMOR:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 3.9
+          name: 39d1f589-b269-4f0a-89ec-debbf3bf9291
+          slot: OFF_HAND
+          uuid: 39d1f589-b269-4f0a-89ec-debbf3bf9291
+          operation: 0
+      internal: H4sIAAAAAAAA/02PT1KDMBxGfzo6U7Fb75HSgtOFCxXHJtMEC+FP2LU0NdBQawsdw2E8hUfwLB5DZOnue/Pe5rMALBiG20brl8PbptDSAqtfe3moC3m8gkEtP+rmII8WAJwN4DJe6kbClzQEZalC65To3GC3Zx4i7eNyf4t3sVk9YhdXvZ/du3Mz/dc69TJxtBgTle0WzaqK0XwcaDkLRnkVnfxnpqjHKmZHNm1fR5STkrUPinlByTzs+HxhMp5PREttwdlWJMLJvN5zanyulJ9EE1YKI1pSsJL27ZPxQzLdpOgO4BrO8bo/ctH93sQAw08A9N51P98Af8dUC/sKAQAA
+фарм_меч:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHERITE_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"Фарм
+        Меч"}],"text":""}'
+      enchants:
+        LOOT_BONUS_MOBS: 5
+        DURABILITY: 5
+трезубец:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TRIDENT
+тягун_3:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ENCHANTED_BOOK
+    meta:
+      ==: ItemMeta
+      meta-type: ENCHANTED
+      stored-enchants:
+        RIPTIDE: 3
+верность_3:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ENCHANTED_BOOK
+    meta:
+      ==: ItemMeta
+      meta-type: ENCHANTED
+      stored-enchants:
+        LOYALTY: 3
+громовержец:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ENCHANTED_BOOK
+    meta:
+      ==: ItemMeta
+      meta-type: ENCHANTED
+      stored-enchants:
+        CHANNELING: 1
+рыбачок:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: FISHING_ROD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"dark_aqua","text":"Рыбачок"}],"text":""}'
+      enchants:
+        LUCK: 5
+        LURE: 5
+        MENDING: 1
+        DURABILITY: 3
+пушечка:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: BOW
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        ARROW_FIRE: 1
+        ARROW_INFINITE: 1
+        MENDING: 1
+        ARROW_DAMAGE: 5
+        ARROW_KNOCKBACK: 5
+        DURABILITY: 2
+секира:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHERITE_AXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"Секира"}],"text":""}'
+      enchants:
+        DIG_SPEED: 10
+        LOOT_BONUS_BLOCKS: 3
+        DURABILITY: 3
+кирка_каменщика:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHERITE_PICKAXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"Кирка
+        Каменщика"}],"text":""}'
+      enchants:
+        DIG_SPEED: 10
+        DURABILITY: 3
+фростморн:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHERITE_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"aqua","text":"Фростморн"}],"text":""}'
+      enchants:
+        FIRE_ASPECT: 2
+        DAMAGE_ALL: 6
+        DURABILITY: 3
+      Unbreakable: true
+лопата_песочника:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHERITE_SHOVEL
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"Лопата
+        "},{"bold":false,"italic":false,"color":"dark_gray","text":"Песочника"}],"text":""}'
+      enchants:
+        DIG_SPEED: 8
+        LOOT_BONUS_BLOCKS: 3
+        DURABILITY: 3
+арбалет_домера:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: CROSSBOW
+    meta:
+      ==: ItemMeta
+      meta-type: CROSSBOW
+      display-name: '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"Арбалет
+        Домера"}],"text":""}'
+      enchants:
+        MENDING: 1
+        MULTISHOT: 1
+        PIERCING: 4
+        ARROW_DAMAGE: 5
+        QUICK_CHARGE: 3
+        DURABILITY: 3
+      charged: false
+кирка_везунчик:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHERITE_PICKAXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"dark_purple","text":"Везунчик"}],"text":""}'
+      enchants:
+        LOOT_BONUS_BLOCKS: 5
+        MENDING: 1
+        DURABILITY: 3
+флакон_раздора:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"dark_red","text":"Флакон
+        Раздора"}],"text":""}'
+      custom-effects:
+      - ==: PotionEffect
+        effect: 5
+        duration: 1200
+        amplifier: 2
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 2
+        duration: 1800
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 10
+        duration: 300
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+зелье_бездны:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"red","text":"Зелье
+        Бездны"}],"text":""}'
+      custom-effects:
+      - ==: PotionEffect
+        effect: 5
+        duration: 900
+        amplifier: 2
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 1
+        duration: 900
+        amplifier: 2
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 12
+        duration: 9600
+        amplifier: 2
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 19
+        duration: 900
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+зелье_целителя:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"light_purple","text":"Зелье
+        Целителя"}],"text":""}'
+      custom-color:
+        ==: Color
+        RED: 158
+        BLUE: 182
+        GREEN: 170
+      custom-effects:
+      - ==: PotionEffect
+        effect: 21
+        duration: 600
+        amplifier: 2
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 1
+        duration: 1600
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 10
+        duration: 300
+        amplifier: 2
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 4
+        duration: 300
+        amplifier: 3
+        ambient: false
+        has-particles: true
+        has-icon: true
+быстрее_ветра:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"Быстрее
+        ветра"}],"text":""}'
+      custom-color:
+        ==: Color
+        RED: 238
+        BLUE: 236
+        GREEN: 237
+      custom-effects:
+      - ==: PotionEffect
+        effect: 25
+        duration: 240
+        amplifier: 1
+        ambient: false
+        has-particles: true
+        has-icon: true
+зелье_разлома:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"dark_purple","text":"Зелье
+        Разлома"}],"text":""}'
+      custom-color:
+        ==: Color
+        RED: 238
+        BLUE: 236
+        GREEN: 237
+      custom-effects:
+      - ==: PotionEffect
+        effect: 12
+        duration: 12000
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 14
+        duration: 4800
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 17
+        duration: 600
+        amplifier: 3
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 5
+        duration: 1800
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 1
+        duration: 1800
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+зелье_гармонии:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"light_purple","text":"Зелье
+        Гармонии"}],"text":""}'
+      custom-color:
+        ==: Color
+        RED: 238
+        BLUE: 236
+        GREEN: 237
+      custom-effects:
+      - ==: PotionEffect
+        effect: 21
+        duration: 340
+        amplifier: 2
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 10
+        duration: 340
+        amplifier: 2
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 11
+        duration: 600
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 28
+        duration: 600
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+гравитационная_стрела:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TIPPED_ARROW
+    amount: 8
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"Гравитационная
+        стрела"}],"text":""}'
+      custom-color:
+        ==: Color
+        RED: 206
+        BLUE: 255
+        GREEN: 255
+      custom-effects:
+      - ==: PotionEffect
+        effect: 25
+        duration: 240
+        amplifier: 1
+        ambient: false
+        has-particles: true
+        has-icon: true
+стрела_мгновенный_урон:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TIPPED_ARROW
+    amount: 32
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"Обработанная
+        стрела"}],"text":""}'
+      custom-color:
+        ==: Color
+        RED: 67
+        BLUE: 9
+        GREEN: 10
+      custom-effects:
+      - ==: PotionEffect
+        effect: 7
+        duration: 1
+        amplifier: 1
+        ambient: false
+        has-particles: true
+        has-icon: true
+стрела_обморожения:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TIPPED_ARROW
+    amount: 8
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"aqua","text":"Стрела
+        обморожения"}],"text":""}'
+      custom-color:
+        ==: Color
+        RED: 94
+        BLUE: 131
+        GREEN: 110
+      custom-effects:
+      - ==: PotionEffect
+        effect: 15
+        duration: 80
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 2
+        duration: 80
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+стрела_бури:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TIPPED_ARROW
+    amount: 8
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"aqua","text":"Стрела
+        Бури"}],"text":""}'
+      custom-color:
+        ==: Color
+        RED: 101
+        BLUE: 77
+        GREEN: 55
+      custom-effects:
+      - ==: PotionEffect
+        effect: 9
+        duration: 240
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 10
+        duration: 200
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 15
+        duration: 240
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 4
+        duration: 240
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+пасхальный_топор:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHERITE_AXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"green","text":"Пасхальный
+        топор"}],"text":""}'
+      custom-model-data: 101
+      enchants:
+        FIRE_ASPECT: 2
+        DAMAGE_ALL: 6
+        DURABILITY: 3
+паучее_чутьё:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"red","text":"Паучее
+        Чутьё"}],"text":""}'
+      potion-type: minecraft:water
+      custom-effects:
+      - ==: PotionEffect
+        effect: 1
+        duration: 1200
+        amplifier: 2
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 3
+        duration: 300
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 5
+        duration: 1200
+        amplifier: 2
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 9
+        duration: 800
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 12
+        duration: 12000
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+голова_гринча:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"dark_green","text":"Голова
+        Гринча"}],"text":""}'
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_ARMOR:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 2.0
+          name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+          slot: OFF_HAND
+          uuid: 76d1f21d-f836-4563-b923-09e0eb556faa
+          operation: 0
+        GENERIC_ATTACK_SPEED:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.2
+          name: ResourceKey[minecraft:attribute / minecraft:generic.attack_speed]
+          slot: OFF_HAND
+          uuid: 353f650a-a741-420f-9f82-ebf4b60ff993
+          operation: 0
+        GENERIC_MAX_HEALTH:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: -4.0
+          name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+          slot: OFF_HAND
+          uuid: 79b30f56-3eda-4a46-884a-17ede4a14076
+          operation: 0
+        GENERIC_MOVEMENT_SPEED:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.3
+          name: ResourceKey[minecraft:attribute / minecraft:generic.movement_speed]
+          slot: OFF_HAND
+          uuid: 6b5e5f2e-3bef-4ec8-a648-7c5745349462
+          operation: 1
+      internal: H4sIAAAAAAAA/2WPwU7CQBiEf40mWH2YFkINBw7GguyGbqWULtsb0CXt7r+VlFbdPpcP6B5NnNPMN3MZD8CDp63uEd/bj3ON0gPPuYtsu1peH2DUye+ub+XVA4CbEdznB+wl/EhL/WJf+eWe4smS0OVs62NC1OWZNLk9vpKQGNevXsK1nf3ZTrsDn6KY0KpoNv3R5P56kqJcpcHJ7D5ZRKxQSy04GRKeajFeBPHbbhDj3MTZ4iuJsIpVqYWhOuZLZIrVLKoq4VicUcMGhoLnimWFSTJmhKI1aYLZeTOfAzzCLSndkTv4p1/twOJ0CgEAAA==
+голова_санты:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"white","text":"Голова
+        Санты"}],"text":""}'
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_ATTACK_SPEED:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: -0.3
+          name: ResourceKey[minecraft:attribute / minecraft:generic.attack_speed]
+          slot: OFF_HAND
+          uuid: cf505c02-130b-40c8-9bfa-72c3761a7c47
+          operation: 0
+        GENERIC_KNOCKBACK_RESISTANCE:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.02
+          name: ResourceKey[minecraft:attribute / minecraft:generic.knockback_resistance]
+          slot: OFF_HAND
+          uuid: 42bdea42-1995-434f-b6e4-6f00104c4057
+          operation: 0
+        GENERIC_MAX_HEALTH:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 6.0
+          name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+          slot: OFF_HAND
+          uuid: 11f75f08-374e-422f-bf36-10d318181b5d
+          operation: 0
+        GENERIC_ARMOR_TOUGHNESS:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 4.0
+          name: ResourceKey[minecraft:attribute / minecraft:generic.armor_toughness]
+          slot: OFF_HAND
+          uuid: 5a6b927d-2ad0-4674-bb93-9724aa123c94
+          operation: 0
+      internal: H4sIAAAAAAAA/2VPUU/CMBj8NJpg9cd04GZ48MFIIm1YJ9vo1r7BVhzbVyRjE+av8ifaRxIuueQud/dwBIDAU9L0iJ/t93aHhgBx6mDabmeODzDqzLnrW3MkAHAzgnu5xt7Anxk41XlFy5xjMbDA+TShGLH68ML2cti8s4BZl8/fgsUwvej63TrzUU14pffLfmMlXUxiNPPYK+zqJ0yLcTQrrUqLZ5VJ1FZU4Ud4Ejb01C82ul55KuMoMmlVvfS1jRthJUZpXOmMnUT95etZ6MjObjeOEj7d5vQV4BFuWelO3MEV/gHf2S0rBgEAAA==
+колокольчик:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"yellow","text":"Колокольчик"}],"text":""}'
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_ARMOR:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 2.0
+          name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+          slot: OFF_HAND
+          uuid: 6131ff97-16bb-47a5-855d-a0ab1ce4ea31
+          operation: 0
+        GENERIC_MAX_HEALTH:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 8.0
+          name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+          slot: OFF_HAND
+          uuid: 3410e676-7448-44e7-ba10-13c33789edc4
+          operation: 0
+        GENERIC_MOVEMENT_SPEED:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: -0.15
+          name: ResourceKey[minecraft:attribute / minecraft:generic.movement_speed]
+          slot: OFF_HAND
+          uuid: 7b2bd57e-305f-4e20-8f26-5ec1a1c85c61
+          operation: 1
+      internal: H4sIAAAAAAAA/2VPzU7DMBj7QCCNwsOEjnbagcO0DpZoyWBru+a77SejbZIxdS1q+1w8IDkizZJlW/bFHoAHT2vdGPNRfR8LozzwnDurqi7U5QEGtWrrplIXDwBuBnCfbk2j4Fd1jGCWk0PGzL6jocvxmpglLc8jekq73ZSG1Lp+PgkX3fjfNqi3m8DIIcvx9NnsbEoWw5VR89Xz3iY/GH0FsjcFlm9abFItfeGIOVrUwuky0gQtb3lPCX9PeoxYKfzZi3TEOOl5NOmFnxAeCyvLWYtRmuOUjY8ZeQV4hFt6cEfu4Ap/i9AgpgoBAAA=
+голова_щелкунчика:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"Голова
+        Щелкунчика"}],"text":""}'
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_ATTACK_SPEED:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.3
+          name: ResourceKey[minecraft:attribute / minecraft:generic.attack_speed]
+          slot: OFF_HAND
+          uuid: 96a3f72f-ea2b-4b2c-80c9-0777aea42911
+          operation: 0
+        GENERIC_MAX_HEALTH:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: -8.0
+          name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+          slot: OFF_HAND
+          uuid: 6954dfe1-4941-484c-af1c-e08f9e6cb54a
+          operation: 0
+        GENERIC_ATTACK_DAMAGE:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 2.0
+          name: ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]
+          slot: OFF_HAND
+          uuid: 4ad1554e-6f5a-4791-94fd-a8b1b98e8d3e
+          operation: 0
+      internal: H4sIAAAAAAAA/2WPzVKDMBzE/zo6U6MPQ2TA6aEHxrQ2TEOEUlJy60daoAE7FGrDM/mQ5uiMe9n9ze5lEQCCl+Wp1/qz/TqUWiFANp1V25Xq8gSjTt26vlUXBAB3I3jMNrpX8KNM6Mh14ezXod4Z6ltOl47mtDq/0SYz23fq09r288BfmPGfrddthKdzNyxkE/fbOnMWbqLVPMG7enWVZFbxNMCSHF2eMsyGWRGR6CTJaohIYDiZmrxmQy7iV+teJBjmIqkiQQeWHm9MyFJ+5J6sp9+0weNDPJkAPMM93dsDD/BPv7fh2+ECAQAA
+голова_пингвина:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"aqua","text":"Голова
+        Пингвина"}],"text":""}'
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_ARMOR:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 3.0
+          name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+          slot: OFF_HAND
+          uuid: 1acd632c-e3d1-4894-982d-55eb033dca10
+          operation: 0
+        GENERIC_ATTACK_DAMAGE:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 3.0
+          name: ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]
+          slot: OFF_HAND
+          uuid: c0a99cc4-b6eb-486a-9d40-3509e9e038d0
+          operation: 0
+        GENERIC_MOVEMENT_SPEED:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: -0.3
+          name: ResourceKey[minecraft:attribute / minecraft:generic.movement_speed]
+          slot: OFF_HAND
+          uuid: 5bf31a0c-a0b8-4d18-bdc3-99d4f881d3df
+          operation: 1
+      internal: H4sIAAAAAAAA/2WPy27CMBREb6tWom4/JiFNKhYsqlIVR9hpIImxdzwMJlynKCQVzlf1E5slErOa0TmbIQAEXhbHFvG7/tkdUBMgfTvpujno8xMMGn1p2lqfCQDcDeCxWGGr4U+72FNL422XMW4cjfqdLTxMaHl6o1Xh1h80orbn0/do5kZXbtisRIgyiI2q0nZtC28WzFFP5/7G5r9KFIZ3eajKY5AIGsrSoMz2HRPc8GHu1EQO1Ze88MneJRm3THz6LEuDpHdkmTvZpa9KKGSWdSwrkFb+aJeOxwDPcE+3/YkHuMk/TzvsrAYBAAA=
+голова_эльфа:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"green","text":"Голова
+        Эльфа"}],"text":""}'
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_ARMOR:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 1.5
+          name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+          slot: OFF_HAND
+          uuid: 886a4836-ff2b-47bd-8d67-183b90a57e6c
+          operation: 0
+        GENERIC_MAX_HEALTH:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 10.0
+          name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+          slot: OFF_HAND
+          uuid: 6306f638-d543-4676-a60a-6b8b5b8ba091
+          operation: 0
+        GENERIC_MOVEMENT_SPEED:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.3
+          name: ResourceKey[minecraft:attribute / minecraft:generic.movement_speed]
+          slot: OFF_HAND
+          uuid: 73a05d8c-5b95-4d91-878f-ca4d84250061
+          operation: 1
+      internal: H4sIAAAAAAAA/2WP3W6CQBSET5s2sbQPA7XSeGlKqrtxl1ZZfvZOcRXWgzUIhd2n6iOWSxPnaibfJJNxABx4WR9bxK/6Z1+icsAZ3FnVTakuTzBqVN+0tbo4AHA3gsd4g62CP2WoK9PC3aUUc0P8IUdrF0Oiz+/kFJvtB/FJNfDFzF+a6VV30mySCWZjWsjTd7utYnc5XqFarLy8Er9yTgwLRMcreuRWmMzO3ljwqTMtC1ZR5FHusURYGUjkmnThnOswYjYM8i6zvMiiApk99OxV9CwZNvSh3KfeFOAZ7sluOPEAN/oHfHW8YwYBAAA=
+голова_рудольфа:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"red","text":"Голова
+        Рудольфа"}],"text":""}'
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_ARMOR:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 3.5
+          name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+          slot: OFF_HAND
+          uuid: d248fc39-475f-490b-8d44-cff0e890d83b
+          operation: 0
+        GENERIC_ATTACK_SPEED:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: -0.4
+          name: ResourceKey[minecraft:attribute / minecraft:generic.attack_speed]
+          slot: OFF_HAND
+          uuid: 8376c4b6-0a43-4c04-a581-66d48356c37b
+          operation: 0
+        GENERIC_MAX_HEALTH:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 20.0
+          name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+          slot: OFF_HAND
+          uuid: a3ee24d7-046d-4c57-a0ca-805275081534
+          operation: 0
+      internal: H4sIAAAAAAAA/2WPy06DQBiFf40mdfRhpkPAdNGFEUyHlMG2wDCz62Uql5/aULDAc/mAsjTpWZ0v59scAkDgZVO2iJ/19zFHQ4CM7WzqJjeXJ5g0pmva2lwIANxN4DHZYmvg1/Q+1WlGD6mP+547I0cbiiEvzq/8lPS7d+7watwXb86yn/1z7WYrbVSWn+nTqt1VCV1aazSL9XRfxT8B84bAVVTJjzIofNRS9aFUlpDxVUvOxKA6MXyxwF0NinlT4WYomNcJKbLQTUpRxFdVxFQxjTrito50qXJ/dkzpHOAZ7vlhPPIAN/kDJYX5NgoBAAA=
+голова_пряника:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"Голова
+        Пряника"}],"text":""}'
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_ATTACK_SPEED:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.4
+          name: ResourceKey[minecraft:attribute / minecraft:generic.attack_speed]
+          slot: OFF_HAND
+          uuid: 6590bb7f-3a3d-425f-a8e2-bb6dbe966fd4
+          operation: 0
+        GENERIC_MAX_HEALTH:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: -6.0
+          name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+          slot: OFF_HAND
+          uuid: 3b218d4e-4a2c-4f0f-9815-176821a920db
+          operation: 0
+        GENERIC_ATTACK_DAMAGE:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 2.5
+          name: ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]
+          slot: OFF_HAND
+          uuid: 0e617961-e81f-4740-a688-d69f67fc895d
+          operation: 0
+      internal: H4sIAAAAAAAA/2WPy27CMBREb6tWomk/Jg85iCUtLdjCTgl52TseRsS5pigkFe5X9RObZSVmNUdzNuMBePCybnrEz/brUKP2wBvaWbddrS9PMOr0tetbffEA4G4Ej8UGew2/2jFfVUd/XzHcORoPnK19TKg5j+mpcNs3GlM77ItpvHSTfy7pNiVBGbGjOq36rS38ZZSiXqTBzubfIkxrka18brBRJQ+kEVaEhRWzV0zmzPBQWZ41RJQClZFE2PcfkU1dMpdRMmNWGE54yZ00ecCzj1ravD5UwQTgGe7pfjjxADf5AyCUoTIGAQAA
+зелье_новогодний_ужас:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"text":"§f§lНовогодний ужас"}'
+      potion-type: minecraft:water
+      custom-effects:
+      - ==: PotionEffect
+        effect: 18
+        duration: 300
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 27
+        duration: 300
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 19
+        duration: 300
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 9
+        duration: 300
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+зелье_полярной_ловкости:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"text":"§1§lЗелье Полярной Ловкости"}'
+      potion-type: minecraft:water
+      custom-effects:
+      - ==: PotionEffect
+        effect: 1
+        duration: 900
+        amplifier: 2
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 5
+        duration: 900
+        amplifier: 2
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 26
+        duration: 900
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+зелье_ледяной_крепости:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"text":"§5§lЗелье Ледяной Крепости"}'
+      potion-type: minecraft:water
+      custom-effects:
+      - ==: PotionEffect
+        effect: 11
+        duration: 1001
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 21
+        duration: 1001
+        amplifier: 3
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 22
+        duration: 1001
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 2
+        duration: 1001
+        amplifier: 2
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 20
+        duration: 601
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+зелье_снежный_вихрь:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"text":"§b§lСнежный вихрь"}'
+      potion-type: minecraft:water
+      custom-effects:
+      - ==: PotionEffect
+        effect: 18
+        duration: 800
+        amplifier: 2
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 1
+        duration: 800
+        amplifier: 2
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 14
+        duration: 1500
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 10
+        duration: 1500
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+зелье_кромешника:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"text":"§d§lЭссенция Кромешника"}'
+      potion-type: minecraft:water
+      custom-effects:
+      - ==: PotionEffect
+        effect: 2
+        duration: 1200
+        amplifier: 2
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 7
+        duration: 0
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 9
+        duration: 1201
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 15
+        duration: 901
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 20
+        duration: 901
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+зелье_гринча:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: SPLASH_POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"text":"§2§lЗелье Гринча"}'
+      potion-type: minecraft:water
+      custom-effects:
+      - ==: PotionEffect
+        effect: 2
+        duration: 700
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 18
+        duration: 400
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 9
+        duration: 700
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+зелье_эльфа:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"text":"§b§lЗелье Эльфа"}'
+      potion-type: minecraft:water
+      custom-effects:
+      - ==: PotionEffect
+        effect: 5
+        duration: 1800
+        amplifier: 2
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 1
+        duration: 1800
+        amplifier: 2
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 11
+        duration: 700
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+зелье_гнома:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"text":"§d§lЗелье Гнома"}'
+      potion-type: minecraft:water
+      custom-effects:
+      - ==: PotionEffect
+        effect: 10
+        duration: 700
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 11
+        duration: 700
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 12
+        duration: 12000
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 14
+        duration: 2401
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: 21
+        duration: 1801
+        amplifier: 2
+        ambient: false
+        has-particles: true
+        has-icon: true
+шар_pegas:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"aqua","text":"Голова
+        Пегаса"}],"text":""}'
+      lore:
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"red","text":"Проклятие
+        утраты"}],"text":""}'
+      - '{"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"При
+        нажатии SHIFT:"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Вы
+        получаете СКОРОСТЬ III (0:10)"}],"text":""}'
+      - '{"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"При
+        экипировке в левой руке:"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        +0.3 Скорость атаки"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        +5 Броня"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        +15 Макс. здоровье"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        +2.5 Урон атаки"}],"text":""}'
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_ATTACK_SPEED:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.3
+          name: pegasus_attack_speed
+          slot: OFF_HAND
+          uuid: 1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d
+          operation: 0
+        GENERIC_ARMOR:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 5.0
+          name: pegasus_armor
+          slot: OFF_HAND
+          uuid: 2b3c4d5e-6f7a-8b9c-0d1e-2f3a4b5c6d7e
+          operation: 0
+        GENERIC_MAX_HEALTH:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 15.0
+          name: pegasus_max_health
+          slot: OFF_HAND
+          uuid: 3c4d5e6f-7a8b-9c0d-1e2f-3a4b5c6d7e8f
+          operation: 0
+        GENERIC_ATTACK_DAMAGE:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 2.5
+          name: pegasus_attack_damage
+          slot: OFF_HAND
+          uuid: 4d5e6f7a-8b9c-0d1e-2f3a-4b5c6d7e8f9a
+          operation: 0
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      - HIDE_UNBREAKABLE
+      - HIDE_DESTROYS
+      - HIDE_PLACED_ON
+      - HIDE_POTION_EFFECTS
+      - HIDE_DYE
+      internal: H4sIAAAAAAAA/02PvU7DMBRGLwikYpB4CnZD2qAKMUCRUke1Q9P8M7WpqyS9LiVNUOI3YIa1r4DYGRh4MTKyfUfnLB8BIHA2W9eIj+XzKkdJgHRrK8sql7sT6FWyqepS7ggAHPTgOJhjLeFLtjZNoowuIxvTlpkdezOKDiu212wTtIsRM5nq/PjOnLTDf+2gmocDjA07SzbTeqECOjFclGP3MlX+a6x8w7E4FTpuRZHSxHLRsVgTe0HGQ78vtMi5FooXGXJPoLjiDX+wc+6tdVLEfa596oRMO5ZbCH2PfGQPVxG9BTiFQ7bsThz9NDe/72/WxcfL9x4/n84B/gAAmBAfBgEAAA==
+      PublicBukkitValues:
+        minecraft:pegasus_head: PEGASUS_HEAD
+шар_бога:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"white","text":"Шар
+        Бога"}],"text":""}'
+      lore:
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"red","text":"Проклятие
+        утраты"}],"text":""}'
+      - '{"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Когда
+        во второй руке:"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"При
+        нажатии SHIFT:"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Сопротивление
+        III (0:06)"}],"text":""}'
+      - '{"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"При
+        экипировке в левой руке:"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        +25% Скорость передвижения"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        +3 Броня"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"
+        +2.7 Урон атаки"}],"text":""}'
+      attribute-modifiers:
+        GENERIC_MOVEMENT_SPEED:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.25
+          name: god_movement_speed
+          slot: OFF_HAND
+          uuid: 5e6f7a8b-9c0d-1e2f-3a4b-5c6d7e8f9a0b
+          operation: 1
+        GENERIC_ARMOR:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 3.0
+          name: god_armor
+          slot: OFF_HAND
+          uuid: 6f7a8b9c-0d1e-2f3a-4b5c-6d7e8f9a0b1c
+          operation: 0
+        GENERIC_ATTACK_DAMAGE:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 2.7
+          name: god_attack_damage
+          slot: OFF_HAND
+          uuid: 7a8b9c0d-1e2f-3a4b-5c6d-7e8f9a0b1c2d
+          operation: 0
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      - HIDE_UNBREAKABLE
+      - HIDE_DESTROYS
+      - HIDE_PLACED_ON
+      - HIDE_POTION_EFFECTS
+      - HIDE_DYE
+      internal: H4sIAAAAAAAA/02PTU6DQBiGP40mdXThCTyCASkYFk00YtLBMshPaWd2LR1a5gcbCqbUI3TrynN4AK/jLWTp7n3yPJsXASC4SmSr1Gv9VpSKI0D92vK6KfnuAgYN3zdtzXcIAE4GcJ4tVMvhm3e+weYbYzX3Vd5hp+c0MVSIxfYeV1m3fMIO1r0fPzqTzv3X2s1iZitq+RtWRe1SZ8bEihUfx2aup++BYJJ42KLp2qaHWFDNZJjKYejhO3qgRiCykghSMh1YTPsy0JlkYr1nM2wxMe1C73lItK+IYIKkkcnS3MaV6RbRaARwCad41R85+7m9LqLk4fj1+/nxcuMeAf4AM5D4OQoBAAA=
+      PublicBukkitValues:
+        minecraft:god_ball: GOD_BALL
+шары:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"green","text":"Голова
+        Гидры"}],"text":""}'
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_ARMOR:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 5.0
+          name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+          slot: OFF_HAND
+          uuid: b97776fe-f9da-4f88-9c51-99e17d0c749a
+          operation: 0
+        GENERIC_MAX_HEALTH:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 10.0
+          name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+          slot: OFF_HAND
+          uuid: 6f5ddd39-2884-4b0f-aaf8-d626f58cbbf8
+          operation: 0
+        GENERIC_MOVEMENT_SPEED:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.2
+          name: ResourceKey[minecraft:attribute / minecraft:generic.movement_speed]
+          slot: OFF_HAND
+          uuid: 83f8c025-8c92-44ef-8575-a337e41310b1
+          operation: 1
+      internal: H4sIAAAAAAAA/02PO07DQBiEfxBIZkH01DQ0SI6DjZIO8XDWStbE8WvdRE68iR+7SeTY2OYYlJyCW1BwEg5AQceWFCPNaD6NNAhAAVQ286xiYpglgPZpXM7TLiljBGezoub8udyuMs4QIOl2rKwytj8BpWJtVZdsjwDgQIFjP+Y1gw/WWWoUpmoSWnzZYUNmd6ZyG+e7W7zxu8U9NrCQ/ejOGHeDf6xexYHOad9Ko820XghfHfcdzkZObym8l8hd61INCayCCNoS4ef0FavElbw5bW3Tu4nytUZd3BLN4SSPBM2djGqeOnGLhjxEYhJgneSPLZUbtkmzVdgbAJzCIU7kiaOfy4vroTv+fPu+en/6Pf8C+APor6MYHwEAAA==
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"Шар
+        Д.Хелпера"}],"text":""}'
+      lore:
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"+7.0
+        к здоровью"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"+0.6
+        к скорости атаки"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"+3
+        к стойкости"}],"text":""}'
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_ATTACK_SPEED:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.599
+          name: generic.attackSpeed
+          slot: OFF_HAND
+          uuid: 0146816c-20df-4234-a4c0-fed61856ff16
+          operation: 0
+        GENERIC_MAX_HEALTH:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 7.0
+          name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+          slot: OFF_HAND
+          uuid: ece0fb30-c899-4ec9-bd12-5fc64dab8c63
+          operation: 0
+        GENERIC_ARMOR:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 3.0
+          name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+          slot: OFF_HAND
+          uuid: 08f54deb-c468-4bc9-b1f7-2ebfddb49c76
+          operation: 0
+      ItemFlags:
+      - HIDE_ATTRIBUTES
+      internal: H4sIAAAAAAAA/1WUS66jVhCG6VZHurlpJRvIMJPIAwM2NkTqAQaDwTwMPmA4kxZvA4fH5Q17yCIiZZhp1pE1ZBcZRfHtbiXKqKS/vqr6qwb1jGFP2HMzfky7qPgpDbH37d1rPob3CNVR84y9v+Y9QpemilMUPWHvNK+IsG99VE2F13ZRQ+I4/ow9P4AH3qVR+zX21EVT1zdR+4xh2Jsn7OtrmpTeq/L2N82T2Nq6SQNtb+8bam7i/RV6RdYTRucFEq9Bq/IiUn/p8AgfSkuw17sTW7SR0RcTCzjrxAxHlWqzTA17ue2WZjAFg9r1q8KyyAtZGHloyMfe24kOBAyToGKHr/PAF/LF1QIZH+OwhN6BFOMA0QsUpRMShOIaQHoVa7S9uhrdHa93o94YFlOCF6Qc42rew4JqLspqrO2U2S42jfPzkqteTILJ3FglLinxidpvYyDirD0ulHAyhFqTuzWwjnU0S7QOju6KeRHooCGgXNkpbRHlVveVfG7jwwpPA7DeFxrf97ifZfLLJImpfbhlvQPoEtQHjptQZA600Dm0ShiSZAbXmzMz6HiuJC0yFYMbnDDDffpwKOtzvCYGYJtgdV73NUU62Z05yys8OMabJWCHRFF9DTlIZJtlItjJ0qnLYmo61/r67A9bP03LAzWc+czcNR1zyNO4SxoYt5Ram8ULDapc78txv65kxrdM0Umnin3ZmFM/EuqVIN0EoPnOODBNBJex2I0dHydC9oW93Z9CPdrXx1UjbIFK2QSYANxy7Sq8SYjnXf7s73pOYcTLar4mo7+3XOibUnYQlTNKCN24SguEYKBKxZ2aKJ45Xi7zbJERn7Q3FJQpVZRTYSUV5UqHcCtwcEzUyZk35MXqsk6v2nYD1LZpD4iRd2dBCaJ6WI3NSWmald9w9+U2EoJvfHjCvrI91Edvfo3GKpE4GfduBAo25t132FTiq0QFLqGDhFKBMWuZO6npeJY4Ng1O8gAL1EIL5VLK7h61SAUSDrMEh7fj5JIu7i6Hws2sWQfWqN60AgJ31hZ1Czmp5VI2kcrD7JOw9kVbdx9zv/RJfZHZ+jdhCUV7VjN2VP/ltRqS1D082TO0ZRQ4dh0U9uf5J3MOb9YXzkTRySQeueVzrn31/LofuOJI/7/2ytuzz0mJnrKpdzLxgK8GZfNfD6Ugar+ws6AQipCjeugYw8Pb9pOPK5OrvEu4mUFpINhopHzXeWOGvDRDUbs/brZAgAptyUkVhLkuyrl+kyid13KNf9wLqCQUjQ3kc0pdWNwtjrMG2K2UVJ+8xcYjnvBzbHz4gGHfYG+l8PFy3v35w1/aL38o3/3+4+X7v/32Zwz7B20elDnmBAAA
+      skull-owner: bloxmaster2000
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"dark_gray","text":"Шар
+        BUNNY"}],"text":""}'
+      lore:
+      - '{"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Огнестойкость"}],"text":""}'
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_MOVEMENT_SPEED:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.21
+          name: minecraft:generic.movement_speed
+          slot: OFF_HAND
+          uuid: 00000000-000d-a6be-0000-000000000b38
+          operation: 1
+        GENERIC_ARMOR:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 3.9
+          name: minecraft:generic.armor
+          slot: OFF_HAND
+          uuid: 00000000-000d-a6be-0000-000000000b38
+          operation: 0
+      internal: H4sIAAAAAAAA/03QzU7CQBQF4KvRBAfjk7goP8Vg4kKpgWnoVGCATl0QKIPTMq2kP+p04caND4RLH8O3wJUv4Ghi4u7enLM5HwKoAEofZ2HO4/NwCSgT83S2KJJEITgerQspb9L7VSg5AqSvDU/zkGdHUMn5U16kPEMAsFeBw8lcFhy2XNmG7wlj6dkyULilfzoypIujzRlOJmrRwS0c67x32eqr9r+umc+npmQNW/jJoFjEE6PfGEreG9aCePzgdolwLBKT+rjulHc1h9oRKa8EsYYRsbDp0oHyadBkpVNnlKzZlJm+pXPqKJcK4U7HTRIxxUo7JJGju9fKHdntlWdcAFRhHy/1kIPPt9P3r+eu9/rRud3tXraa50TzFEkY/BFVf3Vm2Y8NfANFQRPLQQEAAA==
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"white","text":"ШАР
+        БОГА"}],"text":""}'
+      lore:
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Когда
+        во второй руке"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"При
+        нажатии SHIFT:"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Сопротивление
+        III (00:06)"}],"text":""}'
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_ARMOR:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 3.0
+          name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+          slot: OFF_HAND
+          uuid: 8729e778-9ab0-4dd9-ab49-8435ed5adfd3
+          operation: 0
+        GENERIC_MOVEMENT_SPEED:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.25
+          name: ResourceKey[minecraft:attribute / minecraft:generic.movement_speed]
+          slot: OFF_HAND
+          uuid: c5afc356-9377-4895-a8d3-c499ac54a721
+          operation: 1
+        GENERIC_ATTACK_DAMAGE:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 2.7
+          name: ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]
+          slot: OFF_HAND
+          uuid: 8ed50319-c19a-4921-bdae-523c7084c925
+          operation: 0
+      internal: H4sIAAAAAAAA/2WQTU6DQBzF/xptKBpP4QFACqYmTTRi0iEFhFJaZtO0MKUzzFDCh5ZGb+MR3HoX972EuDNx9d7Le5v3kwEkkMvXJa2JuKMJ9NNdsqyyhnMZLqe/+lzuNpQTGeTOFaSsKan6INVkXzclqWQAOJHgPFzxhsAnaS0FL7ZKsrB43CKjy8FU4S5ixS3Kw3b9iAwkun78YEza4Z+tXq/mOo80a4tzr1mLUJloPidjX43F7MVmOHNMpEVBqkcHn0UCZ26QDVwT3USHSLFZSB3mUCxsDQsrs0WYYZbu8RxpmM1a13waOMLiDsPMCTwVB7GOcnW48UYjgAs4RUl35OytR8Lvr/vex3XxXhvHY0fnqqPT5DT+Twh+AGo7kr4+AQAA
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"text":"§l§c§lГолова Вампира"}'
+      lore:
+      - '{"text":"§7Вампиризм"}'
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_ARMOR:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 4.5
+          name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+          slot: OFF_HAND
+          uuid: e98acab7-7a94-4848-be1d-c46d463a3aec
+          operation: 0
+        GENERIC_MAX_HEALTH:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 10.0
+          name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+          slot: OFF_HAND
+          uuid: 161a3f5b-e098-4c19-93d1-53a3880b0a43
+          operation: 0
+        GENERIC_ATTACK_DAMAGE:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 2.0
+          name: ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]
+          slot: OFF_HAND
+          uuid: 99b3421b-0eb8-4eb3-bd5b-941ecedefad0
+          operation: 0
+      internal: H4sIAAAAAAAA/02PQU7CQBiFf40SrB7DA0yHtIaFiUSNTMMUW8ahMztoh7RlBpvSIm30Nh6BLXdxzyVsXLl4yXv5vs2zACy4ma1rrV/L91WmlQVW1wpVVpnaXkG/UvuqLtXWAoCzPlzyha4VHFTjIRmlKIk8HTfE7TabIT0leXFHNrxZPhKXmI6PR+6kGf5znWoxd7QYeKncBPXScDQZhFqNQzs2bzua89RvRx9/wYEtGHV8E2D6FDiijfdiTrA0wpaGr0Uuc8F8TVlsU0xa2Xkyf26FIXjKAixYoulLmMrMG64idA9wDeck6Y5cfPYU/zk+9L5vi6/KPZ0AfgGImU1VCgEAAA==
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"dark_green","text":"Голова
+        Кобры"}],"text":""}'
+      lore:
+      - '{"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Когда
+        во второй руке:"}],"text":""}'
+      - '{"extra":[{"text":" "},{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"green","text":"+3.0
+        к Урону"}],"text":""}'
+      - '{"extra":[{"text":" "},{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"green","text":"+20%
+        к Скорости атаки"}],"text":""}'
+      - '{"extra":[{"text":" "},{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"green","text":"+2.5
+        к Стойкости"}],"text":""}'
+      - '{"extra":[{"text":" "},{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"green","text":"Отравляет
+        врагов ядом "}],"text":""}'
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_ARMOR:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 2.5
+          name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+          slot: OFF_HAND
+          uuid: 343a7ff7-5887-4dee-b59d-bcca6846a540
+          operation: 0
+        GENERIC_ATTACK_SPEED:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.4
+          name: ResourceKey[minecraft:attribute / minecraft:generic.attack_speed]
+          slot: OFF_HAND
+          uuid: 61070f1c-0fdd-4620-aab7-b4154532925e
+          operation: 0
+        GENERIC_ATTACK_DAMAGE:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 2.0
+          name: ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]
+          slot: OFF_HAND
+          uuid: f28cee31-1d78-4ed3-a77a-3a6246e28770
+          operation: 0
+      ItemFlags:
+      - HIDE_ATTRIBUTES
+      - HIDE_PLACED_ON
+      - HIDE_POTION_EFFECTS
+      internal: H4sIAAAAAAAA/1WQT06DQByFfxobKxrv4cIE2oCpu6r9M6QFoQhlYtIUmHYGBtpSsNC1iSuvYoxXcesVvIELZ6m79+W9zfskgCZI+W7GCpJeswga4SrI5xKcTZKS8/t8tWCcSCCJtCZ5wcj2BJoFqYoyJ1sJAA6a0HDnvCTwTmpdxlMqR1OdhzXSBDsTmZsoXl+hzK2DW6ShVPTDrjaqO3+2ajH3VO63dYozqwxSVx61bU6GthKmD0+mZ9NxvKzGLUvGsUv9ltUyPTcxnGTn7/uJOejJxp3OBCuG01PxwGD+/oaPnbAyHUrxAFPf61Mc9xQcL1U/7rLFVOkAnMIhisSJo+eX48fLr/7368XH5u1n9imsnAsrZcbC/2bgF1/KAgEyAQAA

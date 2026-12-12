@@ -1,0 +1,812 @@
+acacia_boat: акациевая лодка
+acacia_button: акациевая кнопка
+acacia_door: акациевая дверь
+acacia_fence: акациевый забор
+acacia_fence_gate: акациевые ворота
+acacia_leaves: акациевые листья
+acacia_log: акациевое бревно
+acacia_planks: акациевые доски
+acacia_pressure_plate: акациевая нажимная плита
+acacia_sapling: саженец акации
+acacia_sign: акациевая табличка
+acacia_slab: акациевая плита
+acacia_stairs: акациевые ступеньки
+acacia_trapdoor: акациевый люк
+acacia_wood: акациевая древесина
+activator_rail: активирующие рельсы
+air: воздух
+allium: лук-батун
+amethyst_block: аметистовый блок
+amethyst_cluster: аметистовый кластер
+ancient_debris: древние обломки
+andesite: андезит
+andesite_slab: андезитовая плита
+andesite_stairs: андезитовые ступеньки
+andesite_wall: андезитовая стена
+anvil: наковальня
+apple: яблоко
+armor_stand: стойка для брони
+arrow: стрела
+azure_bluet: голубой василёк
+baked_potato: печёный картофель
+bamboo: бамбук
+barrel: бочка
+barrier: барьер
+basalt: базальт
+beacon: маяк
+bedrock: коренная порода
+bee_nest: пчелиное гнездо
+beehive: улей
+beetroot: свёкла
+beetroot_seeds: семена свёклы
+beetroot_soup: свекольный суп
+bell: колокол
+birch_boat: берёзовая лодка
+birch_button: берёзовая кнопка
+birch_door: берёзовая дверь
+birch_fence: берёзовый забор
+birch_fence_gate: берёзовые ворота
+birch_leaves: берёзовые листья
+birch_log: берёзовое бревно
+birch_planks: берёзовые доски
+birch_pressure_plate: берёзовая нажимная плита
+birch_sapling: саженец берёзы
+birch_sign: берёзовая табличка
+birch_slab: берёзовая плита
+birch_stairs: берёзовые ступеньки
+birch_trapdoor: берёзовый люк
+birch_wood: берёзовая древесина
+black_banner: чёрный флаг
+black_bed: чёрная кровать
+black_carpet: чёрный ковёр
+black_concrete: чёрный бетон
+black_concrete_powder: чёрный цемент
+black_glazed_terracotta: чёрная глазурованная терракота
+black_shulker_box: чёрный шалкеровый ящик
+black_stained_glass: чёрное стекло
+black_stained_glass_pane: чёрная стеклянная панель
+black_terracotta: чёрная терракота
+black_wool: чёрная шерсть
+blast_furnace: плавильная печь
+blue_banner: синий флаг
+blue_bed: синяя кровать
+blue_carpet: синий ковёр
+blue_concrete: синий бетон
+blue_concrete_powder: синий цемент
+blue_glazed_terracotta: синяя глазурованная терракота
+blue_ice: синий лёд
+blue_orchid: синяя орхидея
+blue_shulker_box: синий шалкеровый ящик
+blue_stained_glass: синее стекло
+blue_stained_glass_pane: синяя стеклянная панель
+blue_terracotta: синяя терракота
+blue_wool: синяя шерсть
+bone: кость
+bone_block: костяной блок
+bone_meal: костная мука
+book: книга
+bookshelf: книжный шкаф
+bow: лук
+bowl: миска
+brain_coral: мозговой коралл
+brain_coral_block: блок мозгового коралла
+brain_coral_fan: веерный мозговой коралл
+bread: хлеб
+brewing_stand: варочная стойка
+brick: кирпич
+brick_slab: кирпичная плита
+brick_stairs: кирпичные ступеньки
+brick_wall: кирпичная стена
+bricks: кирпичи
+brown_banner: коричневый флаг
+brown_bed: коричневая кровать
+brown_carpet: коричневый ковёр
+brown_concrete: коричневый бетон
+brown_concrete_powder: коричневый цемент
+brown_glazed_terracotta: коричневая глазурованная терракота
+brown_mushroom: коричневый гриб
+brown_mushroom_block: коричневый грибной блок
+brown_shulker_box: коричневый шалкеровый ящик
+brown_stained_glass: коричневое стекло
+brown_stained_glass_pane: коричневая стеклянная панель
+brown_terracotta: коричневая терракота
+brown_wool: коричневая шерсть
+bubble_coral: пузырчатый коралл
+bubble_coral_block: блок пузырчатого коралла
+bubble_coral_fan: веерный пузырчатый коралл
+bucket: ведро
+cactus: кактус
+cake: торт
+campfire: костёр
+carrot: морковь
+carrot_on_a_stick: морковь на палочке
+cartography_table: картографический стол
+carved_pumpkin: резная тыква
+cauldron: котёл
+chain: цепь
+chain_command_block: цепной командный блок
+charcoal: древесный уголь
+chest: сундук
+chest_minecart: вагонетка с сундуком
+chicken: сырая курятина
+chiseled_nether_bricks: резные незерские кирпичи
+chiseled_polished_blackstone: резной полированный чернокамень
+chiseled_quartz_block: резной кварцевый блок
+chiseled_red_sandstone: резной красный песчаник
+chiseled_sandstone: резной песчаник
+chiseled_stone_bricks: резные каменные кирпичи
+chorus_flower: цветок хоруса
+chorus_fruit: плод хоруса
+chorus_plant: растение хоруса
+clay: глина
+clay_ball: комок глины
+clock: часы
+coal: уголь
+coal_block: угольный блок
+coal_ore: угольная руда
+coarse_dirt: грубая земля
+cobblestone: булыжник
+cobblestone_slab: булыжная плита
+cobblestone_stairs: булыжные ступеньки
+cobblestone_wall: булыжная стена
+cobweb: паутина
+cocoa_beans: какао-бобы
+cod: сырая треска
+cod_bucket: ведро с треской
+command_block: командный блок
+command_block_minecart: вагонетка с командным блоком
+comparator: компаратор
+compass: компас
+composter: компостер
+conduit: морской проводник
+cooked_beef: жареная говядина
+cooked_chicken: жареная курятина
+cooked_cod: жареная треска
+cooked_mutton: жареная баранина
+cooked_porkchop: жареная свинина
+cooked_rabbit: жареная крольчатина
+cooked_salmon: жареный лосось
+cookie: печенье
+cornflower: василёк
+cracked_nether_bricks: потрескавшиеся незерские кирпичи
+cracked_polished_blackstone_bricks: потрескавшиеся полированные чернокаменные кирпичи
+cracked_stone_bricks: потрескавшиеся каменные кирпичи
+crafting_table: верстак
+creeper_head: голова крипера
+crimson_button: багровая кнопка
+crimson_door: багровая дверь
+crimson_fence: багровый забор
+crimson_fence_gate: багровые ворота
+crimson_fungus: багровый гриб
+crimson_hyphae: багровые гифы
+crimson_nylium: багровый нилий
+crimson_planks: багровые доски
+crimson_pressure_plate: багровая нажимная плита
+crimson_roots: багровые корни
+crimson_sign: багровая табличка
+crimson_slab: багровая плита
+crimson_stairs: багровые ступеньки
+crimson_trapdoor: багровый люк
+crossbow: арбалет
+crying_obsidian: плачущий обсидиан
+cut_red_sandstone: тесаный красный песчаник
+cut_red_sandstone_slab: плита тесаного красного песчаника
+cut_sandstone: тесаный песчаник
+cut_sandstone_slab: плита тесаного песчаника
+cyan_banner: бирюзовый флаг
+cyan_bed: бирюзовая кровать
+cyan_carpet: бирюзовый ковёр
+cyan_concrete: бирюзовый бетон
+cyan_concrete_powder: бирюзовый цемент
+cyan_glazed_terracotta: бирюзовая глазурованная терракота
+cyan_shulker_box: бирюзовый шалкеровый ящик
+cyan_stained_glass: бирюзовое стекло
+cyan_stained_glass_pane: бирюзовая стеклянная панель
+cyan_terracotta: бирюзовая терракота
+cyan_wool: бирюзовая шерсть
+damaged_anvil: повреждённая наковальня
+dandelion: одуванчик
+dark_oak_boat: лодка из тёмного дуба
+dark_oak_button: кнопка из тёмного дуба
+dark_oak_door: дверь из тёмного дуба
+dark_oak_fence: забор из тёмного дуба
+dark_oak_fence_gate: ворота из тёмного дуба
+dark_oak_leaves: листья тёмного дуба
+dark_oak_log: бревно тёмного дуба
+dark_oak_planks: доски тёмного дуба
+dark_oak_pressure_plate: нажимная плита из тёмного дуба
+dark_oak_sapling: саженец тёмного дуба
+dark_oak_sign: табличка из тёмного дуба
+dark_oak_slab: плита из тёмного дуба
+dark_oak_stairs: ступеньки из тёмного дуба
+dark_oak_trapdoor: люк из тёмного дуба
+dark_oak_wood: древесина тёмного дуба
+dark_prismarine: тёмный призмарин
+dark_prismarine_slab: плита тёмного призмарина
+dark_prismarine_stairs: ступеньки тёмного призмарина
+daylight_detector: датчик дневного света
+dead_brain_coral: мёртвый мозговой коралл
+dead_brain_coral_block: мёртвый блок мозгового коралла
+dead_brain_coral_fan: мёртвый веерный мозговой коралл
+dead_bubble_coral: мёртвый пузырчатый коралл
+dead_bubble_coral_block: мёртвый блок пузырчатого коралла
+dead_bubble_coral_fan: мёртвый веерный пузырчатый коралл
+dead_bush: мёртвый куст
+dead_fire_coral: мёртвый огненный коралл
+dead_fire_coral_block: мёртвый блок огненного коралла
+dead_fire_coral_fan: мёртвый веерный огненный коралл
+dead_horn_coral: мёртвый роговой коралл
+dead_horn_coral_block: мёртвый блок рогового коралла
+dead_horn_coral_fan: мёртвый веерный роговой коралл
+dead_tube_coral: мёртвый трубчатый коралл
+dead_tube_coral_block: мёртвый блок трубчатого коралла
+dead_tube_coral_fan: мёртвый веерный трубчатый коралл
+detector_rail: детекторные рельсы
+diamond: алмаз
+diamond_axe: алмазный топор
+diamond_block: алмазный блок
+diamond_boots: алмазные ботинки
+diamond_chestplate: алмазный нагрудник
+diamond_helmet: алмазный шлем
+diamond_hoe: алмазная мотыга
+diamond_leggings: алмазные поножи
+diamond_ore: алмазная руда
+diamond_pickaxe: алмазная кирка
+diamond_shovel: алмазная лопата
+diamond_sword: алмазный меч
+diorite: диорит
+diorite_slab: диоритовая плита
+diorite_stairs: диоритовые ступеньки
+diorite_wall: диоритовая стена
+dirt: земля
+dispenser: раздатчик
+dragon_breath: дыхание дракона
+dragon_egg: яйцо дракона
+dragon_head: голова дракона
+dried_kelp: сушёная ламинария
+dried_kelp_block: блок сушёной ламинарии
+dropper: выбросчик
+egg: яйцо
+elytra: элитры
+emerald: изумруд
+emerald_block: изумрудный блок
+emerald_ore: изумрудная руда
+enchanted_book: зачарованная книга
+enchanted_golden_apple: зачарованное золотое яблоко
+enchanting_table: зачаровочный стол
+end_crystal: кристалл края
+end_portal_frame: рамка портала в край
+end_rod: стержень края
+end_stone: камень края
+end_stone_brick_slab: плита из кирпича края
+end_stone_brick_stairs: ступеньки из кирпича края
+end_stone_brick_wall: стена из кирпича края
+end_stone_bricks: кирпичи края
+ender_chest: эндер-сундук
+ender_eye: око эндера
+ender_pearl: жемчуг эндера
+experience_bottle: бутылочка опыта
+farmland: пашня
+feather: перо
+fermented_spider_eye: ферментированный паучий глаз
+fern: папоротник
+filled_map: заполненная карта
+fire_charge: огненный шар
+fire_coral: огненный коралл
+fire_coral_block: блок огненного коралла
+fire_coral_fan: веерный огненный коралл
+firework_rocket: фейерверк
+firework_star: звезда фейерверка
+fishing_rod: удочка
+fletching_table: стол лучника
+flint: кремень
+flint_and_steel: огниво
+flower_pot: цветочный горшок
+furnace: печь
+furnace_minecart: вагонетка с печью
+ghast_tear: слеза гаста
+gilded_blackstone: позолоченный чернокамень
+glass: стекло
+glass_bottle: стеклянная бутылка
+glass_pane: стеклянная панель
+glistering_melon_slice: блестящий ломтик арбуза
+glow_berries: светящиеся ягоды
+glow_ink_sac: светящийся чернильный мешок
+glow_item_frame: светящаяся рамка
+glow_lichen: светящийся лишайник
+glowstone: светокамень
+glowstone_dust: светокаменная пыль
+gold_block: золотой блок
+gold_ingot: золотой слиток
+gold_nugget: золотой самородок
+gold_ore: золотая руда
+golden_apple: золотое яблоко
+golden_axe: золотой топор
+golden_boots: золотые ботинки
+golden_carrot: золотая морковь
+golden_chestplate: золотой нагрудник
+golden_helmet: золотой шлем
+golden_hoe: золотая мотыга
+golden_leggings: золотые поножи
+golden_pickaxe: золотая кирка
+golden_shovel: золотая лопата
+golden_sword: золотой меч
+granite: гранит
+granite_slab: гранитовая плита
+granite_stairs: гранитовые ступеньки
+granite_wall: гранитовая стена
+grass: трава
+grass_block: травяной блок
+gravel: гравий
+gray_banner: серый флаг
+gray_bed: серая кровать
+gray_carpet: серый ковёр
+gray_concrete: серый бетон
+gray_concrete_powder: серый цемент
+gray_glazed_terracotta: серая глазурованная терракота
+gray_shulker_box: серый шалкеровый ящик
+gray_stained_glass: серое стекло
+gray_stained_glass_pane: серая стеклянная панель
+gray_terracotta: серая терракота
+gray_wool: серая шерсть
+green_banner: зелёный флаг
+green_bed: зелёная кровать
+green_carpet: зелёный ковёр
+green_concrete: зелёный бетон
+green_concrete_powder: зелёный цемент
+green_glazed_terracotta: зелёная глазурованная терракота
+green_shulker_box: зелёный шалкеровый ящик
+green_stained_glass: зелёное стекло
+green_stained_glass_pane: зелёная стеклянная панель
+green_terracotta: зелёная терракота
+green_wool: зелёная шерсть
+grindstone: точило
+hay_block: стог сена
+heart_of_the_sea: сердце моря
+heavy_weighted_pressure_plate: тяжёлая нажимная плита
+honey_block: медовый блок
+honey_bottle: бутылка мёда
+honeycomb: пчелиные соты
+honeycomb_block: блок пчелиных сот
+hopper: воронка
+hopper_minecart: вагонетка с воронкой
+horn_coral: роговой коралл
+horn_coral_block: блок рогового коралла
+horn_coral_fan: веерный роговой коралл
+ice: лёд
+infested_chiseled_stone_bricks: заражённые резные каменные кирпичи
+infested_cobblestone: заражённый булыжник
+infested_cracked_stone_bricks: заражённые потрескавшиеся каменные кирпичи
+infested_mossy_stone_bricks: заражённые замшелые каменные кирпичи
+infested_stone: заражённый камень
+infested_stone_bricks: заражённые каменные кирпичи
+ink_sac: чернильный мешок
+iron_axe: железный топор
+iron_bars: железные прутья
+iron_block: железный блок
+iron_boots: железные ботинки
+iron_chestplate: железный нагрудник
+iron_door: железная дверь
+iron_helmet: железный шлем
+iron_hoe: железная мотыга
+iron_ingot: железный слиток
+iron_leggings: железные поножи
+iron_nugget: железный самородок
+iron_ore: железная руда
+iron_pickaxe: железная кирка
+iron_shovel: железная лопата
+iron_sword: железный меч
+iron_trapdoor: железный люк
+item_frame: рамка
+jack_o_lantern: светильник джека
+jukebox: музыкальный автомат
+jungle_boat: лодка из тропического дерева
+jungle_button: кнопка из тропического дерева
+jungle_door: дверь из тропического дерева
+jungle_fence: забор из тропического дерева
+jungle_fence_gate: ворота из тропического дерева
+jungle_leaves: листья тропического дерева
+jungle_log: бревно тропического дерева
+jungle_planks: доски тропического дерева
+jungle_pressure_plate: нажимная плита из тропического дерева
+jungle_sapling: саженец тропического дерева
+jungle_sign: табличка из тропического дерева
+jungle_slab: плита из тропического дерева
+jungle_stairs: ступеньки из тропического дерева
+jungle_trapdoor: люк из тропического дерева
+jungle_wood: древесина тропического дерева
+kelp: ламинария
+ladder: лестница
+lantern: фонарь
+lapis_block: лазуритовый блок
+lapis_lazuli: лазурит
+lapis_ore: лазуритовая руда
+large_fern: большой папоротник
+lava_bucket: ведро лавы
+lead: поводок
+leather: кожа
+leather_boots: кожаные ботинки
+leather_chestplate: кожаный нагрудник
+leather_helmet: кожаный шлем
+leather_leggings: кожаные поножи
+lectern: кафедра
+lever: рычаг
+light_blue_banner: голубой флаг
+light_blue_bed: голубая кровать
+light_blue_carpet: голубой ковёр
+light_blue_concrete: голубой бетон
+light_blue_concrete_powder: голубой цемент
+light_blue_glazed_terracotta: голубая глазурованная терракота
+light_blue_shulker_box: голубой шалкеровый ящик
+light_blue_stained_glass: голубое стекло
+light_blue_stained_glass_pane: голубая стеклянная панель
+light_blue_terracotta: голубая терракота
+light_blue_wool: голубая шерсть
+light_gray_banner: светло-серый флаг
+light_gray_bed: светло-серая кровать
+light_gray_carpet: светло-серый ковёр
+light_gray_concrete: светло-серый бетон
+light_gray_concrete_powder: светло-серый цемент
+light_gray_glazed_terracotta: светло-серая глазурованная терракота
+light_gray_shulker_box: светло-серый шалкеровый ящик
+light_gray_stained_glass: светло-серое стекло
+light_gray_stained_glass_pane: светло-серая стеклянная панель
+light_gray_terracotta: светло-серая терракота
+light_gray_wool: светло-серая шерсть
+light_weighted_pressure_plate: лёгкая нажимная плита
+lilac: сирень
+lily_of_the_valley: ландыш
+lily_pad: кувшинка
+lime_banner: лаймовый флаг
+lime_bed: лаймовая кровать
+lime_carpet: лаймовый ковёр
+lime_concrete: лаймовый бетон
+lime_concrete_powder: лаймовый цемент
+lime_glazed_terracotta: лаймовая глазурованная терракота
+lime_shulker_box: лаймовый шалкеровый ящик
+lime_stained_glass: лаймовое стекло
+lime_stained_glass_pane: лаймовая стеклянная панель
+lime_terracotta: лаймовая терракота
+lime_wool: лаймовая шерсть
+lodestone: магнетитовый блок
+loom: ткацкий станок
+magenta_banner: пурпурный флаг
+magenta_bed: пурпурная кровать
+magenta_carpet: пурпурный ковёр
+magenta_concrete: пурпурный бетон
+magenta_concrete_powder: пурпурный цемент
+magenta_glazed_terracotta: пурпурная глазурованная терракота
+magenta_shulker_box: пурпурный шалкеровый ящик
+magenta_stained_glass: пурпурное стекло
+magenta_stained_glass_pane: пурпурная стеклянная панель
+magenta_terracotta: пурпурная терракота
+magenta_wool: пурпурная шерсть
+magma_block: магмовый блок
+magma_cream: магмовый крем
+melon: арбуз
+melon_seeds: семена арбуза
+melon_slice: ломтик арбуза
+milk_bucket: ведро молока
+minecart: вагонетка
+mossy_cobblestone: замшелый булыжник
+mossy_cobblestone_slab: замшелая булыжная плита
+mossy_cobblestone_stairs: замшелые булыжные ступеньки
+mossy_cobblestone_wall: замшелая булыжная стена
+mossy_stone_brick_slab: замшелая каменная плита
+mossy_stone_brick_stairs: замшелые каменные ступеньки
+mossy_stone_brick_wall: замшелая каменная стена
+mossy_stone_bricks: замшелые каменные кирпичи
+mushroom_stem: стебель гриба
+mushroom_stew: грибной суп
+music_disc_11: пластинка 11
+music_disc_13: пластинка 13
+music_disc_blocks: пластинка blocks
+music_disc_cat: пластинка cat
+music_disc_chirp: пластинка chirp
+music_disc_far: пластинка far
+music_disc_mall: пластинка mall
+music_disc_mellohi: пластинка mellohi
+music_disc_pigstep: пластинка pigstep
+music_disc_stal: пластинка stal
+music_disc_strad: пластинка strad
+music_disc_wait: пластинка wait
+music_disc_ward: пластинка ward
+mutton: сырая баранина
+mycelium: мицелий
+name_tag: бирка
+nautilus_shell: раковина наутилуса
+nether_brick: незерский кирпич
+nether_brick_fence: незерский кирпичный забор
+nether_brick_slab: незерская кирпичная плита
+nether_brick_stairs: незерские кирпичные ступеньки
+nether_brick_wall: незерская кирпичная стена
+nether_bricks: незерские кирпичи
+nether_gold_ore: незерская золотая руда
+nether_quartz_ore: незерская кварцевая руда
+nether_sprouts: незерские ростки
+nether_star: звезда незера
+nether_wart: незерский нарост
+nether_wart_block: блок незерского нароста
+netherite_axe: незеритовый топор
+netherite_block: незеритовый блок
+netherite_boots: незеритовые ботинки
+netherite_chestplate: незеритовый нагрудник
+netherite_helmet: незеритовый шлем
+netherite_hoe: незеритовая мотыга
+netherite_ingot: незеритовый слиток
+netherite_leggings: незеритовые поножи
+netherite_pickaxe: незеритовая кирка
+netherite_scrap: незеритовый лом
+netherite_shovel: незеритовая лопата
+netherite_sword: незеритовый меч
+netherrack: незерак
+note_block: нотный блок
+oak_boat: дубовая лодка
+oak_button: дубовая кнопка
+oak_door: дубовая дверь
+oak_fence: дубовый забор
+oak_fence_gate: дубовые ворота
+oak_leaves: дубовые листья
+oak_log: дубовое бревно
+oak_planks: дубовые доски
+oak_pressure_plate: дубовая нажимная плита
+oak_sapling: саженец дуба
+oak_sign: дубовая табличка
+oak_slab: дубовая плита
+oak_stairs: дубовые ступеньки
+oak_trapdoor: дубовый люк
+oak_wood: дубовая древесина
+observer: наблюдатель
+obsidian: обсидиан
+orange_banner: оранжевый флаг
+orange_bed: оранжевая кровать
+orange_carpet: оранжевый ковёр
+orange_concrete: оранжевый бетон
+orange_concrete_powder: оранжевый цемент
+orange_glazed_terracotta: оранжевая глазурованная терракота
+orange_shulker_box: оранжевый шалкеровый ящик
+orange_stained_glass: оранжевое стекло
+orange_stained_glass_pane: оранжевая стеклянная панель
+orange_terracotta: оранжевая терракота
+orange_tulip: оранжевый тюльпан
+orange_wool: оранжевая шерсть
+oxeye_daisy: ромашка
+packed_ice: плотный лёд
+painting: картина
+paper: бумага
+peony: пион
+petrified_oak_slab: окаменевшая дубовая плита
+phantom_membrane: мембрана фантома
+piglin_head: голова пиглина
+pink_banner: розовый флаг
+pink_bed: розовая кровать
+pink_carpet: розовый ковёр
+pink_concrete: розовый бетон
+pink_concrete_powder: розовый цемент
+pink_glazed_terracotta: розовая глазурованная терракота
+pink_shulker_box: розовый шалкеровый ящик
+pink_stained_glass: розовое стекло
+pink_stained_glass_pane: розовая стеклянная панель
+pink_terracotta: розовая терракота
+pink_tulip: розовый тюльпан
+pink_wool: розовая шерсть
+piston: поршень
+player_head: голова игрока
+podzol: подзол
+pointed_dripstone: заострённый капельник
+poisonous_potato: ядовитый картофель
+polished_andesite: полированный андезит
+polished_andesite_slab: плита полированного андезита
+polished_andesite_stairs: ступеньки полированного андезита
+polished_basalt: полированный базальт
+polished_blackstone: полированный чернокамень
+polished_blackstone_brick_slab: плита полированных чернокаменных кирпичей
+polished_blackstone_brick_stairs: ступеньки полированных чернокаменных кирпичей
+polished_blackstone_brick_wall: стена полированных чернокаменных кирпичей
+polished_blackstone_bricks: полированные чернокаменные кирпичи
+polished_blackstone_button: кнопка полированного чернокамня
+polished_blackstone_pressure_plate: нажимная плита полированного чернокамня
+polished_blackstone_slab: плита полированного чернокамня
+polished_blackstone_stairs: ступеньки полированного чернокамня
+polished_blackstone_wall: стена полированного чернокамня
+polished_diorite: полированный диорит
+polished_diorite_slab: плита полированного диорита
+polished_diorite_stairs: ступеньки полированного диорита
+polished_granite: полированный гранит
+polished_granite_slab: плита полированного гранита
+polished_granite_stairs: ступеньки полированного гранита
+poppy: мак
+porkchop: сырая свинина
+potato: картофель
+potion: зелье
+powered_rail: нажимные рельсы
+prismarine: призмарин
+prismarine_brick_slab: плита призмариновых кирпичей
+prismarine_brick_stairs: ступеньки призмариновых кирпичей
+prismarine_bricks: призмариновые кирпичи
+prismarine_crystals: кристаллы призмарина
+prismarine_shard: осколок призмарина
+prismarine_slab: призмариновая плита
+prismarine_stairs: призмариновые ступеньки
+prismarine_wall: призмариновая стена
+pufferfish: рыба-шар
+pufferfish_bucket: ведро с рыбой-шаром
+pumpkin: тыква
+pumpkin_pie: тыквенный пирог
+pumpkin_seeds: тыквенные семена
+purple_banner: фиолетовый флаг
+purple_bed: фиолетовая кровать
+purple_carpet: фиолетовый ковёр
+purple_concrete: фиолетовый бетон
+purple_concrete_powder: фиолетовый цемент
+purple_glazed_terracotta: фиолетовая глазурованная терракота
+purple_shulker_box: фиолетовый шалкеровый ящик
+purple_stained_glass: фиолетовое стекло
+purple_stained_glass_pane: фиолетовая стеклянная панель
+purple_terracotta: фиолетовая терракота
+purple_wool: фиолетовая шерсть
+quartz: кварц
+quartz_block: кварцевый блок
+quartz_bricks: кварцевые кирпичи
+quartz_pillar: кварцевый столб
+quartz_slab: кварцевая плита
+quartz_stairs: кварцевые ступеньки
+rabbit: сырая крольчатина
+rabbit_foot: кроличья лапка
+rabbit_hide: кроличья шкурка
+rabbit_stew: рагу из кролика
+rail: рельсы
+red_banner: красный флаг
+red_bed: красная кровать
+red_carpet: красный ковёр
+red_concrete: красный бетон
+red_concrete_powder: красный цемент
+red_glazed_terracotta: красная глазурованная терракота
+red_mushroom: красный гриб
+red_mushroom_block: красный грибной блок
+red_nether_brick_slab: плита красных незерских кирпичей
+red_nether_brick_stairs: ступеньки красных незерских кирпичей
+red_nether_brick_wall: стена красных незерских кирпичей
+red_nether_bricks: красные незерские кирпичи
+red_sand: красный песок
+red_sandstone: красный песчаник
+red_sandstone_slab: плита красного песчаника
+red_sandstone_stairs: ступеньки красного песчаника
+red_sandstone_wall: стена красного песчаника
+red_shulker_box: красный шалкеровый ящик
+red_stained_glass: красное стекло
+red_stained_glass_pane: красная стеклянная панель
+red_terracotta: красная терракота
+red_tulip: красный тюльпан
+red_wool: красная шерсть
+redstone: редстоун
+redstone_block: редстоуновый блок
+redstone_lamp: редстоуновая лампа
+redstone_ore: редстоуновая руда
+redstone_torch: редстоуновый факел
+repeater: повторитель
+repeating_command_block: повторяющий командный блок
+respawn_anchor: якорь возрождения
+rose_bush: куст роз
+rotten_flesh: гнилая плоть
+saddle: седло
+salmon: сырой лосось
+salmon_bucket: ведро с лососем
+sand: песок
+sandstone: песчаник
+sandstone_slab: песчаная плита
+sandstone_stairs: песчаные ступеньки
+sandstone_wall: песчаная стена
+scaffolding: строительные леса
+scute: щиток
+sea_lantern: морской фонарь
+sea_pickle: морской огурец
+seagrass: морская трава
+shears: ножницы
+shield: щит
+shroomlight: грибосвет
+shulker_box: шалкеровый ящик
+shulker_shell: панцирь шалкера
+skeleton_skull: череп скелета
+slime_ball: слизь
+slime_block: слизистый блок
+smithing_table: кузнечный стол
+smoker: коптильня
+smooth_basalt: гладкий базальт
+smooth_quartz: гладкий кварц
+smooth_quartz_slab: плита гладкого кварца
+smooth_quartz_stairs: ступеньки гладкого кварца
+smooth_red_sandstone: гладкий красный песчаник
+smooth_red_sandstone_slab: плита гладкого красного песчаника
+smooth_red_sandstone_stairs: ступеньки гладкого красного песчаника
+smooth_sandstone: гладкий песчаник
+smooth_sandstone_slab: плита гладкого песчаника
+smooth_sandstone_stairs: ступеньки гладкого песчаника
+smooth_stone: гладкий камень
+smooth_stone_slab: плита гладкого камня
+snow: снег
+snow_block: снежный блок
+snowball: снежок
+soul_campfire: костёр душ
+soul_lantern: фонарь душ
+soul_sand: песок душ
+soul_soil: почва душ
+soul_torch: факел душ
+spawner: спавнер
+spectral_arrow: спектральная стрела
+spider_eye: паучий глаз
+splash_potion: взрывное зелье
+sponge: губка
+spruce_boat: еловая лодка
+spruce_button: еловая кнопка
+spruce_door: еловая дверь
+spruce_fence: еловый забор
+spruce_fence_gate: еловые ворота
+spruce_leaves: еловые листья
+spruce_log: еловое бревно
+spruce_planks: еловые доски
+spruce_pressure_plate: еловая нажимная плита
+spruce_sign: еловая табличка
+spruce_slab: еловая плита
+spruce_stairs: еловые ступеньки
+spruce_trapdoor: еловый люк
+spruce_wood: еловая древесина
+warped_button: искажённая кнопка
+warped_door: искажённая дверь
+warped_fence: искажённый забор
+warped_fence_gate: искажённые ворота
+warped_fungus: искажённый гриб
+warped_hyphae: искажённые гифы
+warped_nylium: искажённый нилий
+warped_planks: искажённые доски
+warped_pressure_plate: искажённая нажимная плита
+warped_roots: искажённые корни
+warped_sign: искажённая табличка
+warped_slab: искажённая плита
+warped_stairs: искажённые ступеньки
+warped_stem: искажённый стебель
+warped_trapdoor: искажённый люк
+warped_wart_block: блок искажённого нароста
+blackstone: чернокамень
+blackstone_slab: плита из чернокамня
+blackstone_stairs: ступеньки из чернокамня
+blackstone_wall: стена из чернокамня
+twisting_vines: вьющиеся лозы
+twisting_vines_plant: стебель вьющихся лоз
+weeping_vines: плакучие лозы
+weeping_vines_plant: стебель плакучих лоз
+target: мишень
+stonecutter: камнерез
+chainmail_helmet: кольчужный шлем
+chainmail_chestplate: кольчужный нагрудник
+chainmail_leggings: кольчужные поножи
+chainmail_boots: кольчужные ботинки
+zombie_head: голова зомби
+wither_skeleton_skull: череп визер-скелета
+turtle_egg: черепашье яйцо
+turtle_helmet: панцирь черепахи
+chipped_anvil: надтреснутая наковальня
+stripped_oak_log: очищенное дубовое бревно
+stripped_spruce_log: очищенное еловое бревно
+stripped_birch_log: очищенное берёзовое бревно
+stripped_jungle_log: очищенное бревно тропического дерева
+stripped_acacia_log: очищенное акациевое бревно
+stripped_dark_oak_log: очищенное бревно тёмного дуба
+stripped_oak_wood: очищенная дубовая древесина
+stripped_spruce_wood: очищенная еловая древесина
+stripped_birch_wood: очищенная берёзовая древесина
+stripped_jungle_wood: очищенная древесина тропического дерева
+stripped_acacia_wood: очищенная акациевая древесина
+stripped_dark_oak_wood: очищенная древесина тёмного дуба
+stripped_crimson_stem: очищенный багровый стебель
+stripped_warped_stem: очищенный искажённый стебель
+stripped_crimson_hyphae: очищенные багровые гифы
+stripped_warped_hyphae: очищенные искажённые гифы
+trident: трезубец
+beef: сырая говядина
+tropical_fish: тропическая рыба
+tropical_fish_bucket: ведро с тропической рыбой
+tipped_arrow: зачарованная стрела
+lingering_potion: туманное зелье
+knowledge_book: книга знаний
+debug_stick: отладочная палочка

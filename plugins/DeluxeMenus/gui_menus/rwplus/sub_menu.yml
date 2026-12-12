@@ -1,0 +1,135 @@
+menu_title: '&fꈁꀀꈂꌦꈂꀁ&0ꈃꄢ'
+open_command:
+- plus
+- rwplus
+size: 54
+items:
+  info:
+    material: clock
+    model_data: 10001
+    slot: 4
+    display_name: '&6&lИнформация'
+    lore:
+    - ''
+    - ' &fПодписка &6RwPlus &f- уникальная возможность '
+    - ' &fматериально &6помочь &fпроекту и получить много '
+    - ' &6крутых плюшек &fв обмен. '
+    - ''
+    - ' &fВсем подписчикам представляется &65 уникальных '
+    - ' &fбонусов, каждый из которых можно &6докупать по '
+    - ' &fцене &6ниже&f, чем в магазине. '
+    - ' &6Ознакомиться &fсо списком плюшек и докупить их '
+    - ' &fможно по предметам ниже. '
+    - ''
+    - ' &fОплата за подписку &6ежемесячная, &fвозможности '
+    - ' &fплюшек &6сбрасываются &fдо исходных &6каждый вайп. '
+    - ' &fПриобрести подписку можно в меню &6за рилики '
+    - ' &fнажав по предмету &6справа &7(&6&lОформить подписку&7) '
+    - ''
+  status:
+    material: name_tag
+    slot: 11
+    priority: 2
+    display_name: '&6&lСтатус подписки'
+    lore:
+    - ''
+    - ' &fСтатус подписки: %logsub_has% '
+    - ' &fКейсы: &6&l%logsub_case_amount%'
+    - ''
+    - '&fОформить подписку можно за &6рилики,'
+    - '&fиспользуя иконку справа'
+  status_active:
+    material: name_tag
+    slot: 11
+    priority: 1
+    display_name: '&6&lСтатус подписки'
+    lore:
+    - ''
+    - ' &fСтатус подписки: %logsub_has% '
+    - ' &fДо истечения: &6%logsub_expires% '
+    - ''
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'sub.use'
+  buy:
+    material: book
+    slot: 15
+    display_name: '&6&lОформить подписку'
+    lore:
+    - ''
+    - '&fДействует &6несколько &fпериодов'
+    - '&fподписки &6RwPlus'
+    - ''
+    - '&6Нажмите &fдля просмотра &6подробной'
+    - '&6информации &fи оформления подписки'
+    click_commands:
+    - '[openguimenu] sub_buy' 
+  bonus_unavailable:
+    material: note_block
+    slot: 29
+    priority: 2
+    display_name: ' &6&l2 кейса с китами'
+    lore:
+    - ''
+    - ' &fВсе подписчики &6RwPlus &fполучают '
+    - ' &62 бесплатных &fкейса с китами каждый '
+    - ' &fвайп &7(±каждый месяц) '
+    - ''
+    - ' &cВы &lне являетесь &cподписчиком RwPlus '
+    - ' &cи не можете получить бесплатные кейсы. '
+    - ''
+  bonus_available:
+    material: note_block
+    slot: 29
+    priority: 1
+    display_name: ' &6&l2 кейса с китами'
+    lore:
+    - ''
+    - ' &fВсе подписчики &6RwPlus &fполучают '
+    - ' &62 бесплатных &fкейса с китами каждый '
+    - ' &fвайп &7(±каждый месяц) '
+    - ''
+    - ' &aВы &lявляетесь &aподписчиком RwPlus '
+    - ' &aвам уже было выдано 2 бесплатных кейса. '
+    - ''
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'sub.use'
+  
+  clan_sale:
+    material: blaze_powder
+    slot: 30
+    display_name: ' &6&lСкидка 50% на создание клана'
+    lore:
+    - ''
+    - ' &fВсем подписчикам &6RwPlus &fдаётся '
+    - ' &fскидка &650% &fна создание одного '
+    - ' &6собственного клана '
+    - ''
+    - ' &fКоманда для создания: &6&l/clan create '
+    - ''
+  create_warps:
+    material: compass
+    slot: 32
+    display_name: ' &6&lСоздание варпов'
+    lore:
+    - ''
+    - ' &fВсем подписчикам &6RwPlus &fдаётся '
+    - ' &fправо на создание '
+    - ' &6собственного варпа '
+    - ''
+    - ' &fКоманда для создания: &6/setwarp '
+    - ''
+  battlepass:
+    material: writable_book
+    slot: 33
+    display_name: ' &6&lДополнительные награды'
+    lore:
+    - ''
+    - ' &fВсем подписчикам &6RwPlus &fдоступны '
+    - ' &fдополнительные награды боевого пропуска '
+    - ''

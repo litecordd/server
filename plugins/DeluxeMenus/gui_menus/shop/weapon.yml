@@ -1,0 +1,387 @@
+menu_title: '§fꈁꀀꈂꌰꈂꀁ§0ꈃꄅ'
+size: 54
+items:
+  'назад':
+    material: ARROW
+    model_data : 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+      - '[openguimenu] shop'
+
+  'информация':
+    material: CLOCK
+    model_data : 10001
+    slot: 53
+    display_name: '&6ИНФОРМАЦИЯ'
+    lore:
+      - ''
+      - '&f Ваш баланс: &6%playerpoints_points_formatted% &fꐃ'
+      - ''
+      - '&7Пополнить баланс можно'
+      - '&7на сайте: &6NeiroDev.fun'
+
+  'трезубец_нептуна':
+    material: TRIDENT
+    item_flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 13
+    display_name: '&b&lТрезубец Нептуна'
+    lore:
+      - '&7Громовержец '
+      - '&7Пронзание V'
+      - '&7Верность III'
+      - '&7Починка '
+      - '&7Прочность III'
+      - '&7Дает рывок к цели, при успешном попадании'
+      - '&7трезубцем на расстоянии'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена:&6 319 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 319
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 319'
+      - '[console] cashback give %player_name% 319'
+      - '[console] nirw give item neptune_trident %player_name%'
+      - '[refresh]'
+
+  'фарм_меч':
+    material: NETHERITE_SWORD
+    item_flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 20
+    display_name: '&6Фарм Меч'
+    lore:
+      - '&7Добыча V'
+      - '&7Прочность V'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена:&6 222 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 222
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 222'
+      - '[console] cashback give %player_name% 222'
+      - '[console] ik give фарм_меч %player_name%'
+      - '[refresh]'
+
+  'рыбачок':
+    material: FISHING_ROD
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 21
+    display_name: '&3&lРыбачок'
+    lore:
+      - '&7Везение моря V'
+      - '&7Приманка V'
+      - '&7Починка '
+      - '&7Прочность III'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена:&6 119 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 119
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 119'
+      - '[console] cashback give %player_name% 119'
+      - '[console] ik give рыбачок %player_name%'
+      - '[refresh]'
+
+  'пушечка':
+    material: BOW
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 22
+    display_name: '&7&lПушечка'
+    lore:
+      - '&7Воспламенение '
+      - '&7Бесконечность '
+      - '&7Починка '
+      - '&7Сила V'
+      - '&7Отбrasывание V'
+      - '&7Прочность II'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена:&6 239 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 239
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 239'
+      - '[console] cashback give %player_name% 239'
+      - '[console] ik give пушечка %player_name%'
+      - '[refresh]'
+
+  'секира':
+    material: NETHERITE_AXE
+    item_flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 23
+    display_name: '&6&lСекира'
+    lore:
+      - '&7Эффективность X'
+      - '&7Удача III'
+      - '&7Прочность III'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена:&6 99 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 99
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 99'
+      - '[console] cashback give %player_name% 99'
+      - '[console] ik give секира %player_name%'
+      - '[refresh]'
+
+  'кирка_каменщика':
+    material: NETHERITE_PICKAXE
+    item_flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 24
+    display_name: '&6Кирка Каменщика'
+    lore:
+      - '&7Эффективность X'
+      - '&7Прочность III'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена:&6 129 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 129
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 129'
+      - '[console] cashback give %player_name% 129'
+      - '[console] ik give кирка_каменщика %player_name%'
+      - '[refresh]'
+
+  'фростморн':
+    material: NETHERITE_SWORD
+    item_flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 29
+    display_name: '&b&lФростморн'
+    lore:
+      - '&7Заговор огня II'
+      - '&7Острота VI'
+      - '&7Прочность III'
+      - '&9Неразрушаемый'
+      - ''
+      - '&7=================================='
+      - ''
+      - '&fЦена:&6 329 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 329
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 329'
+      - '[console] cashback give %player_name% 329'
+      - '[console] ik give фростморн %player_name%'
+      - '[refresh]'
+
+  'лопата_песочника':
+    material: NETHERITE_SHOVEL
+    item_flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 30
+    display_name: '&6&lЛопата &8Песочника '
+    lore:
+      - '&7Эффективность VIII'
+      - '&7Удача III'
+      - '&7Прочность III'
+      - ''
+      - '&7==================='
+      - ''
+      - '&fЦена:&6 69 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 69
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 69'
+      - '[console] cashback give %player_name% 69'
+      - '[console] ik give лопата_песочника %player_name%'
+      - '[refresh]'
+
+  'арбалет_домера':
+    material: CROSSBOW
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 31
+    display_name: '&6Арбалет Домера'
+    lore:
+      - '&7Починка '
+      - '&7Тройной выстрел '
+      - '&7Пронзание IV'
+      - '&7Сила V'
+      - '&7Быстрая перезарядка III'
+      - '&7Прочность III'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена:&6 239 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 239
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 239'
+      - '[console] cashback give %player_name% 239'
+      - '[console] ik give арбалет_домера %player_name%'
+      - '[refresh]'
+
+  'топор_кратоса':
+    material: NETHERITE_AXE
+    item_flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 32
+    display_name: '&c&lТопор Кратоса'
+    lore:
+      - '&7Заговор огня II'
+      - '&7Острота VI'
+      - '&7Прочность III'
+      - ''
+      - '&7Когда в руке'
+      - '&cЗамедление II'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена:&6 319 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 319
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 319'
+      - '[console] cashback give %player_name% 319'
+      - '[console] nirw give item kratos_axe %player_name%'
+      - '[refresh]'
+
+  'кирка_везунчик':
+    material: NETHERITE_PICKAXE
+    item_flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 33
+    display_name: '&5&lВезунчик'
+    lore:
+      - '&7Удача V'
+      - '&7Починка '
+      - '&7Прочность III'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена:&6 259 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 259
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 259'
+      - '[console] cashback give %player_name% 259'
+      - '[console] ik give кирка_везунчик %player_name%'
+      - '[refresh]'

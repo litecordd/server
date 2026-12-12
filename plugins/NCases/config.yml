@@ -1,0 +1,1986 @@
+# 
+# Сообщения
+# %case% - название кейса из конфига
+# %amount% - количество
+# %player% - игрок
+dataBaseType: SQLite
+host: localhost
+port: 3306
+schema: table
+username: root
+password: root
+hideHolograms: false
+holograms:
+  donate:
+  - '&7&k|||| &2&lКЕЙС С ДОНАТОМ &7&k||||'
+  money:
+  - '&7&k||| &5&lКЕЙС С ВАЛЮТОЙ &7&k|||'
+  really:
+  - '&7&k||| &e&lКЕЙС С РИЛЛИКАМИ &7&k|||'
+  kits:
+  - '&7&k||| &4&lКЕЙС С КИТАМИ &7&k|||'
+  donateitems:
+  - '&7&k||| &6&lКЕЙС С ДОНАТ ВЕЩАМИ &7&k|||'
+  jamshut:
+  - '&7&k||| &d&lКЕЙС ДЖАМШУТА &7&k|||'
+  domer:
+  - '&7&k||| &b&lКЕЙС ДОМЕРА &7&k|||'
+  prefix:
+  - '&7&k||| &1&lКЕЙС С ПРЕФИКСАМИ &7&k|||'
+  leto:
+  - '&7&k||| &6&lЛЕТНИЙ КЕЙС &7&k|||'
+  superdonate:
+  - '&7&k|||| &4&lСУПЕР ДОНАТ КЕЙС &7&k||||'
+messages:
+  config_reloaded:
+  - '&6Кейсы &7» &aКонфиг успешно перезагружен!'
+  case_open:
+  - null
+  case_reserved:
+  - '&6Кейсы &7» &cЭтот кейс открывает кто-то другой'
+  not_keys:
+  - '&6Кейсы &7» &cУ вас нет ключей от этого кейса'
+  takeCase:
+  - '&6Кейсы &7» &fВы забрали у игрока &6%player% &6%amount% &fключей от кейса &6%case%'
+  setCase:
+  - '&6Кейсы &7» &fУ игрока &6%player% &fдобавлено &6%amount% &fкейсов типа &6%case%'
+  lookCase:
+  - '&6Кейсы &7» &fУ игрока &6%player% &fобнаружены кейсы &6%case% &fв количестве
+    &6%amount%'
+  not_permission:
+  - '&6Кейсы &7» &cУ вас не найдено прав на действие!'
+  givedCases:
+  - '&6Кейсы &7» &fВы получили &6%amount% &fкейсов типа &6%case%'
+cases:
+  donate:
+    title: donate
+    type: cmd
+    animation_direction: X
+    location:
+      world: world_spawn
+      x: 47.5
+      y: 63
+      z: 0
+    animation_info:
+      sound: UI_BUTTON_CLICK
+      endSound: ENTITY_ITEM_PICKUP
+      radius: 1.5
+      rotateTime: 3
+      itemsSpeed: 11.5
+      particleSpeed: 8
+      itemsOnRound: 7
+    bull:
+      title: ꔲ
+      material: GRAY_SHULKER_BOX
+      chance: 45
+      command:
+      - lp user %player% parent add bull
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &e%player% &fвыиграл ꔲ
+      - bc;&6 ꐁ &fОткрыв &aДонат кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    bunny:
+      title: ꕖ
+      material: PINK_SHULKER_BOX
+      chance: 10
+      command:
+      - lp user %player% parent add bunny
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &e%player% &fвыиграл ꕖ
+      - bc;&6 ꐁ &fОткрыв &aДонат кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    tiger:
+      title: ꔶ
+      material: ORANGE_SHULKER_BOX
+      chance: 25
+      command:
+      - lp user %player% parent add tiger
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &e%player% &fвыиграл ꔶ
+      - bc;&6 ꐁ &fОткрыв &aДонат кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    dracula:
+      title: ꕄ
+      material: RED_SHULKER_BOX
+      chance: 10
+      command:
+      - lp user %player% parent add dracula
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &e%player% &fвыиграл ꕄ
+      - bc;&6 ꐁ &fОткрыв &aДонат кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    hydra:
+      title: ꕀ
+      material: LIME_SHULKER_BOX
+      chance: 10
+      command:
+      - lp user %player% parent add hydra
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &e%player% &fвыиграл ꕀ
+      - bc;&6 ꐁ &fОткрыв &aДонат кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+  money:
+    title: money
+    type: cmd
+    animation_direction: X
+    location:
+      world: world_spawn
+      x: 44.5
+      y: 63
+      z: 9
+    animation_info:
+      sound: UI_BUTTON_CLICK
+      endSound: ENTITY_ITEM_PICKUP
+      radius: 1.5
+      rotateTime: 3
+      itemsSpeed: 11.5
+      particleSpeed: 8
+      itemsOnRound: 8
+    15k:
+      title: '&e&l15.000 &fꐂ'
+      material: GOLD_INGOT
+      chance: 20
+      command:
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &e&l15.000 &fꐂ
+      - bc;&6 ꐁ &fОткрыв &aКейс с валютой
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+      - eco give %player% 15000
+    25k:
+      title: '&a&l25.000 &fꐂ'
+      material: GOLD_INGOT
+      chance: 20
+      command:
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &a&l25.000 &fꐂ
+      - bc;&6 ꐁ &fОткрыв &aКейс с валютой
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+      - eco give %player% 25000
+    50k:
+      title: '&a&l50.000 &fꐂ'
+      material: GOLD_INGOT
+      chance: 10
+      command:
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &a&l50.000 &fꐂ
+      - bc;&6 ꐁ &fОткрыв &aКейс с валютой
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+      - eco give %player% 50000
+    75k:
+      title: '&a&l75.000 &fꐂ'
+      material: GOLD_INGOT
+      chance: 10
+      command:
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &a&l75.000 &fꐂ
+      - bc;&6 ꐁ &fОткрыв &aКейс с валютой
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+      - eco give %player% 75000
+    150k:
+      title: '&6&l150.000 &fꐂ'
+      material: GOLD_INGOT
+      chance: 10
+      command:
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6&l150.000 &fꐂ
+      - bc;&6 ꐁ &fОткрыв &aКейс с валютой
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+      - eco give %player% 150000
+    250k:
+      title: '&x&F&B&7&8&0&0&l250.000 &fꐂ'
+      material: GOLD_INGOT
+      chance: 10
+      command:
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &x&F&B&7&8&0&0&l250.000 &fꐂ
+      - bc;&6 ꐁ &fОткрыв &aКейс с валютой
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+      - eco give %player% 250000
+    500k:
+      title: '&x&F&B&0&0&0&0&l500.000 &fꐂ'
+      material: GOLD_INGOT
+      chance: 10
+      command:
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &x&F&B&0&0&0&0&l500.000 &fꐂ
+      - bc;&6 ꐁ &fОткрыв &aКейс с валютой
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+      - eco give %player% 500000
+    1kk:
+      title: '&d&l1.000.000 &fꐂ'
+      material: GOLD_INGOT
+      chance: 10
+      command:
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &d&l1.000.000 &fꐂ
+      - bc;&6 ꐁ &fОткрыв &aКейс с валютой
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+      - eco give %player% 1000000
+  really:
+    title: really
+    type: cmd
+    animation_direction: X
+    location:
+      world: world_spawn
+      x: 47
+      y: 63
+      z: -3
+    animation_info:
+      sound: UI_BUTTON_CLICK
+      endSound: ENTITY_ITEM_PICKUP
+      radius: 1.5
+      rotateTime: 3
+      itemsSpeed: 11.5
+      particleSpeed: 8
+      itemsOnRound: 13
+    '10':
+      title: '&a&l10 &fꐃ'
+      material: GOLD_NUGGET
+      chance: 10
+      command:
+      - p give %player% 10
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &a&l10 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &aКейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    '30':
+      title: '&a&l30 &fꐃ'
+      material: GOLD_NUGGET
+      chance: 11
+      command:
+      - p give %player% 30
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &a&l30 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &aКейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    '45':
+      title: '&a&l45 &fꐃ'
+      material: GOLD_NUGGET
+      chance: 11
+      command:
+      - p give %player% 45
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &a&l45 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &aКейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    '60':
+      title: '&6&l60 &fꐃ'
+      material: GOLD_NUGGET
+      chance: 13
+      command:
+      - p give %player% 60
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6&l60 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &aКейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    '80':
+      title: '&6&l80 &fꐃ'
+      material: GOLD_NUGGET
+      chance: 11
+      command:
+      - p give %player% 80
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6&l80 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &aКейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    '100':
+      title: '&6&l100 &fꐃ'
+      material: GOLD_NUGGET
+      chance: 11
+      command:
+      - p give %player% 100
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6&l100 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &aКейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    '150':
+      title: '&6&l150 &fꐃ'
+      material: GOLD_NUGGET
+      chance: 14
+      command:
+      - p give %player% 150
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6&l150 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &aКейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    '300':
+      title: '&c&l300 &fꐃ'
+      material: GOLD_NUGGET
+      chance: 11
+      command:
+      - p give %player% 300
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &c&l300 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &aКейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    '500':
+      title: '&c&l500 &fꐃ'
+      material: GOLD_NUGGET
+      chance: 9
+      command:
+      - p give %player% 500
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &c&l500 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &aКейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    1k:
+      title: '&c&l1000 &fꐃ'
+      material: GOLD_NUGGET
+      chance: 8
+      command:
+      - p give %player% 1000
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &c&l1000 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &aКейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    3k:
+      title: '&4&l3000 &fꐃ'
+      material: GOLD_NUGGET
+      chance: 1
+      command:
+      - p give %player% 3000
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &4&l3000 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &aКейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    6k:
+      title: '&4&l6000 &fꐃ'
+      material: GOLD_NUGGET
+      chance: 0
+      command:
+      - p give %player% 6000
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &4&l6000 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &aКейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    15k:
+      title: '&4&l15000 &fꐃ'
+      material: GOLD_NUGGET
+      chance: 0
+      command:
+      - p give %player% 15000
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &4&l15000 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &aКейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+  kits:
+    title: kits
+    type: cmd
+    animation_direction: X
+    location:
+      world: world_spawn
+      x: 44.5
+      y: 63
+      z: -9
+    animation_info:
+      sound: UI_BUTTON_CLICK
+      endSound: ENTITY_ITEM_PICKUP
+      radius: 1.5
+      rotateTime: 3
+      itemsSpeed: 11.5
+      particleSpeed: 8
+      itemsOnRound: 9
+    start:
+      title: '&7Начальный набор'
+      material: LIGHT_GRAY_SHULKER_BOX
+      chance: 10
+      command:
+      - kit give %player% start
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Начальный набор
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    hero:
+      title: '&7Набор &9&lHERO'
+      material: BLUE_SHULKER_BOX
+      chance: 10
+      command:
+      - kit give %player% hero
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &9&lHERO
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    titan:
+      title: '&7Набор &e&lTITAN'
+      material: YELLOW_SHULKER_BOX
+      chance: 10
+      command:
+      - kit give %player% titan
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &e&lTITAN
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    avenger:
+      title: '&7Набор &a&lAVENGER'
+      material: LIME_SHULKER_BOX
+      chance: 10
+      command:
+      - kit give %player% avenger
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &a&lAVENGER
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    overlord:
+      title: '&7Набор &b&lOVERLORD'
+      material: LIGHT_BLUE_SHULKER_BOX
+      chance: 10
+      command:
+      - kit give %player% overlord
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &b&lOVERLORD
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    magister:
+      title: '&7Набор &6&lMAGISTER'
+      material: ORANGE_SHULKER_BOX
+      chance: 10
+      command:
+      - kit give %player% magister
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &6&lMAGISTER
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    imperator:
+      title: '&7Набор &c&lIMPERATOR'
+      material: RED_SHULKER_BOX
+      chance: 10
+      command:
+      - kit give %player% imperator
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &c&lIMPERATOR
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    dragon:
+      title: '&7Набор &d&lDRAGON'
+      material: MAGENTA_SHULKER_BOX
+      chance: 10
+      command:
+      - kit give %player% dragon
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &d&lDRAGON
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    bull:
+      title: '&7Набор &5&lBULL'
+      material: BROWN_SHULKER_BOX
+      chance: 10
+      command:
+      - kit give %player% bull
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &5&lBULL
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    rabbit:
+      title: '&7Набор &f&lRABBIT'
+      material: WHITE_SHULKER_BOX
+      chance: 10
+      command:
+      - kit give %player% rabbit
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &f&lRABBIT
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    tiger:
+      title: '&7Набор &6&lTIGER'
+      material: ORANGE_SHULKER_BOX
+      chance: 24
+      command:
+      - kit give %player% tiger
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7 Набор &6&lTIGER
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    dracula:
+      title: '&7Набор &c&lDRACULA'
+      material: RED_SHULKER_BOX
+      chance: 17
+      command:
+      - kit give %player% dracula
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &c&lDRACULA
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    dhelper:
+      title: '&7Набор &6&lD.HELPER'
+      material: ORANGE_SHULKER_BOX
+      chance: 5
+      command:
+      - kit give %player% dhelper
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &6&lD.HELPER
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    bunny:
+      title: '&7Набор &x&2&4&2&4&2&4&lB&x&3&3&3&3&3&3&lU&x&4&1&4&1&4&1&lN&x&5&0&5&0&5&0&lN&x&5&E&5&E&5&E&lY'
+      material: BLACK_SHULKER_BOX
+      chance: 18
+      command:
+      - kit give %player% bunny
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &x&2&4&2&4&2&4&lB&x&3&3&3&3&3&3&lU&x&4&1&4&1&4&1&lN&x&5&0&5&0&5&0&lN&x&5&E&5&E&5&E&lY
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+  prefix:
+    title: prefix
+    type: cmd
+    animation_direction: X
+    location:
+      world: world_spawn
+      x: 46.5
+      y: 63
+      z: 6
+    animation_info:
+      sound: UI_BUTTON_CLICK
+      endSound: ENTITY_ITEM_PICKUP
+      radius: 1.5
+      rotateTime: 3
+      itemsSpeed: 11.5
+      particleSpeed: 8
+      itemsOnRound: 7
+    minecrafter:
+      title: '&a&lМАЙНКРАФТЕР'
+      material: GOLD_NUGGET
+      chance: 8.33
+      command:
+      - prefixadmin give %player% &a&lМАЙНКРАФТЕР
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &a&lМАЙНКРАФТЕР
+      - bc;&6 ꐁ &fОткрыв &aКейс с префиксами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    geolog:
+      title: '&6&lГЕОГРАФ'
+      material: GOLD_NUGGET
+      chance: 8.33
+      command:
+      - prefixadmin give %player% &6&lГЕОГРАФ
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6&lГЕОГРАФ
+      - bc;&6 ꐁ &fОткрыв &aКейс с префиксами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    antropolog:
+      title: '&e&lАНТРОПОЛОГ'
+      material: GOLD_NUGGET
+      chance: 8.33
+      command:
+      - prefixadmin give %player% &e&lАНТРОПОЛОГ
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &e&lАНТРОПОЛОГ
+      - bc;&6 ꐁ &fОткрыв &aКейс с префиксами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    brawler:
+      title: '&b&lБРАВЛЕР'
+      material: GOLD_NUGGET
+      chance: 8.33
+      command:
+      - prefixadmin give %player% &b&lБРАВЛЕР
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &b&lБРАВЛЕР
+      - bc;&6 ꐁ &fОткрыв &aКейс с префиксами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    leon:
+      title: '&f&lЛЕОН'
+      material: GOLD_NUGGET
+      chance: 8.33
+      command:
+      - prefixadmin give %player% &f&lЛЕОН
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &f&lЛЕОН
+      - bc;&6 ꐁ &fОткрыв &aКейс с префиксами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    sytener:
+      title: '&d&lСУТЕНЁР'
+      material: GOLD_NUGGET
+      chance: 8.33
+      command:
+      - prefixadmin give %player% &d&lСУТЕНЁР
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &d&lСУТЕНЁР
+      - bc;&6 ꐁ &fОткрыв &aКейс с префиксами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    heiter:
+      title: '&6&lХЕЙТЕР'
+      material: GOLD_NUGGET
+      chance: 8.33
+      command:
+      - prefixadmin give %player% &6&lХЕЙТЕР
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6&lХЕЙТЕР
+      - bc;&6 ꐁ &fОткрыв &aКейс с префиксами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    voron:
+      title: '&9&lВОРОН'
+      material: GOLD_NUGGET
+      chance: 8.33
+      command:
+      - prefixadmin give %player% &9&lВОРОН
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &9&lВОРОН
+      - bc;&6 ꐁ &fОткрыв &aКейс с префиксами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    anarchist:
+      title: '&e&lАНАРХИСТ'
+      material: GOLD_NUGGET
+      chance: 8.33
+      command:
+      - prefixadmin give %player% &9&lВОРОН
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &9&lВОРОН
+      - bc;&6 ꐁ &fОткрыв &aКейс с префиксами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    supreme:
+      title: '&c&lSUPREME'
+      material: GOLD_NUGGET
+      chance: 8.33
+      command:
+      - prefixadmin give %player% &c&lSUPREME
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &c&lSUPREME
+      - bc;&6 ꐁ &fОткрыв &aКейс с префиксами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    povelitel:
+      title: '&a&lПОВЕЛИТЕЛЬ'
+      material: GOLD_NUGGET
+      chance: 8.33
+      command:
+      - prefixadmin give %player% &a&lПОВЕЛИТЕЛЬ
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &a&lПОВЕЛИТЕЛЬ
+      - bc;&6 ꐁ &fОткрыв &aКейс с префиксами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    marvel:
+      title: '&c&lMARVEL'
+      material: GOLD_NUGGET
+      chance: 8.33
+      command:
+      - prefixadmin give %player% &c&lMARVEL
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &c&lMARVEL
+      - bc;&6 ꐁ &fОткрыв &aКейс с префиксами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+  donateitems:
+    title: donateitems
+    type: cmd
+    animation_direction: X
+    location:
+      world: world_spawn
+      x: 46
+      y: 63
+      z: -6
+    animation_info:
+      sound: UI_BUTTON_CLICK
+      endSound: ENTITY_ITEM_PICKUP
+      radius: 1.5
+      rotateTime: 3
+      itemsSpeed: 11.5
+      particleSpeed: 8
+      itemsOnRound: 7
+    ogorodnik:
+      title: '&aШар огородника'
+      material: PLAYER_HEAD
+      texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWFmMzI4Yzg3YjA2ODUwOWFjYTk4MzRlZmFjZTE5NzcwNWZlNWQ0ZjA4NzE3MzFiN2IyMWNkOTliOWZkZGMifX19
+      chance: 8
+      command:
+      - snitems FARM_BALL %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &aШар огородника
+      - bc;&6 ꐁ &fОткрыв &aКейс с донат вещами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    pickaxe:
+      title: '&b&lКирка Каменщика'
+      material: NETHERITE_PICKAXE
+      chance: 8
+      command:
+      - ik give кирка_каменщика %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &b&lКирка Каменщика
+      - bc;&6 ꐁ &fОткрыв &aКейс с донат вещами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    shovel:
+      title: '&b&lЛопата Песочника'
+      material: NETHERITE_SHOVEL
+      chance: 10
+      command:
+      - ik give лопата_песочника %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &b&lЛопата Песочника
+      - bc;&6 ꐁ &fОткрыв &aКейс с донат вещами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    sword:
+      title: '&b&lФарм Меч'
+      material: NETHERITE_SWORD
+      chance: 8
+      command:
+      - ik give фарм_меч %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &b&lФарм Меч
+      - bc;&6 ꐁ &fОткрыв &aКейс с донат вещами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    axe:
+      title: '&b&lСекира'
+      material: NETHERITE_AXE
+      chance: 10
+      command:
+      - ik give секира %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &b&lСекира
+      - bc;&6 ꐁ &fОткрыв &aКейс с донат вещами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    tipped_arrow:
+      title: '&fГравитационная стрела'
+      material: TIPPED_ARROW
+      chance: 8
+      command:
+      - ik give гравитационная_стрела %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &fГравитационная стрела
+      - bc;&6 ꐁ &fОткрыв &aКейс с донат вещами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    glass_bottle:
+      title: '&fБыстрее ветра'
+      material: POTION
+      chance: 8
+      command:
+      - ik give быстрее_ветра %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &fБыстрее ветра
+      - bc;&6 ꐁ &fОткрыв &aКейс с донат вещами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    totem_of_undying:
+      title: '&eТотем бессмертия'
+      material: TOTEM_OF_UNDYING
+      chance: 8
+      command:
+      - give %player% totem_of_undying 1
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &eТотем бессмертия
+      - bc;&6 ꐁ &fОткрыв &aКейс с донат вещами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    enchanted_golden_apple:
+      title: '&dЗачарованное золотое яблоко'
+      material: ENCHANTED_GOLDEN_APPLE
+      chance: 8
+      command:
+      - give %player% enchanted_golden_apple 1
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &dЗачарованное золотое яблоко
+      - bc;&6 ꐁ &fОткрыв &aКейс с донат вещами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+  jamshut:
+    title: jamshut
+    type: cmd
+    animation_direction: X
+    location:
+      world: world_spawn
+      x: -11
+      y: 70.0
+      z: -20.5
+    animation_info:
+      sound: UI_BUTTON_CLICK
+      endSound: ENTITY_ITEM_PICKUP
+      radius: 1.5
+      rotateTime: 3
+      itemsSpeed: 11.5
+      particleSpeed: 8
+      itemsOnRound: 7
+    hero:
+      title: ꔲ &e(25д)
+      material: BLUE_SHULKER_BOX
+      chance: 35
+      command:
+      - lp user %player% parent addtemp bull 25d
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл ꔲ &e(25д)
+      - bc;&6 ꐁ &fОткрыв &aКейс Джамшута
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    titan:
+      title: ꕖ &e(25д)
+      material: YELLOW_SHULKER_BOX
+      chance: 30
+      command:
+      - lp user %player% parent addtemp bunny 25d
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл ꕖ &e(25д)
+      - bc;&6 ꐁ &fОткрыв &aКейс Джамшута
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    avenger:
+      title: ꔶ &e(25д)
+      material: LIME_SHULKER_BOX
+      chance: 25
+      command:
+      - lp user %player% parent addtemp tiger 25d
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл ꔶ &e(25д)
+      - bc;&6 ꐁ &fОткрыв &aКейс Джамшута
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    overlord:
+      title: ꕄ &e(25д)
+      material: LIGHT_BLUE_SHULKER_BOX
+      chance: 5
+      command:
+      - lp user %player% parent addtemp dracula 25d
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл ꕄ &e(25д)
+      - bc;&6 ꐁ &fОткрыв &aКейс Джамшута
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    magister:
+      title: ꕀ &e(25д)
+      material: ORANGE_SHULKER_BOX
+      chance: 2
+      command:
+      - lp user %player% parent addtemp hydra 25d
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл ꕀ &e(25д)
+      - bc;&6 ꐁ &fОткрыв &aКейс Джамшута
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    imperator:
+      title: ꕈ &e(25д)
+      material: RED_SHULKER_BOX
+      chance: 2
+      command:
+      - lp user %player% parent addtemp cobra 25d
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл ꕈ &e(25д)
+      - bc;&6 ꐁ &fОткрыв &aКейс Джамшута
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    dragon:
+      title: ꕒ &e(25д)
+      material: MAGENTA_SHULKER_BOX
+      chance: 1
+      command:
+      - lp user %player% parent addtemp rabbit 25d
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл ꕒ &e(25д)
+      - bc;&6 ꐁ &fОткрыв &aКейс Джамшута
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    hydra:
+      title: ꕠ &e(25д)
+      material: GREEN_SHULKER_BOX
+      chance: 3
+      command:
+      - lp user %player% parent addtemp dhelper 25d
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл  &e(25д)
+      - bc;&6 ꐁ &fОткрыв &aКейс Джамшута
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    vampire:
+      title: ꕅ &e(25д)
+      material: RED_SHULKER_BOX
+      chance: 2
+      command:
+      - lp user %player% parent addtemp vampire 25d
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл ꕅ &e(25д)
+      - bc;&6 ꐁ &fОткрыв &aКейс Джамшута
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    god:
+      title: ꕁ &e(25д)
+      material: YELLOW_SHULKER_BOX
+      chance: 2
+      command:
+      - lp user %player% parent addtemp god 25d
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл ꕁ &e(25д)
+      - bc;&6 ꐁ &fОткрыв &aКейс Джамшута
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    pegasus:
+      title: ꕉ &e(25д)
+      material: ORANGE_SHULKER_BOX
+      chance: 1
+      command:
+      - lp user %player% parent addtemp pegas 25d
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &e%player% &fвыиграл ꕉ &e(25д)
+      - bc;&6 ꐁ &fОткрыв &aКейс Джамшута
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+  domer:
+    title: domer
+    type: cmd
+    animation_direction: X
+    location:
+      world: world_spawn
+      x: 0
+      y: 0
+      z: 0
+    animation_info:
+      sound: UI_BUTTON_CLICK
+      endSound: ENTITY_ITEM_PICKUP
+      radius: 1.5
+      rotateTime: 3
+      itemsSpeed: 11.5
+      particleSpeed: 8
+      itemsOnRound: 7
+    ogorodnik:
+      title: '&2Случайный предмет'
+      material: PAPER
+      texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWFmMzI4Yzg3YjA2ODUwOWFjYTk4MzRlZmFjZTE5NzcwNWZlNWQ0ZjA4NzE3MzFiN2IyMWNkOTliOWZkZGMifX19
+      chance: 10
+      command:
+      - snitems FARM_BALL %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &aШар огородника
+      - bc;&6 ꐁ &fОткрыв &bКейс Домера
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    pickaxe:
+      title: '&2Случайный предмет'
+      material: PAPER
+      chance: 10
+      command:
+      - ik give кирка_каменщика %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &b&lКирка Каменщика
+      - bc;&6 ꐁ &fОткрыв &bКейс Домера
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    shovel:
+      title: '&2Случайный предмет'
+      material: PAPER
+      chance: 10
+      command:
+      - ik give лопата_песочника %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &b&lЛопата Песочника
+      - bc;&6 ꐁ &fОткрыв &bКейс Домера
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    sword:
+      title: '&2Случайный предмет'
+      material: PAPER
+      chance: 9
+      command:
+      - ik give фарм_меч %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &b&lФарм Меч
+      - bc;&6 ꐁ &fОткрыв &bКейс Домера
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    axe:
+      title: '&2Случайный предмет'
+      material: PAPER
+      chance: 9
+      command:
+      - ik give секира %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &b&lСекира
+      - bc;&6 ꐁ &fОткрыв &bКейс Домера
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    tipped_arrow:
+      title: '&2Случайный предмет'
+      material: PAPER
+      chance: 8
+      command:
+      - ik give гравитационная_стрела %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &fГравитационная стрела
+      - bc;&6 ꐁ &fОткрыв &bКейс Домера
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    glass_bottle:
+      title: '&2Случайный предмет'
+      material: PAPER
+      chance: 8
+      command:
+      - ik give быстрее_ветра %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &fБыстрее ветра
+      - bc;&6 ꐁ &fОткрыв &bКейс Домера
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    totem_of_undying:
+      title: '&2Случайный предмет'
+      material: PAPER
+      chance: 7
+      command:
+      - give %player% totem_of_undying 1
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &eТотем бессмертия
+      - bc;&6 ꐁ &fОткрыв &bКейс Домера
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    enchanted_golden_apple:
+      title: '&2Случайный предмет'
+      material: PAPER
+      chance: 7
+      command:
+      - give %player% enchanted_golden_apple 1
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &dЗачарованное золотое яблоко
+      - bc;&6 ꐁ &fОткрыв &bКейс Домера
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    ogorodnikkk:
+      title: '&2Случайный предмет'
+      material: PAPER
+      chance: 10
+      command:
+      - snitems FARM_BALL %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &aШар огородника
+      - bc;&6 ꐁ &fОткрыв &bКейс Домера
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    frostmorn:
+      title: '&2Случайный предмет'
+      material: PAPER
+      chance: 10
+      command:
+      - ik give фростморн %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &b&lФростморн
+      - bc;&6 ꐁ &fОткрыв &bКейс Домера
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    flakonrazdora:
+      title: '&2Случайный предмет'
+      material: PAPER
+      chance: 10
+      command:
+      - ik give флакон_раздора %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &4&lФлакон Pаздора
+      - bc;&6 ꐁ &fОткрыв &bКейс Домера
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    random_kit_1:
+      title: '&2Случайный предмет'
+      material: PAPER
+      chance: 10
+      command:
+      - kit give %player% dragon
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &d&lDRAGON
+      - bc;&6 ꐁ &fОткрыв &bКейс Домера
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    random_kit_2:
+      title: '&2Случайный предмет'
+      material: PAPER
+      chance: 1
+      command:
+      - kit give %player% pegas
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &6&lPEGAS
+      - bc;&6 ꐁ &fОткрыв &bКейс Домера
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    random_kit_3:
+      title: '&2Случайный предмет'
+      material: PAPER
+      chance: 4
+      command:
+      - kit give %player% cobra
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &a&lCOBRA
+      - bc;&6 ꐁ &fОткрыв &bКейс Домера
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+  leto:
+    title: leto
+    type: cmd
+    animation_direction: X
+    location:
+      world: world_spawn
+      x: 87.5
+      y: 61
+      z: -2
+    animation_info:
+      sound: UI_BUTTON_CLICK
+      endSound: ENTITY_ITEM_PICKUP
+      radius: 1.5
+      rotateTime: 3
+      itemsSpeed: 11.5
+      particleSpeed: 8
+      itemsOnRound: 7
+    sphere1:
+      title: '&c&lШар Огня'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give sphere sphere1 %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &c&lШар Огня
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    sphere2:
+      title: '&9&lШар Воды'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give sphere sphere2 %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &9&lШар Воды
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    sphere3:
+      title: '&6&lШар Земли'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give sphere sphere3 %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6&lШар Земли
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    sphere4:
+      title: '&e&lШар Света'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give sphere sphere4 %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &e&lШар Света
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    sphere5:
+      title: '&d&lШар Порядка'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give sphere sphere5 %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &d&lШар Порядка
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    sphere6:
+      title: '&5&lШар Хаоса'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give sphere sphere6 %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5&lШар Хаоса
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    sphere7:
+      title: '&f&lШар Воздуха'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give sphere sphere7 %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &f&lШар Воздуха
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    superman:
+      title: '&b&lСила СуперМена'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give sphere superman %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &b&lСила СуперМена
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    batman:
+      title: '&5&lГолова Бетмена'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give sphere batman %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5&lГолова Бетмена
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    thor:
+      title: '&b&lГолова Тора'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give sphere thor %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &b&lГолова Тора
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    spiderman:
+      title: '&c&lГолова Человека-Паука'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give sphere spiderman %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &c&lГолова Человека-Паука
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    hulk:
+      title: '&2&lГОЛОВА ХАЛКА'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give sphere hulk %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &2&lГОЛОВА ХАЛКА
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    ironman:
+      title: '&e&lГолова Железного Человека'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give sphere ironman %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &e&lГолова Железного Человека
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    rabbit:
+      title: '&7&lГолова Кролика'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give sphere rabbit %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7&lГолова Кролика
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    sharbog:
+      title: '&f&lШАР БОГА'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give sphere sharbog %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &f&lШАР БОГА
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    sharpegas:
+      title: '&b&lГолова Пегаса'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give sphere sharpegas %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &b&lГолова Пегаса
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    ogorodnik_head:
+      title: '&aШар огородника'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give sphere ogorodnik_head %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &aШар огородника
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    cobra_ball:
+      title: '&2&lГолова Кобры'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give sphere cobra_ball %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &2&lГолова Кобры
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    bunny_ball:
+      title: '&8&lШар BUNNY'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give sphere bunny_ball %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &8&lШар BUNNY
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    dracula_head:
+      title: '&c&lГолова Люцифера'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give sphere dracula_head %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &c&lГолова Люцифера
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    regeneration_ball:
+      title: '&dШар Регенерации'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give sphere regeneration_ball %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &dШар Регенерации
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    red_bull_ball:
+      title: '&b&lШар Ред&4&lБулла'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give sphere red_bull_ball %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &b&lШар Ред&4&lБулла
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    fanta_ball:
+      title: '&6&lШар Фанты'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give sphere fanta_ball %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6&lШар Фанты
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    sprite_ball:
+      title: '&a&lШар Спрайта'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give sphere sprite_ball %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &a&lШар Спрайта
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    green_tea_cup:
+      title: '&2&lЧашка Зелёного Чая'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give sphere green_tea_cup %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &2&lЧашка Зелёного Чая
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    pepsi_ball:
+      title: '&9&lШар Пепси'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give sphere pepsi_ball %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &9&lШар Пепси
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    coca_cola_ball:
+      title: '&c&lШар КокаКолы'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give sphere coca_cola_ball %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &c&lШар КокаКолы
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    shears:
+      title: '&6&lСупер Ножницы &7- &63 &7использований'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item shears %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6&lСупер Ножницы
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    draconid_totem:
+      title: '&6Тотем Драконида'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item draconid_totem %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6Тотем Драконида
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    witch_totem:
+      title: '&5Тотем Ведьмы'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item witch_totem %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5Тотем Ведьмы
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    random_potion:
+      title: '&b&lРандомное зелье'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item random_potion %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &b&lРандомное зелье
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    random_egg:
+      title: '&b&lРандомное яйцо'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item random_egg %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &b&lРандомное яйцо
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    neptune_trident:
+      title: '&b&lТрезубец Нептуна'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item neptune_trident %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &b&lТрезубец Нептуна
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    clear_arrow:
+      title: '&f&lКлирик'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item clear_arrow %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &f&lКлирик
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    heart_of_hydra:
+      title: '&5Сердце Гидры'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item heart_of_hydra %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5Сердце Гидры
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    kratos_axe:
+      title: '&c&lТопор Кратоса'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item kratos_axe %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &c&lТопор Кратоса
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    scroll_of_exp:
+      title: '&eСвиток опыта'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item scroll_of_exp %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &eСвиток опыта
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    anti_fly:
+      title: '&5Анти Полет'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item anti_fly %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5Анти Полет
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    healing_potion:
+      title: Целительное зелье
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item healing_potion %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &fЦелительное зелье
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    rose_sword:
+      title: '&d&lМеч из Розы'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item rose_sword %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &d&lМеч из Розы
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    easter_sword:
+      title: '&d&lПА&5&lСХ&9&lАЛ&3&lЬН&b&lЫЙ МЕЧ'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item easter_sword %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &d&lПА&5&lСХ&9&lАЛ&3&lЬН&b&lЫЙ МЕЧ
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    easter_axe:
+      title: '&d&lПА&5&lСХ&9&lАЛ&3&lЬН&b&lЫЙ ТОПОР'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item easter_axe %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &d&lПА&5&lСХ&9&lАЛ&3&lЬН&b&lЫЙ ТОПОР
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    titans_armor:
+      title: '&e&lБроня Титанов'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item titans_armor %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &e&lБроня Титанов
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    hulk_radiation:
+      title: '&a&lРадиация ХАЛКА'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item hulk_radiation %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &a&lРадиация ХАЛКА
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    kryptonite:
+      title: '&2&lКриптонит'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item kryptonite %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &2&lКриптонит
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    thor_healing:
+      title: '&d&lЛечение Тора'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item thor_healing %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &d&lЛечение Тора
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    spider_power:
+      title: '&c&lПаучья Сила'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item spider_power %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &c&lПаучья Сила
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    darkpulse:
+      title: '&5&lТёмный Пульс'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item darkpulse %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5&lТёмный Пульс
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    elytra:
+      title: '&3&lКрылья Ангела'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item elytra %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &3&lКрылья Ангела
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    vezyn:
+      title: '&5&lВезунчик'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item vezyn %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5&lВезунчик
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    firework:
+      title: '&6Фейерверк'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item firework %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6Фейерверк
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    ender_axe:
+      title: '&d&lЭндер-Топор'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item ender_axe %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &d&lЭндер-Топор
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    unbreakable_helmet:
+      title: '&e&lНерушимый Шлем'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item unbreakable_helmet %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &e&lНерушимый Шлем
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    crimson_lotus:
+      title: '&4&lАлый Лотос'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item crimson_lotus %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &4&lАлый Лотос
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    summer_potion:
+      title: '&c&lЛетнее Зелье'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item summer_potion %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &c&lЛетнее Зелье
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    zeni_potion:
+      title: '&6&lЗелье Зени'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item zeni_potion %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6&lЗелье Зени
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    andreypl_potion:
+      title: '&c&lЗелье АндрейПЛа'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item andreypl_potion %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &c&lЗелье АндрейПЛа
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    netherplay_potion:
+      title: '&2&lЗелье НезерПлея'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item netherplay_potion %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &2&lЗелье НезерПлея
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    domer_potion:
+      title: '&f&lЗелье Домера'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item domer_potion %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &f&lЗелье Домера
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    beff_potion:
+      title: '&d&lЗелье Беффа'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item beff_potion %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &d&lЗелье Беффа
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    gloom_essence:
+      title: '&8&lЭссенция Кромешника'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give item gloom_essence %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &8&lЭссенция Кромешника
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    trap:
+      title: '&b&lЛовушка'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give trap trap %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &b&lЛовушка
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+    ender_trap:
+      title: '&5&lЭндер Ловушка'
+      material: AIR
+      chance: 1
+      command:
+      - nirw give trap ender_trap %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5&lЭндер Ловушка
+      - bc;&6 ꐁ &fОткрыв &aЛетний кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+      - bc;&6 ꐀ
+  superdonate:
+    title: superdonate
+    type: cmd
+    animation_direction: X
+    location:
+      world: world_spawn
+      x: 47
+      y: 63
+      z: 3
+    animation_info:
+      sound: UI_BUTTON_CLICK
+      endSound: ENTITY_ITEM_PICKUP
+      radius: 1.5
+      rotateTime: 3
+      itemsSpeed: 11.5
+      particleSpeed: 8
+      itemsOnRound: 7
+    hydra:
+      title: ꕀ
+      material: GREEN_SHULKER_BOX
+      chance: 35
+      command:
+        - lp user %player% parent add hydra
+        - bc;&6 ꐁ
+        - bc;&6 ꐁ &fИгрок &e%player% &fвыиграл ꕀ
+        - bc;&6 ꐁ &fОткрыв &4Супер Донат Кейс
+        - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+        - bc;&6 ꐀ
+    rabbit:
+      title: ꕒ
+      material: WHITE_SHULKER_BOX
+      chance: 30
+      command:
+        - lp user %player% parent add rabbit
+        - bc;&6 ꐁ
+        - bc;&6 ꐁ &fИгрок &e%player% &fвыиграл ꕒ
+        - bc;&6 ꐁ &fОткрыв &4Супер Донат Кейс
+        - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+        - bc;&6 ꐀ
+    cobra:
+      title: ꕈ
+      material: LIME_SHULKER_BOX
+      chance: 25
+      command:
+        - lp user %player% parent add cobra
+        - bc;&6 ꐁ
+        - bc;&6 ꐁ &fИгрок &e%player% &fвыиграл ꕈ
+        - bc;&6 ꐁ &fОткрыв &4Супер Донат Кейс
+        - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+        - bc;&6 ꐀ
+    vapmire:
+      title: ꕅ
+      material: RED_SHULKER_BOX
+      chance: 20
+      command:
+        - lp user %player% parent add vampire
+        - bc;&6 ꐁ
+        - bc;&6 ꐁ &fИгрок &e%player% &fвыиграл ꕅ
+        - bc;&6 ꐁ &fОткрыв &4Супер Донат Кейс
+        - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+        - bc;&6 ꐀ
+    god:
+      title: ꕁ
+      material: YELLOW_SHULKER_BOX
+      chance: 15
+      command:
+        - lp user %player% parent add god
+        - bc;&6 ꐁ
+        - bc;&6 ꐁ &fИгрок &e%player% &fвыиграл ꕁ
+        - bc;&6 ꐁ &fОткрыв &4Супер Донат Кейс
+        - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+        - bc;&6 ꐀ
+    pegas:
+      title: ꕉ
+      material: ORANGE_SHULKER_BOX
+      chance: 10
+      command:
+        - lp user %player% parent add pegas
+        - bc;&6 ꐁ
+        - bc;&6 ꐁ &fИгрок &e%player% &fвыиграл ꕉ
+        - bc;&6 ꐁ &fОткрыв &4Супер Донат Кейс
+        - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+        - bc;&6 ꐀ
+    dhelper:
+      title: ꕠ
+      material: YELLOW_SHULKER_BOX
+      chance: 8
+      command:
+        - lp user %player% parent add dhelper
+        - bc;&6 ꐁ
+        - bc;&6 ꐁ &fИгрок &e%player% &fвыиграл ꕠ
+        - bc;&6 ꐁ &fОткрыв &4Супер Донат Кейс
+        - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+        - bc;&6 ꐀ
+    dmoder:
+      title: ꔥ
+      material: BLUE_SHULKER_BOX
+      chance: 5
+      command:
+        - lp user %player% parent add dmoder
+        - bc;&6 ꐁ
+        - bc;&6 ꐁ &fИгрок &e%player% &fвыиграл ꔥ
+        - bc;&6 ꐁ &fОткрыв &4Супер Донат Кейс
+        - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+        - bc;&6 ꐀ
+    dadmin:
+      title: ꕗ
+      material: RED_SHULKER_BOX
+      chance: 2
+      command:
+        - lp user %player% parent add dadmin
+        - bc;&6 ꐁ
+        - bc;&6 ꐁ &fИгрок &e%player% &fвыиграл ꕗ
+        - bc;&6 ꐁ &fОткрыв &4Супер Донат Кейс
+        - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+        - bc;&6 ꐀ
+    downer:
+      title: ꕡ
+      material: RED_SHULKER_BOX
+      chance: 1
+      command:
+        - lp user %player% parent add downer
+        - bc;&6 ꐁ
+        - bc;&6 ꐁ &fИгрок &e%player% &fвыиграл ꕡ
+        - bc;&6 ꐁ &fОткрыв &4Супер Донат Кейс
+        - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6NeiroDev.fun'
+        - bc;&6 ꐀ

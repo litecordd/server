@@ -1,0 +1,45 @@
+size: 54
+title: "§fꈁꀀꈂꍒꈂꀁ§0ꈃꄃ"
+items:
+  fermented_spider_eye:
+    slot: 20
+    material: FERMENTED_SPIDER_EYE
+  gunpowder:
+    slot: 13
+    material: GUNPOWDER
+  nether_wart:
+    slot: 22
+    material: NETHER_WART
+  back:
+    slot: 8
+    display_name: "&cНазад"
+    material: BARRIER
+  beacon:
+    slot: 30
+    material: BEACON
+  required_chain:
+    slot: 26
+    display_name: "&7Требуется цепочка: &ealch"
+    material: WRITTEN_BOOK
+  zelyevarka_vedmy_3_urovnya:
+    slot: 24
+    display_name: "&fЗельеварка ведьмы &63 уровня"
+    lore:
+      - "&7Скорость варки &610 сек"
+      - "&7Тратит в &63 раза больше порошка"
+      - ""
+      - "&7Можно крафтить &e1 раз в сутки"
+      - "&7Нужно пройти цепочку квестов &ealch"
+    material: BREWING_STAND
+  nether_star:
+    slots: [ 29, 31 ]
+    material: NETHER_STAR
+  golden_apple:
+    slot: 12
+    material: GOLDEN_APPLE
+  brewing_stand:
+    slot: 21
+    material: BREWING_STAND
+  blaze_powder:
+    slot: 11
+    material: BLAZE_POWDER

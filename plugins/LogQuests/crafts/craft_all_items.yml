@@ -1,0 +1,190 @@
+size: 54
+title: "§fꈁꀀꈂꌅꈂꀁ§0ꈃꄃ"
+items:
+  close:
+    slot: 49
+    display_name: "&cЗакрыть"
+    material: BARRIER
+  kirka_kamenschika:
+    slot: 4
+    display_name: "Кирка Каменщика"
+    lore:
+      - "&7Можно крафтить &e1 раз в сутки"
+      - "&7Нужно пройти цепочку квестов &emine"
+      - "&eНажмите для просмотра"
+    enchantments:
+      - efficiency;10
+      - unbreaking;3
+    material: NETHERITE_PICKAXE
+  kombinirovanaya_pech:
+    slot: 14
+    display_name: "&5Комбинированая Печь"
+    lore:
+      - "&7Имеет &6100% &7шанс удвоить ресурс"
+      - "&7Работает на &630% &7быстрее"
+      - "&7Потребляет &cочень много &7топлива"
+      - ""
+      - "&7Можно крафтить &e1 раз в сутки"
+      - "&7Нужно пройти цепочку квестов &efarm"
+      - "&eНажмите для просмотра"
+    enchantments:
+      - silk_touch;1
+    item_flags:
+      - HIDE_ENCHANTS
+    material: FURNACE
+  sekira:
+    slot: 15
+    display_name: "&lСекира"
+    lore:
+      - "&7Можно крафтить &e1 раз в сутки"
+      - "&7Нужно пройти цепочку квестов &ewood"
+      - "&eНажмите для просмотра"
+    enchantments:
+      - efficiency;10
+      - fortune;3
+      - unbreaking;3
+    material: NETHERITE_AXE
+  zelyevarka_vedmy_3_urovnya:
+    slot: 1
+    display_name: "&fЗельеварка ведьмы &63 уровня"
+    lore:
+      - "&7Скорость варки &610 сек"
+      - "&7Тратит в &63 раза больше порошка"
+      - ""
+      - "&7Можно крафтить &e1 раз в сутки"
+      - "&7Нужно пройти цепочку квестов &ealch"
+      - "&eНажмите для просмотра"
+    material: BREWING_STAND
+  bystree_vetra:
+    slot: 2
+    display_name: "Быстрее ветра"
+    lore:
+      - "&7Можно крафтить &e1 раз в сутки"
+      - "&7Нужно пройти цепочку квестов &ealch"
+      - "&eНажмите для просмотра"
+    color: '#FFFFFF'
+    material: POTION
+  topor_kratosa:
+    slot: 19
+    display_name: "&c&lТопор Кратоса"
+    lore:
+      - ""
+      - "&7Когда в руке"
+      - "&cЗамедление II"
+      - ""
+      - "&7Можно крафтить &e1 раз в сутки"
+      - "&7Нужно пройти цепочку квестов &ewood"
+      - "&eНажмите для просмотра"
+    enchantments:
+      - fire_aspect;2
+      - sharpness;6
+      - unbreaking;3
+    material: NETHERITE_AXE
+  farm_mech:
+    slot: 11
+    display_name: "Фарм Меч"
+    lore:
+      - "&7Можно крафтить &e1 раз в сутки"
+      - "&7Нужно пройти цепочку квестов &efish"
+      - "&eНажмите для просмотра"
+    enchantments:
+      - looting;5
+      - unbreaking;5
+    material: NETHERITE_SWORD
+  spawner:
+    slot: 13
+    lore:
+      - "&7Можно крафтить &e1 раз в сутки"
+      - "&7Нужно пройти цепочку квестов &efarm"
+      - "&eНажмите для просмотра"
+    material: SPAWNER
+  lovushka:
+    slot: 7
+    display_name: "&b&lЛовушка"
+    lore:
+      - ""
+      - "&7При нажатии ПКМ:"
+      - "&9Ставит ловушку вокруг игрока"
+      - ""
+      - "&7Можно крафтить &e1 раз в сутки"
+      - "&7Нужно пройти цепочку квестов &efish"
+      - "&eНажмите для просмотра"
+    enchantments:
+      - vanishing_curse;1
+    material: HEART_OF_THE_SEA
+    damage: 3
+  super_nozhnitsy_3_ispolzovaniy:
+    slot: 5
+    display_name: "&6&lСупер Ножницы &7- &63 &7использований"
+    lore:
+      - "&7Этими ножницами можно &6ломать &7спавнера"
+      - ""
+      - "&7Можно крафтить &e1 раз в сутки"
+      - "&7Нужно пройти цепочку квестов &emine"
+      - "&eНажмите для просмотра"
+    enchantments:
+      - efficiency;25
+    material: SHEARS
+  lesnik:
+    slot: 16
+    lore:
+      - "&7Лесник"
+      - ""
+      - "&7Можно крафтить &e1 раз в сутки"
+      - "&7Нужно пройти цепочку квестов &ewood"
+      - "&eНажмите для просмотра"
+    material: ENCHANTED_BOOK
+  anti_polet:
+    slot: 10
+    display_name: "&5Анти Полет"
+    lore:
+      - ""
+      - "&7Когда во второй руке"
+      - "&7При нажатии SHIFT:"
+      - "&9Запрещает полеты в радиусе 16 блоков"
+      - ""
+      - "&7Можно крафтить &e1 раз в сутки"
+      - "&7Нужно пройти цепочку квестов &efish"
+      - "&eНажмите для просмотра"
+    material: FIREWORK_STAR
+  klirik:
+    slot: 3
+    display_name: "&f&lКлирик"
+    lore:
+      - "&9Очищает все эффекты c врага"
+      - ""
+      - "&7Можно крафтить &e1 раз в сутки"
+      - "&7Нужно пройти цепочку квестов &ealch"
+      - "&eНажмите для просмотра"
+    color: '#FFFFFF'
+    item_flags:
+      - HIDE_POTION_EFFECTS
+    amount: 2
+    material: TIPPED_ARROW
+  vezunchik:
+    slot: 6
+    display_name: "&5&lВезунчик"
+    lore:
+      - "&7Можно крафтить &e1 раз в сутки"
+      - "&7Нужно пройти цепочку квестов &emine"
+      - "&eНажмите для просмотра"
+    enchantments:
+      - fortune;5
+      - mending;1
+      - unbreaking;3
+    material: NETHERITE_PICKAXE
+  shar_ogorodnika:
+    slot: 12
+    display_name: "&aШар огородника"
+    lore:
+      - "&7Удача III (На растения)"
+      - ""
+      - "&7Когда во второй руке"
+      - "&7При нажатии SHIFT:"
+      - "&9Выращивает растения вокруг вас"
+      - ""
+      - "&7Можно крафтить &e1 раз в сутки"
+      - "&7Нужно пройти цепочку квестов &efarm"
+      - "&eНажмите для просмотра"
+    material: "basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWFmMzI4Yzg3YjA2ODUwOWFjYTk4MzRlZmFjZTE5NzcwNWZlNWQ0ZjA4NzE3MzFiN2IyMWNkOTliOWZkZGMifX19"
+    damage: 3

@@ -1,0 +1,27 @@
+id: снегоуборщик
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: 106a147a-b4ab-48bb-a49e-3ca35fb445eb
+world: world_spawn
+location:
+  x: 21.10292023349826
+  y: 25.180753126877462
+  z: -153.80968015899307
+  yaw: 162.24878
+  pitch: -35.7672
+type: player
+properties:
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTc0MjY2OTM4NTcyNSwKICAicHJvZmlsZUlkIiA6ICIwMzA5NGIxMzM1ZjY0M2RlOGQxM2MzN2MzYTliOTQxYSIsCiAgInByb2ZpbGVOYW1lIiA6ICJDb2FzdGVyRnJlYWtERSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS82MTgxNDlmOTFjZTc2MjRlN2Q2NTVhYWJmZmIwY2I5MGQwYzg4NDU0NDNlNDdiYTdmNGI1YmY1MWYyNjFjNTYyIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=;DghbfWmXQI1FZxEApKcCExZT/NO6WW25jeqGYjDrnh4cy7QmW7RiJdxV/tI89z81Y2DxJMV2Yk5D48YWl0zmWa1+lexVONxENsiAkgs5OmeNsYw/00NE3oJH7so/3zdVi1blBoIO1AIecR8eYo++s1PBUOvcJAZiLFIEhD2uhr+wfX+nbOW8Dgy39Tn+fKvjNnN7XVBMSED6uMFV8k3fBRb4CvImvuuGil5QhXU0NDdneBQQXKcYQgQjj9m7/xUPzv3rKM7H8Bq1N+/Bs8CRbfAgfNwExEwmbGDhnsnLyyOcI3hS7wpXt7cBkyLNG9wdvu3vDK5Cr13B850HW+lGY7nzpgmUlICc6LwHmMYglfOgicINU7lVwfh3oXMxMWcxtYav4SjEmHGH+ywuKXNnzahqynddbdBcOJ8bkd5A0ppuixU9rFe+sGE2EOrYHDyoZuMR5xLmmCCMCvkb6KT2/aTiN8LfCuPyw8xB5oUzwBCayvcUzzKE8yNltgxjDfBH9nd7DZBUB+clGPv0m8ALPJbEOL2+EYfIP9ElYpaWpI/77W6nODWNCjhFZOVuP0Oi4JXjtKT3QMv+v/a18VR1BBkfex2vxa9O4SH3XmsGScjtDCK8REGdkggpF91RFHBWwl27egYUVYrldJeIdsht+UN2aaIN8Qcf06vSVtH3uQQ=;
+  skin_hat: 'true'
+  skin_right_leg: 'true'
+  skin_jacket: 'true'
+  skin_left_sleeve: 'true'
+  skin_left_leg: 'true'
+  skin_cape: 'true'
+  skin_right_sleeve: 'true'
+hologram:
+  lines:
+  - '&b&lОтшельник'
+actions:
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;am9icyBwYXNzIHNub3c=;1000;ANY_CLICK;0

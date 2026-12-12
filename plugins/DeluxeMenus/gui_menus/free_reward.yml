@@ -1,0 +1,714 @@
+menu_title: '&r&#eec437ꈁ&#f0cc54ꀀ&#f3d570ꈂ&#f5dd8dꌶ&#f8e6a9ꈂ&#faeec6ꀁ&#fdf7e2ꈃ&#ffffffꄈ'
+open_command:
+- adminka
+- freeshka
+size: 54
+items:
+  'playtime':
+    material: DIAMOND_SWORD
+    slot: 4
+    priority: 1
+    display_name: '&r&#eec437&l✦ Ваше время игры ✦'
+    lore:
+      - ''
+      - '&r &#eec437● &fВы наиграли: &e%statistic_minutes_played% мин.'
+      - '&r &#eec437● &fУровней всего: &e10'
+      - ''
+      - '&7Играйте на сервере и забирайте'
+      - '&7достойные награды за своё время!'
+    hide_attributes: true
+  'info':
+    material: clock
+    slot: 49
+    priority: 1
+    display_name: '&r&#eec437&l✦ Информация ✦'
+    lore:
+      - ''
+      - '&r &#eec437➥ &fНажмите на уровень, чтобы'
+      - '&r &fзабрать награду'
+      - ''
+      - '&r &#eec437● &fОткрыть кейсы: &e/warp case'
+      - '&r &#eec437● &aЗелёный &f— награда получена'
+      - '&r &#eec437● &6Сундук &f— доступно к получению'
+      - ''
+    hide_attributes: true
+  # ================= УРОВЕНЬ 1 — 15 минут =================
+  'level1':
+    material: lime_stained_glass_pane
+    slot: 20
+    amount: 1
+    priority: 1
+    display_name: '&#aaaaaa» &a&lУровень №1'
+    lore:
+      - ''
+      - '&r &#eec437● &7Статус: &aПолучено ✔'
+      - ''
+    view_requirement:
+      requirements:
+        perm:
+          type: '>='
+          input: '%statistic_minutes_played%'
+          output: 15
+        hasperm:
+          type: has permission
+          permission: 'neirodev.1'
+    left_click_commands:
+      - '[message] &6&lНаграды &8» &fВы уже забрали эту награду!'
+      - '[close]'
+    right_click_commands:
+      - '[message] &6&lНаграды &8» &fВы уже забрали эту награду!'
+      - '[close]'
+    hide_attributes: true
+  'reward1':
+    material: SHULKER_SHELL
+    model_data: 10105
+    priority: 2
+    amount: 1
+    slot: 20
+    display_name: '&r&#aaaaaa» &r&#ffff55Уровень &r&u&#ffff55№1&r &7(&6%statistic_minutes_played%&7/&615 мин&7)'
+    lore:
+      - '&r &r&#eec437➥ Нажмите&r&#ffffff, чтобы получить&r'
+      - '&r'
+      - '&r&#ffffffПризы за выполнение:&r'
+      - '&r &r&#eec437● &r&#ffffffРиллики &r&#55ff55х250 шт.&r'
+      - '&r &r&#eec437● &r&#ffffffКейс с рилликами &r&#55ff55х1 шт.&r'
+      - '&r'
+      - '&r&#ffffffПодробная информация:&r'
+      - '&r &r&#eec437● &r&#ffffffМожно получить &r&#ff5555отыграв 15м.&r'
+      - '&r &r&#eec437● &r&#ffffffОткрыть кейсы &r&#ffff55/warp case&r'
+    hide_attributes: true
+    left_click_commands:
+      - '[console] points give %player_name% 250'
+      - '[console] cases give %player_name% really 1'
+      - '[console] lp user %player_name% permission set neirodev.1'
+      - '[message] &8&m                                        '
+      - '[message] &r  &#eec437✔ &fУровень 1 &7— награда получена!'
+      - '[message] &r  &#eec437● &fРиллики &ax250'
+      - '[message] &r  &#eec437● &fКейс с рилликами &ax1'
+      - '[message] &8&m                                        '
+      - '[close]'
+    left_click_requirement:
+      requirements:
+        perm:
+          type: '>='
+          input: '%statistic_minutes_played%'
+          output: 15
+      deny_commands:
+        - '[message] &6&lНаграды &8» &fВы ещё не наиграли нужное время!'
+        - '[close]'
+  # ================= УРОВЕНЬ 2 — 45 минут =================
+  'level2':
+    material: lime_stained_glass_pane
+    slot: 21
+    amount: 2
+    priority: 1
+    display_name: '&#aaaaaa» &a&lУровень №2'
+    lore:
+      - ''
+      - '&r &#eec437● &7Статус: &aПолучено ✔'
+      - ''
+    view_requirement:
+      requirements:
+        perm:
+          type: '>='
+          input: '%statistic_minutes_played%'
+          output: 45
+        hasperm:
+          type: has permission
+          permission: 'neirodev.2'
+    left_click_commands:
+      - '[message] &6&lНаграды &8» &fВы уже забрали эту награду!'
+      - '[close]'
+    right_click_commands:
+      - '[message] &6&lНаграды &8» &fВы уже забрали эту награду!'
+      - '[close]'
+    hide_attributes: true
+  'reward2':
+    material: SHULKER_SHELL
+    model_data: 10105
+    priority: 2
+    amount: 2
+    slot: 21
+    display_name: '&r&#aaaaaa» &r&#ffff55Уровень &r&u&#ffff55№2&r &7(&6%statistic_minutes_played%&7/&645 мин&7)'
+    lore:
+      - '&r &r&#eec437➥ Нажмите&r&#ffffff, чтобы получить&r'
+      - '&r'
+      - '&r&#ffffffПризы за выполнение:&r'
+      - '&r &r&#eec437● &r&#ffffffРиллики &r&#55ff55х500 шт.&r'
+      - '&r &r&#eec437● &r&#ffffffКейс с СУПЕР донатом &r&#55ff55х1 шт.&r'
+      - '&r &r&#eec437● &r&#ffffffКейс с рилликами &r&#55ff55х1 шт.&r'
+      - '&r'
+      - '&r&#ffffffПодробная информация:&r'
+      - '&r &r&#eec437● &r&#ffffffМожно получить &r&#ff5555отыграв 45м.&r'
+      - '&r &r&#eec437● &r&#ffffffОткрыть кейсы &r&#ffff55/warp case&r'
+    hide_attributes: true
+    left_click_commands:
+      - '[console] points give %player_name% 500'
+      - '[console] cases give %player_name% superdonate 1'
+      - '[console] cases give %player_name% really 1'
+      - '[console] lp user %player_name% permission set neirodev.2'
+      - '[message] &8&m                                        '
+      - '[message] &r  &#eec437✔ &fУровень 2 &7— награда получена!'
+      - '[message] &r  &#eec437● &fРиллики &ax500'
+      - '[message] &r  &#eec437● &fКейс с СУПЕР донатом &ax1'
+      - '[message] &r  &#eec437● &fКейс с рилликами &ax1'
+      - '[message] &8&m                                        '
+      - '[close]'
+    left_click_requirement:
+      requirements:
+        perm:
+          type: '>='
+          input: '%statistic_minutes_played%'
+          output: 45
+      deny_commands:
+        - '[message] &6&lНаграды &8» &fВы ещё не наиграли нужное время!'
+        - '[close]'
+  # ================= УРОВЕНЬ 3 — 75 минут =================
+  'level3':
+    material: lime_stained_glass_pane
+    slot: 22
+    amount: 3
+    priority: 1
+    display_name: '&#aaaaaa» &a&lУровень №3'
+    lore:
+      - ''
+      - '&r &#eec437● &7Статус: &aПолучено ✔'
+      - ''
+    view_requirement:
+      requirements:
+        perm:
+          type: '>='
+          input: '%statistic_minutes_played%'
+          output: 75
+        hasperm:
+          type: has permission
+          permission: 'neirodev.3'
+    left_click_commands:
+      - '[message] &6&lНаграды &8» &fВы уже забрали эту награду!'
+      - '[close]'
+    right_click_commands:
+      - '[message] &6&lНаграды &8» &fВы уже забрали эту награду!'
+      - '[close]'
+    hide_attributes: true
+  'reward3':
+    material: SHULKER_SHELL
+    model_data: 10105
+    priority: 2
+    amount: 3
+    slot: 22
+    display_name: '&r&#aaaaaa» &r&#ffff55Уровень &r&u&#ffff55№3&r &7(&6%statistic_minutes_played%&7/&675 мин&7)'
+    lore:
+      - '&r &r&#eec437➥ Нажмите&r&#ffffff, чтобы получить&r'
+      - '&r'
+      - '&r&#ffffffПризы за выполнение:&r'
+      - '&r &r&#eec437● &r&#ffffffРиллики &r&#55ff55х750 шт.&r'
+      - '&r &r&#eec437● &r&#ffffffКейс с СУПЕР донатом &r&#55ff55х1 шт.&r'
+      - '&r &r&#eec437● &r&#ffffffКейс с рилликами &r&#55ff55х1 шт.&r'
+      - '&r'
+      - '&r&#ffffffПодробная информация:&r'
+      - '&r &r&#eec437● &r&#ffffffМожно получить &r&#ff5555отыграв 75м.&r'
+      - '&r &r&#eec437● &r&#ffffffОткрыть кейсы &r&#ffff55/warp case&r'
+    hide_attributes: true
+    left_click_commands:
+      - '[console] points give %player_name% 750'
+      - '[console] cases give %player_name% superdonate 1'
+      - '[console] cases give %player_name% really 1'
+      - '[console] lp user %player_name% permission set neirodev.3'
+      - '[message] &8&m                                        '
+      - '[message] &r  &#eec437✔ &fУровень 3 &7— награда получена!'
+      - '[message] &r  &#eec437● &fРиллики &ax750'
+      - '[message] &r  &#eec437● &fКейс с СУПЕР донатом &ax1'
+      - '[message] &r  &#eec437● &fКейс с рилликами &ax1'
+      - '[message] &8&m                                        '
+      - '[close]'
+    left_click_requirement:
+      requirements:
+        perm:
+          type: '>='
+          input: '%statistic_minutes_played%'
+          output: 75
+      deny_commands:
+        - '[message] &6&lНаграды &8» &fВы ещё не наиграли нужное время!'
+        - '[close]'
+  # ================= УРОВЕНЬ 4 — 120 минут =================
+  'level4':
+    material: lime_stained_glass_pane
+    slot: 23
+    amount: 4
+    priority: 1
+    display_name: '&#aaaaaa» &a&lУровень №4'
+    lore:
+      - ''
+      - '&r &#eec437● &7Статус: &aПолучено ✔'
+      - ''
+    view_requirement:
+      requirements:
+        perm:
+          type: '>='
+          input: '%statistic_minutes_played%'
+          output: 120
+        hasperm:
+          type: has permission
+          permission: 'neirodev.4'
+    left_click_commands:
+      - '[message] &6&lНаграды &8» &fВы уже забрали эту награду!'
+      - '[close]'
+    right_click_commands:
+      - '[message] &6&lНаграды &8» &fВы уже забрали эту награду!'
+      - '[close]'
+    hide_attributes: true
+  'reward4':
+    material: SHULKER_SHELL
+    model_data: 10105
+    priority: 2
+    amount: 4
+    slot: 23
+    display_name: '&r&#aaaaaa» &r&#ffff55Уровень &r&u&#ffff55№4&r &7(&6%statistic_minutes_played%&7/&6120 мин&7)'
+    lore:
+      - '&r &r&#eec437➥ Нажмите&r&#ffffff, чтобы получить&r'
+      - '&r'
+      - '&r&#ffffffПризы за выполнение:&r'
+      - '&r &r&#eec437● &r&#ffffffРиллики &r&#55ff55х750 шт.&r'
+      - '&r &r&#eec437● &r&#ffffffКейс с СУПЕР донатом &r&#55ff55х2 шт.&r'
+      - '&r &r&#eec437● &r&#ffffffКейс с рилликами &r&#55ff55х2 шт.&r'
+      - '&r'
+      - '&r&#ffffffПодробная информация:&r'
+      - '&r &r&#eec437● &r&#ffffffМожно получить &r&#ff5555отыграв 120м.&r'
+      - '&r &r&#eec437● &r&#ffffffОткрыть кейсы &r&#ffff55/warp case&r'
+    hide_attributes: true
+    left_click_commands:
+      - '[console] points give %player_name% 750'
+      - '[console] cases give %player_name% superdonate 2'
+      - '[console] cases give %player_name% really 2'
+      - '[console] lp user %player_name% permission set neirodev.4'
+      - '[message] &8&m                                        '
+      - '[message] &r  &#eec437✔ &fУровень 4 &7— награда получена!'
+      - '[message] &r  &#eec437● &fРиллики &ax750'
+      - '[message] &r  &#eec437● &fКейс с СУПЕР донатом &ax2'
+      - '[message] &r  &#eec437● &fКейс с рилликами &ax2'
+      - '[message] &8&m                                        '
+      - '[close]'
+    left_click_requirement:
+      requirements:
+        perm:
+          type: '>='
+          input: '%statistic_minutes_played%'
+          output: 120
+      deny_commands:
+        - '[message] &6&lНаграды &8» &fВы ещё не наиграли нужное время!'
+        - '[close]'
+  # ================= УРОВЕНЬ 5 — 180 минут =================
+  'level5':
+    material: lime_stained_glass_pane
+    slot: 24
+    amount: 5
+    priority: 1
+    display_name: '&#aaaaaa» &a&lУровень №5'
+    lore:
+      - ''
+      - '&r &#eec437● &7Статус: &aПолучено ✔'
+      - ''
+    view_requirement:
+      requirements:
+        perm:
+          type: '>='
+          input: '%statistic_minutes_played%'
+          output: 180
+        hasperm:
+          type: has permission
+          permission: 'neirodev.5'
+    left_click_commands:
+      - '[message] &6&lНаграды &8» &fВы уже забрали эту награду!'
+      - '[close]'
+    right_click_commands:
+      - '[message] &6&lНаграды &8» &fВы уже забрали эту награду!'
+      - '[close]'
+    hide_attributes: true
+  'reward5':
+    material: SHULKER_SHELL
+    model_data: 10105
+    priority: 2
+    amount: 5
+    slot: 24
+    display_name: '&r&#aaaaaa» &r&#ffff55Уровень &r&u&#ffff55№5&r &7(&6%statistic_minutes_played%&7/&6180 мин&7)'
+    lore:
+      - '&r &r&#eec437➥ Нажмите&r&#ffffff, чтобы получить&r'
+      - '&r'
+      - '&r&#ffffffПризы за выполнение:&r'
+      - '&r &r&#eec437● &r&#ffffffРиллики &r&#55ff55х750 шт.&r'
+      - '&r &r&#eec437● &r&#ffffffКейс с СУПЕР донатом &r&#55ff55х2 шт.&r'
+      - '&r &r&#eec437● &r&#ffffffКейс с рилликами &r&#55ff55х2 шт.&r'
+      - '&r'
+      - '&r&#ffffffПодробная информация:&r'
+      - '&r &r&#eec437● &r&#ffffffМожно получить &r&#ff5555отыграв 180м.&r'
+      - '&r &r&#eec437● &r&#ffffffОткрыть кейсы &r&#ffff55/warp case&r'
+    hide_attributes: true
+    left_click_commands:
+      - '[console] points give %player_name% 750'
+      - '[console] cases give %player_name% superdonatedonate 2'
+      - '[console] cases give %player_name% really 2'
+      - '[console] lp user %player_name% permission set neirodev.5'
+      - '[message] &8&m                                        '
+      - '[message] &r  &#eec437✔ &fУровень 5 &7— награда получена!'
+      - '[message] &r  &#eec437● &fРиллики &ax750'
+      - '[message] &r  &#eec437● &fКейс с СУПЕР донатом &ax2'
+      - '[message] &r  &#eec437● &fКейс с рилликами &ax2'
+      - '[message] &8&m                                        '
+      - '[close]'
+    left_click_requirement:
+      requirements:
+        perm:
+          type: '>='
+          input: '%statistic_minutes_played%'
+          output: 180
+      deny_commands:
+        - '[message] &6&lНаграды &8» &fВы ещё не наиграли нужное время!'
+        - '[close]'
+  # ================= УРОВЕНЬ 6 — 300 минут (кит ꕄ) =================
+  'level6':
+    material: lime_stained_glass_pane
+    slot: 29
+    amount: 6
+    priority: 1
+    display_name: '&#aaaaaa» &a&lУровень №6'
+    lore:
+      - ''
+      - '&r &#eec437● &7Статус: &aПолучено ✔'
+      - ''
+    view_requirement:
+      requirements:
+        perm:
+          type: '>='
+          input: '%statistic_minutes_played%'
+          output: 300
+        hasperm:
+          type: has permission
+          permission: 'neirodev.6'
+    left_click_commands:
+      - '[message] &6&lНаграды &8» &fВы уже забрали эту награду!'
+      - '[close]'
+    right_click_commands:
+      - '[message] &6&lНаграды &8» &fВы уже забрали эту награду!'
+      - '[close]'
+    hide_attributes: true
+  'reward6':
+    material: SHULKER_SHELL
+    model_data: 10105
+    priority: 2
+    amount: 6
+    slot: 29
+    display_name: '&r&#aaaaaa» &r&#ffff55Уровень &r&u&#ffff55№6&r &7(&6%statistic_minutes_played%&7/&6300 мин&7)'
+    lore:
+      - '&r &r&#eec437➥ Нажмите&r&#ffffff, чтобы получить&r'
+      - '&r'
+      - '&r&#ffffffПризы за выполнение:&r'
+      - '&r &r&#eec437● &r&#ffffffРиллики &r&#55ff55х750 шт.&r'
+      - '&r &r&#eec437● &r&#ffffffКейс с СУПЕР донатом &r&#55ff55х3 шт.&r'
+      - '&r &r&#eec437● &r&#ffffffКейс с рилликами &r&#55ff55х3 шт.&r'
+      - '&r &r&#eec437● &r&#ffffffКит &r&#ffffffꕄ &r&#55ff55х1 шт.&r'
+      - '&r'
+      - '&r&#ffffffПодробная информация:&r'
+      - '&r &r&#eec437● &r&#ffffffМожно получить &r&#ff5555отыграв 300м.&r'
+      - '&r &r&#eec437● &r&#ffffffОткрыть кейсы &r&#ffff55/warp case&r'
+    hide_attributes: true
+    left_click_commands:
+      - '[console] kit god %player_name%'
+      - '[console] points give %player_name% 750'
+      - '[console] cases give %player_name% superdonatedonate 3'
+      - '[console] cases give %player_name% really 3'
+      - '[console] lp user %player_name% permission set neirodev.6'
+      - '[message] &8&m                                        '
+      - '[message] &r  &#eec437✔ &fУровень 6 &7— награда получена!'
+      - '[message] &r  &#eec437● &fКит &6ꕄ'
+      - '[message] &r  &#eec437● &fРиллики &ax750'
+      - '[message] &r  &#eec437● &fКейс с СУПЕР донатом &ax3'
+      - '[message] &r  &#eec437● &fКейс с рилликами &ax3'
+      - '[message] &8&m                                        '
+      - '[close]'
+    left_click_requirement:
+      requirements:
+        perm:
+          type: '>='
+          input: '%statistic_minutes_played%'
+          output: 300
+      deny_commands:
+        - '[message] &6&lНаграды &8» &fВы ещё не наиграли нужное время!'
+        - '[close]'
+  # ================= УРОВЕНЬ 7 — 420 минут =================
+  'level7':
+    material: lime_stained_glass_pane
+    slot: 30
+    amount: 7
+    priority: 1
+    display_name: '&#aaaaaa» &a&lУровень №7'
+    lore:
+      - ''
+      - '&r &#eec437● &7Статус: &aПолучено ✔'
+      - ''
+    view_requirement:
+      requirements:
+        perm:
+          type: '>='
+          input: '%statistic_minutes_played%'
+          output: 420
+        hasperm:
+          type: has permission
+          permission: 'neirodev.7'
+    left_click_commands:
+      - '[message] &6&lНаграды &8» &fВы уже забрали эту награду!'
+      - '[close]'
+    right_click_commands:
+      - '[message] &6&lНаграды &8» &fВы уже забрали эту награду!'
+      - '[close]'
+    hide_attributes: true
+  'reward7':
+    material: SHULKER_SHELL
+    model_data: 10105
+    priority: 2
+    amount: 7
+    slot: 30
+    display_name: '&r&#aaaaaa» &r&#ffff55Уровень &r&u&#ffff55№7&r &7(&6%statistic_minutes_played%&7/&6420 мин&7)'
+    lore:
+      - '&r &r&#eec437➥ Нажмите&r&#ffffff, чтобы получить&r'
+      - '&r'
+      - '&r&#ffffffПризы за выполнение:&r'
+      - '&r &r&#eec437● &r&#ffffffРиллики &r&#55ff55х1000 шт.&r'
+      - '&r &r&#eec437● &r&#ffffffКейс с СУПЕР донатом &r&#55ff55х3 шт.&r'
+      - '&r &r&#eec437● &r&#ffffffКейс с рилликами &r&#55ff55х4 шт.&r'
+      - '&r'
+      - '&r&#ffffffПодробная информация:&r'
+      - '&r &r&#eec437● &r&#ffffffМожно получить &r&#ff5555отыграв 420м.&r'
+      - '&r &r&#eec437● &r&#ffffffОткрыть кейсы &r&#ffff55/warp case&r'
+    hide_attributes: true
+    left_click_commands:
+      - '[console] points give %player_name% 1000'
+      - '[console] cases give %player_name% superdonatedonate 3'
+      - '[console] cases give %player_name% really 4'
+      - '[console] lp user %player_name% permission set neirodev.7'
+      - '[message] &8&m                                        '
+      - '[message] &r  &#eec437✔ &fУровень 7 &7— награда получена!'
+      - '[message] &r  &#eec437● &fРиллики &ax1000'
+      - '[message] &r  &#eec437● &fКейс с СУПЕР донатом &ax3'
+      - '[message] &r  &#eec437● &fКейс с рилликами &ax4'
+      - '[message] &8&m                                        '
+      - '[close]'
+    left_click_requirement:
+      requirements:
+        perm:
+          type: '>='
+          input: '%statistic_minutes_played%'
+          output: 420
+      deny_commands:
+        - '[message] &6&lНаграды &8» &fВы ещё не наиграли нужное время!'
+        - '[close]'
+  # ================= УРОВЕНЬ 8 — 520 минут (кит ꕉ) =================
+  'level8':
+    material: lime_stained_glass_pane
+    slot: 31
+    amount: 8
+    priority: 1
+    display_name: '&#aaaaaa» &a&lУровень №8'
+    lore:
+      - ''
+      - '&r &#eec437● &7Статус: &aПолучено ✔'
+      - ''
+    view_requirement:
+      requirements:
+        perm:
+          type: '>='
+          input: '%statistic_minutes_played%'
+          output: 520
+        hasperm:
+          type: has permission
+          permission: 'neirodev.8'
+    left_click_commands:
+      - '[message] &6&lНаграды &8» &fВы уже забрали эту награду!'
+      - '[close]'
+    right_click_commands:
+      - '[message] &6&lНаграды &8» &fВы уже забрали эту награду!'
+      - '[close]'
+    hide_attributes: true
+  'reward8':
+    material: SHULKER_SHELL
+    model_data: 10105
+    priority: 2
+    amount: 8
+    slot: 31
+    display_name: '&r&#aaaaaa» &r&#ffff55Уровень &r&u&#ffff55№8&r &7(&6%statistic_minutes_played%&7/&6520 мин&7)'
+    lore:
+      - '&r &r&#eec437➥ Нажмите&r&#ffffff, чтобы получить&r'
+      - '&r'
+      - '&r&#ffffffПризы за выполнение:&r'
+      - '&r &r&#eec437● &r&#ffffffРиллики &r&#55ff55х1000 шт.&r'
+      - '&r &r&#eec437● &r&#ffffffКейс с СУПЕР донатом &r&#55ff55х4 шт.&r'
+      - '&r &r&#eec437● &r&#ffffffКейс с рилликами &r&#55ff55х4 шт.&r'
+      - '&r &r&#eec437● &r&#ffffffКит ꕉ &r&#55ff55х1 шт.&r'
+      - '&r'
+      - '&r&#ffffffПодробная информация:&r'
+      - '&r &r&#eec437● &r&#ffffffМожно получить &r&#ff5555отыграв 520м.&r'
+      - '&r &r&#eec437● &r&#ffffffОткрыть кейсы &r&#ffff55/warp case&r'
+    hide_attributes: true
+    left_click_commands:
+      - '[console] kit pegas %player_name%'
+      - '[console] points give %player_name% 1000'
+      - '[console] cases give %player_name% superdonatedonate 4'
+      - '[console] cases give %player_name% really 4'
+      - '[console] lp user %player_name% permission set neirodev.8'
+      - '[message] &8&m                                        '
+      - '[message] &r  &#eec437✔ &fУровень 8 &7— награда получена!'
+      - '[message] &r  &#eec437● &fКит &6ꕉ'
+      - '[message] &r  &#eec437● &fРиллики &ax1000'
+      - '[message] &r  &#eec437● &fКейс с СУПЕР донатом &ax4'
+      - '[message] &r  &#eec437● &fКейс с рилликами &ax4'
+      - '[message] &8&m                                        '
+      - '[close]'
+    left_click_requirement:
+      requirements:
+        perm:
+          type: '>='
+          input: '%statistic_minutes_played%'
+          output: 520
+      deny_commands:
+        - '[message] &6&lНаграды &8» &fВы ещё не наиграли нужное время!'
+        - '[close]'
+  # ================= УРОВЕНЬ 9 — 720 минут (кит ꕡ) =================
+  'level9':
+    material: lime_stained_glass_pane
+    slot: 32
+    amount: 9
+    priority: 1
+    display_name: '&#aaaaaa» &a&lУровень №9'
+    lore:
+      - ''
+      - '&r &#eec437● &7Статус: &aПолучено ✔'
+      - ''
+    view_requirement:
+      requirements:
+        perm:
+          type: '>='
+          input: '%statistic_minutes_played%'
+          output: 720
+        hasperm:
+          type: has permission
+          permission: 'neirodev.9'
+    left_click_commands:
+      - '[message] &6&lНаграды &8» &fВы уже забрали эту награду!'
+      - '[close]'
+    right_click_commands:
+      - '[message] &6&lНаграды &8» &fВы уже забрали эту награду!'
+      - '[close]'
+    hide_attributes: true
+  'reward9':
+    material: SHULKER_SHELL
+    model_data: 10105
+    priority: 2
+    amount: 9
+    slot: 32
+    display_name: '&r&#aaaaaa» &r&#ffff55Уровень &r&u&#ffff55№9&r &7(&6%statistic_minutes_played%&7/&6720 мин&7)'
+    lore:
+      - '&r &r&#eec437➥ Нажмите&r&#ffffff, чтобы получить&r'
+      - '&r'
+      - '&r&#ffffffПризы за выполнение:&r'
+      - '&r &r&#eec437● &r&#ffffffРиллики &r&#55ff55х1000 шт.&r'
+      - '&r &r&#eec437● &r&#ffffffКейс с СУПЕР донатом &r&#55ff55х4 шт.&r'
+      - '&r &r&#eec437● &r&#ffffffКейс с рилликами &r&#55ff55х5 шт.&r'
+      - '&r &r&#eec437● &r&#ffffffКит ꕡ &r&#55ff55х1 шт.&r'
+      - '&r'
+      - '&r&#ffffffПодробная информация:&r'
+      - '&r &r&#eec437● &r&#ffffffМожно получить &r&#ff5555отыграв 720м.&r'
+      - '&r &r&#eec437● &r&#ffffffОткрыть кейсы &r&#ffff55/warp case&r'
+    hide_attributes: true
+    left_click_commands:
+      - '[console] kit dhelper %player_name%'
+      - '[console] points give %player_name% 1000'
+      - '[console] cases give %player_name% superdonatedonate 4'
+      - '[console] cases give %player_name% really 5'
+      - '[console] lp user %player_name% permission set neirodev.9'
+      - '[message] &8&m                                        '
+      - '[message] &r  &#eec437✔ &fУровень 9 &7— награда получена!'
+      - '[message] &r  &#eec437● &fКит &6ꕡ'
+      - '[message] &r  &#eec437● &fРиллики &ax1000'
+      - '[message] &r  &#eec437● &fКейс с СУПЕР донатом &ax4'
+      - '[message] &r  &#eec437● &fКейс с рилликами &ax5'
+      - '[message] &8&m                                        '
+      - '[close]'
+    left_click_requirement:
+      requirements:
+        perm:
+          type: '>='
+          input: '%statistic_minutes_played%'
+          output: 720
+      deny_commands:
+        - '[message] &6&lНаграды &8» &fВы ещё не наиграли нужное время!'
+        - '[close]'
+  # ============ УРОВЕНЬ 10 — 1440 минут (ГЛАВНАЯ НАГРАДА, кит ꔐ) ============
+  'level10':
+    material: lime_stained_glass_pane
+    slot: 33
+    amount: 10
+    priority: 1
+    display_name: '&#aaaaaa» &a&lУровень №10'
+    lore:
+      - ''
+      - '&r &#eec437● &7Статус: &aПолучено ✔'
+      - ''
+    view_requirement:
+      requirements:
+        perm:
+          type: '>='
+          input: '%statistic_minutes_played%'
+          output: 1440
+        hasperm:
+          type: has permission
+          permission: 'neirodev.10'
+    left_click_commands:
+      - '[message] &6&lНаграды &8» &fВы уже забрали эту награду!'
+      - '[close]'
+    right_click_commands:
+      - '[message] &6&lНаграды &8» &fВы уже забрали эту награду!'
+      - '[close]'
+    hide_attributes: true
+  'reward10':
+    material: SHULKER_SHELL
+    model_data: 10105
+    priority: 2
+    amount: 10
+    slot: 33
+    display_name: '&r&#aaaaaa» &r&#ffff55Уровень &r&u&#ffff55№10&r &7(&6%statistic_minutes_played%&7/&61440 мин&7) &#eec437✦'
+    lore:
+      - '&r &r&#eec437➥ Нажмите&r&#ffffff, чтобы получить&r'
+      - '&r'
+      - '&r&#ffffffПризы за выполнение:&r'
+      - '&r &r&#eec437● &r&#ffffffРиллики &r&#55ff55х3000 шт.&r'
+      - '&r &r&#eec437● &r&#ffffffКейс с СУПЕР донатом &r&#55ff55х5 шт.&r'
+      - '&r &r&#eec437● &r&#ffffffКейс с рилликами &r&#55ff55х7 шт.&r'
+      - '&r &r&#eec437● &r&#ffffffКит &r&#ffffffꔐ &r&#55ff55х1 шт.&r'
+      - '&r'
+      - '&r&#ffffffПодробная информация:&r'
+      - '&r &r&#eec437● &r&#ffffffМожно получить &r&#ff5555отыграв 1440м.&r'
+      - '&r &r&#eec437● &r&#ffffffФинальная награда — вы легенда!&r'
+      - '&r &r&#eec437● &r&#ffffffОткрыть кейсы &r&#ffff55/warp case&r'
+    hide_attributes: true
+    left_click_commands:
+      - '[console] kit dadmin %player_name%'
+      - '[console] points give %player_name% 3000'
+      - '[console] cases give %player_name% superdonate 5'
+      - '[console] cases give %player_name% really 7'
+      - '[console] lp user %player_name% permission set neirodev.10'
+      - '[message] &8&m                                        '
+      - '[message] &r  &#eec437✔ &fУровень 10 &7— &#eec437&lФИНАЛЬНАЯ НАГРАДА!'
+      - '[message] &r  &#eec437● &fКит &6ꔐ'
+      - '[message] &r  &#eec437● &fРиллики &ax3000'
+      - '[message] &r  &#eec437● &fКейс с СУПЕР донатом &ax5'
+      - '[message] &r  &#eec437● &fКейс с рилликами &ax7'
+      - '[message] &8&m                                        '
+      - '[close]'
+    left_click_requirement:
+      requirements:
+        perm:
+          type: '>='
+          input: '%statistic_minutes_played%'
+          output: 1440
+      deny_commands:
+        - '[message] &6&lНаграды &8» &fВы ещё не наиграли нужное время!'
+        - '[close]'

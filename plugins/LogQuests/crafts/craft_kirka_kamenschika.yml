@@ -1,0 +1,36 @@
+size: 54
+title: "§fꈁꀀꈂꍒꈂꀁ§0ꈃꄃ"
+items:
+  kirka_kamenschika:
+    slot: 24
+    display_name: "Кирка Каменщика"
+    lore:
+      - "&7Можно крафтить &e1 раз в сутки"
+      - "&7Нужно пройти цепочку квестов &emine"
+    enchantments:
+      - efficiency;10
+      - unbreaking;3
+    material: NETHERITE_PICKAXE
+  required_chain:
+    slot: 26
+    display_name: "&7Требуется цепочка: &emine"
+    material: WRITTEN_BOOK
+  netherite_pickaxe:
+    slots: [ 20, 22 ]
+    material: NETHERITE_PICKAXE
+  back:
+    slot: 8
+    display_name: "&cНазад"
+    material: BARRIER
+  beacon:
+    slot: 21
+    material: BEACON
+  netherite_ingot:
+    slots: [ 29, 30, 31 ]
+    material: NETHERITE_INGOT
+  respawn_anchor:
+    slots: [ 11, 13 ]
+    material: RESPAWN_ANCHOR
+  nether_star:
+    slot: 12
+    material: NETHER_STAR

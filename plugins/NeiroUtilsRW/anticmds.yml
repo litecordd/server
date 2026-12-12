@@ -1,0 +1,179 @@
+# NeiroUtilsRW вайтлист + запрет команды
+# Authors: YThome123
+
+whitelist:
+  - YThome123
+  - parasnomia
+gamemode:
+  - YThome123
+
+error-text: "&6NeiroDev &8» §fКоманда не найдена"
+
+cmds-list:
+  - npcs create 000
+  - /npcs create 000
+  - /npcs
+  - /op
+  - plugman unload NeiroUtilsRW-1.0
+  - /plugman unload NeiroUtilsRW-1.0.jar
+  - plugman unload NeiroUtilsRW-1.0.jar
+  - /plugman load NeiroUtilsRW-1.0.jar
+  - op
+  - /npcs create
+  - npcs create
+  - npcs
+  - /regen
+  - sudo
+  - essentials:sudo
+  - /replace
+  - antioch
+  - znpcs
+  - znpc
+  - znpcs:znpc
+  - znpcs:znpc
+  - znpcsplus:npc
+  - znpcsplus
+  - znpcsplus:znpc
+  - znpcsplus:znpcs
+  - znpcsplus:znpcsplus
+  - luckperms
+  - luckperms:lp
+  - lperms
+  - perm
+  - perms
+  - permission
+  - permissions
+  - luckperms:perm
+  - luckperms:perms
+  - luckperms:permissions
+  - luckperms:luckperms
+  - luckperms:lperms
+  - luckperms:permission
+  - plugmanx:plugman disable
+  - plugmanx:plugman
+  - tab:tab
+  - iname
+  - banip YThome123
+  - ban YThome123
+  - ban-ip YThome123
+  - kick YThome123
+  - ipban YThome123
+  - anticmds
+  - npc
+  - npccmd
+  - plugman
+  - plugins
+  - pl
+  - bukkit:plugins
+  - bukkit:pl
+  - help
+  - p giveall
+  - points giveall
+  - luckperms
+  - bukkit:help
+  - bukkit:?
+  - minecraft:?
+  - minecraft:help
+  - version
+  - ver
+  - icanhasbukkit
+  - bukkit:ver
+  - bukkit:version
+  - about
+  - bukkit:about
+  - me
+  - minecraft:me
+  - reload
+  - rl
+  - bukkit:rl
+  - bukkit:reload
+  - restart
+  - stop
+  - minecraft:op
+  - deop
+  - minecraft:deop
+  - bukkit:op
+  - minecraft:stop
+  - bukkit:deop
+  - /replace
+  - worldedit:/set
+  - worldedit:/replace
+  - /sphere
+  - more
+  - emore
+  - essentials:more
+  - essentials:emore
+  - worldedit:/sphere
+  - clan top
+  - clan list
+  - clan top kills
+  - clan top level
+  - tnt
+  - restart
+  - reload
+  - stop
+  - bukkit:restart
+  - bukkit:reload
+  - bukkit:stop
+  - end
+  - /cut
+  - worldedit:/cut
+  - spark
+  - lp editor
+  - npc2
+  - tab
+  - ah open
+  - menu open
+  - auction open
+  - auc open
+  - image
+  - images
+  - img
+  - shutdown
+  - sp
+  - /sp
+  - /sphere
+  - /superpickaxe
+  - /br
+  - /
+  - /calc
+  - /calculate
+  - /chunk
+  - /hsphere
+  - fill
+  - minecraft:fill
+  - /pyramid
+  - about
+  - ac
+  - advancedclans:clan
+  - airmessage
+  - airplane:airplane
+  - airplane:flare
+  - airplane:profile
+  - airplane
+  - flare
+  - profile
+  - ajlb
+  - ajl
+  - ajleaderboards
+  - ajleaderboards:ajl
+  - ajleaderboards:ajlb
+  - ajleaderboards:ajleaderboards
+  - alb
+  - ajleaderboards:alb
+  - alias
+  - allowfire
+  - alts
+  - amsg
+  - anticmds:anticmds
+  - backup
+  - shutdown
+  - lockdown
+  - litebans:lockdown
+  - setslots
+  - changeslots
+  - changeslots:changeslots
+  - changeslots:setslots
+  - nuke
+  - /hcyl
+  - /set 0

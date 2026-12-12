@@ -1,0 +1,252 @@
+name: dhelper
+cooldown: 7d
+permission: rwkits.kit.dhelper
+items:
+  inventory:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHERITE_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        FIRE_ASPECT: 2
+        DAMAGE_ALL: 5
+        DURABILITY: 3
+      repair-cost: 7
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: BOW
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        ARROW_FIRE: 1
+        ARROW_INFINITE: 1
+        ARROW_DAMAGE: 5
+        ARROW_KNOCKBACK: 2
+        DURABILITY: 3
+      repair-cost: 31
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHERITE_PICKAXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        DIG_SPEED: 5
+        LOOT_BONUS_BLOCKS: 3
+        MENDING: 1
+        DURABILITY: 3
+      repair-cost: 15
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHERITE_SHOVEL
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        DIG_SPEED: 5
+        DURABILITY: 3
+      repair-cost: 3
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHERITE_AXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        DIG_SPEED: 5
+        DURABILITY: 3
+      repair-cost: 3
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: SHIELD
+    meta:
+      ==: ItemMeta
+      meta-type: TILE_ENTITY
+      display-name: '{"extra":[{"text":"Цыганский щит"}],"text":""}'
+      enchants:
+        THORNS: 10
+      Unbreakable: true
+      Damage: 336
+      internal: H4sIAAAAAAAA/+NiYOBg4Coqj88sSc21ykxh4EmvLCiujC/OyEzNSWEAAKA6D0sfAAAA
+      blockMaterial: SHIELD
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ENDER_PEARL
+    amount: 16
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: GOLDEN_APPLE
+    amount: 24
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"extra":[{"text":"Быстрее ветра"}],"text":""}'
+      internal: H4sIAAAAAAAA/+NiYOBg4Coqj88sSc21ykxh4M5JLcuML8gvyczPYwAAIwPvOh4AAAA=
+      custom-color:
+        ==: Color
+        RED: 255
+        BLUE: 255
+        GREEN: 255
+      custom-effects:
+      - ==: PotionEffect
+        effect: 25
+        duration: 240
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: END_CRYSTAL
+    amount: 9
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: OBSIDIAN
+    amount: 32
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ENDER_PEARL
+    amount: 16
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: IRON_BLOCK
+    amount: 28
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: GOLD_BLOCK
+    amount: 24
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: YELLOW_CONCRETE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: DIAMOND_BLOCK
+    amount: 16
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: GOLDEN_CARROT
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ORANGE_CONCRETE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  armor:
+    helmet:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: NETHERITE_HELMET
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        enchants:
+          WATER_WORKER: 1
+          PROTECTION_ENVIRONMENTAL: 4
+          OXYGEN: 3
+          DURABILITY: 3
+        repair-cost: 15
+    chestplate:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: NETHERITE_CHESTPLATE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        enchants:
+          PROTECTION_ENVIRONMENTAL: 4
+          DURABILITY: 3
+        repair-cost: 3
+    leggings:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: NETHERITE_LEGGINGS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        enchants:
+          MENDING: 1
+          PROTECTION_ENVIRONMENTAL: 4
+          DURABILITY: 3
+        repair-cost: 7
+    boots:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: NETHERITE_BOOTS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        enchants:
+          DEPTH_STRIDER: 3
+          PROTECTION_FALL: 4
+          MENDING: 1
+          PROTECTION_ENVIRONMENTAL: 4
+          DURABILITY: 3
+        repair-cost: 31
+  offhand:
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"Шар
+        Д.Хелпера"}],"text":""}'
+      lore:
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"+7.0
+        к здоровью"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"+0.6
+        к скорости атаки"}],"text":""}'
+      - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"+3
+        к стойкости"}],"text":""}'
+      enchants:
+        VANISHING_CURSE: 1
+      attribute-modifiers:
+        GENERIC_ATTACK_SPEED:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.599
+          name: generic.attackSpeed
+          slot: OFF_HAND
+          uuid: 19cd2f72-1f97-4be0-9620-bb997a564367
+          operation: 0
+        GENERIC_MAX_HEALTH:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 7.0
+          name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+          slot: OFF_HAND
+          uuid: aab0671b-25fc-4c10-81ef-257ef87fc3ae
+          operation: 0
+        GENERIC_ARMOR:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 3.0
+          name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+          slot: OFF_HAND
+          uuid: 6f1a5c2c-ec1f-41a5-b54b-b44b33433b9b
+          operation: 0
+      ItemFlags:
+      - HIDE_ATTRIBUTES
+      internal: H4sIAAAAAAAA/1WUS66jVhCG6VZHurlpJRvIMJPIAwM2NkTqAQaDwTwMPmA4kxZvA4fH5Q17yCIiZZhp1pE1ZBcZRfHtbiXKqKS/vqr6qwb1jGFP2HMzfky7qPgpDbH37d1rPob3CNVR84y9v+Y9QpemilMUPWHvNK+IsG99VE2F13ZRQ+I4/ow9P4AH3qVR+zX21EVT1zdR+4xh2Jsn7OtrmpTeq/L2N82T2Nq6SQNtb+8bam7i/RV6RdYTRucFEq9Bq/IiUn/p8AgfSkuw17sTW7SR0RcTCzjrxAxHlWqzTA17ue2WZjAFg9r1q8KyyAtZGHloyMfe24kOBAyToGKHr/PAF/LF1QIZH+OwhN6BFOMA0QsUpRMShOIaQHoVa7S9uhrdHa93o94YFlOCF6Qc42rew4JqLspqrO2U2S42jfPzkqteTILJ3FglLinxidpvYyDirD0ulHAyhFqTuzWwjnU0S7QOju6KeRHooCGgXNkpbRHlVveVfG7jwwpPA7DeFxrf97ifZfLLJImpfbhlvQPoEtQHjptQZA600Dm0ShiSZAbXmzMz6HiuJC0yFYMbnDDDffpwKOtzvCYGYJtgdV73NUU62Z05yys8OMabJWCHRFF9DTlIZJtlItjJ0qnLYmo61/r67A9bP03LAzWc+czcNR1zyNO4SxoYt5Ram8ULDapc78txv65kxrdM0Umnin3ZmFM/EuqVIN0EoPnOODBNBJex2I0dHydC9oW93Z9CPdrXx1UjbIFK2QSYANxy7Sq8SYjnXf7s73pOYcTLar4mo7+3XOibUnYQlTNKCN24SguEYKBKxZ2aKJ45Xi7zbJERn7Q3FJQpVZRTYSUV5UqHcCtwcEzUyZk35MXqsk6v2nYD1LZpD4iRd2dBCaJ6WI3NSWmald9w9+U2EoJvfHjCvrI91Edvfo3GKpE4GfduBAo25t132FTiq0QFLqGDhFKBMWuZO6npeJY4Ng1O8gAL1EIL5VLK7h61SAUSDrMEh7fj5JIu7i6Hws2sWQfWqN60AgJ31hZ1Czmp5VI2kcrD7JOw9kVbdx9zv/RJfZHZ+jdhCUV7VjN2VP/ltRqS1D082TO0ZRQ4dh0U9uf5J3MOb9YXzkTRySQeueVzrn31/LofuOJI/7/2ytuzz0mJnrKpdzLxgK8GZfNfD6Ugar+ws6AQipCjeugYw8Pb9pOPK5OrvEu4mUFpINhopHzXeWOGvDRDUbs/brZAgAptyUkVhLkuyrl+kyid13KNf9wLqCQUjQ3kc0pdWNwtjrMG2K2UVJ+8xcYjnvBzbHz4gGHfYG+l8PFy3v35w1/aL38o3/3+4+X7v/32Zwz7B20elDnmBAAA
+      PublicBukkitValues:
+        nshards:dhelper_ball: ''
+      skull-owner: bloxmaster2000
+claim-access-line: '&fДоступен &6&lDHELPER'

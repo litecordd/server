@@ -1,0 +1,195 @@
+kits:
+  vipe:
+    delay: 3000
+    items:
+    - ender_pearl 16
+    - netherite_sword 1 fire_aspect:2 sharpness:6 unbreaking:3 vanishing_curse:1
+    - crossbow 1 name:&6Арбалет_Домера mending:1 multishot:1 piercing:4 power:5 quick_charge:3
+      unbreaking:3 vanishing_curse:1
+    - golden_carrot 64
+    - golden_apple 64
+    - enchanted_golden_apple 10
+    - water_potion 7 name:&b&lЗелье_Викинга lore:&9Скорость_III_(1:00)|&9Сила_III_(1:00)|&9Огнестойкость_(7:30)|&cИссушение_(0:10)&c
+      vanishing_curse:1 itemflags:HIDE_POTION_EFFECTSsplash:false effect:increase_damage
+      power:2 duration:60 splash:false effect:speed power:2 duration:60 splash:false
+      effect:fire_resistance power:0 duration:450 splash:false effect:wither power:0
+      duration:10
+    - obsidian 64
+    - end_crystal 64
+    - long_slowness_tipped_arrow 64 lore:&cЗамедление_(0:30) itemflags:HIDE_POTION_EFFECTS
+    - totem_of_undying 1 name:&6&lТотем_драконида lore:&7Срабатывает,_когда|&7лежит_в_инвентаре
+      vanishing_curse:1
+    - totem_of_undying 1 name:&6&lТотем_драконида lore:&7Срабатывает,_когда|&7лежит_в_инвентаре
+      vanishing_curse:1
+    - experience_bottle 64
+    - experience_bottle 64
+    - experience_bottle 64
+    - experience_bottle 64
+    - ender_pearl 16
+    - chorus_fruit 64
+    - totem_of_undying 1 name:&6&lТотем_драконида lore:&7Срабатывает,_когда|&7лежит_в_инвентаре
+      vanishing_curse:1
+    - totem_of_undying 1 name:&6&lТотем_драконида lore:&7Срабатывает,_когда|&7лежит_в_инвентаре
+      vanishing_curse:1
+    - null 1 name:&c&lЗелье_Спонсора splash:true effect:speed power:1 duration:180
+      splash:true effect:increase_damage power:1 duration:180 splash:true effect:fire_resistance
+      power:0 duration:480
+    - null 1 name:&c&lЗелье_Спонсора splash:true effect:speed power:1 duration:180
+      splash:true effect:increase_damage power:1 duration:180 splash:true effect:fire_resistance
+      power:0 duration:480
+    - null 1 name:&c&lЗелье_Спонсора splash:true effect:speed power:1 duration:180
+      splash:true effect:increase_damage power:1 duration:180 splash:true effect:fire_resistance
+      power:0 duration:480
+    - null 1 name:&c&lЗелье_Спонсора splash:true effect:speed power:1 duration:180
+      splash:true effect:increase_damage power:1 duration:180 splash:true effect:fire_resistance
+      power:0 duration:480
+    - ender_pearl 16
+    - netherite_pickaxe 1 name:&6Кирка_Каменщика efficiency:10 unbreaking:3 vanishing_curse:1
+    - netherite_axe 1 efficiency:10 fire_aspect:2 mending:1 sharpness:5 unbreaking:3
+      vanishing_curse:1
+    - totem_of_undying 1 name:&6&lТотем_драконида lore:&7Срабатывает,_когда|&7лежит_в_инвентаре
+      vanishing_curse:1
+    - totem_of_undying 1 name:&6&lТотем_драконида lore:&7Срабатывает,_когда|&7лежит_в_инвентаре
+      vanishing_curse:1
+    - null 1 name:&c&lЗелье_Спонсора splash:true effect:speed power:1 duration:180
+      splash:true effect:increase_damage power:1 duration:180 splash:true effect:fire_resistance
+      power:0 duration:480
+    - null 1 name:&c&lЗелье_Спонсора splash:true effect:speed power:1 duration:180
+      splash:true effect:increase_damage power:1 duration:180 splash:true effect:fire_resistance
+      power:0 duration:480
+    - null 1 name:&c&lЗелье_Спонсора splash:true effect:speed power:1 duration:180
+      splash:true effect:increase_damage power:1 duration:180 splash:true effect:fire_resistance
+      power:0 duration:480
+    - null 1 name:&c&lЗелье_Спонсора splash:true effect:speed power:1 duration:180
+      splash:true effect:increase_damage power:1 duration:180 splash:true effect:fire_resistance
+      power:0 duration:480
+    - netherite_boots 1 depth_strider:3 feather_falling:4 mending:1 protection:4 unbreaking:3
+    - netherite_leggings 1 mending:1 protection:4 unbreaking:3
+    - netherite_chestplate 1 mending:1 protection:4 unbreaking:3
+    - netherite_helmet 1 aqua_affinity:3 mending:1 protection:4 respiration:3 unbreaking:3
+    - player_head 1 name:&f&lГолова_&6&lВиннера lore:&7Когда_во_второстепенной_руке:|&9+3_Урон|&9+10_Максимальное_здоровье|&9+20%_Скорости|&9+4_к_броне
+      vanishing_curse:1 itemflags:HIDE_ATTRIBUTES
+  fdf:
+    delay: 1000000000
+    items:
+    - ender_pearl 64
+    - netherite_sword 1 fire_aspect:2 sharpness:5 unbreaking:3
+    - golden_apple 64
+    - golden_carrot 64
+    - totem_of_undying 1
+    - long_fire_resistance_splash_potion 1
+    - strong_strength_splash_potion 1
+    - strong_swiftness_splash_potion 1
+    - long_fire_resistance_splash_potion 1
+    - totem_of_undying 1
+    - strong_strength_splash_potion 1
+    - strong_strength_splash_potion 1
+    - strong_swiftness_splash_potion 1
+    - strong_swiftness_splash_potion 1
+    - totem_of_undying 1
+    - strong_strength_splash_potion 1
+    - strong_strength_splash_potion 1
+    - strong_swiftness_splash_potion 1
+    - strong_swiftness_splash_potion 1
+    - enchanted_golden_apple 3
+    - totem_of_undying 1
+    - long_fire_resistance_splash_potion 1
+    - strong_strength_splash_potion 1
+    - strong_swiftness_splash_potion 1
+    - long_fire_resistance_splash_potion 1
+    - netherite_boots 1 depth_strider:3 feather_falling:2 protection:4 unbreaking:3
+    - netherite_leggings 1 protection:4 unbreaking:3
+    - netherite_chestplate 1 protection:4 unbreaking:3
+    - netherite_helmet 1 aqua_affinity:1 protection:4 respiration:3 unbreaking:3
+    - player_head 1 name:&e&lПасхальное_яйцо lore:&cКогда_во_второй_руке:|&e+2.5_к_урону|&e+6.5_к_стойкости
+      vanishing_curse:1 itemflags:HIDE_ENCHANTS,HIDE_ATTRIBUTES,HIDE_UNBREAKABLE,HIDE_DESTROYS,HIDE_PLACED_ON,HIDE_POTION_EFFECTS,HIDE_DYE
+  pegas:
+    delay: 30
+    items:
+    - netherite_sword 1 fire_aspect:2 sharpness:5 unbreaking:3
+    - netherite_pickaxe 1 efficiency:5 unbreaking:3
+    - netherite_axe 1 efficiency:5 unbreaking:3
+    - netherite_shovel 1 efficiency:4 unbreaking:3
+    - bow 1 flame:1 infinity:1 mending:1 power:5 punch:2 unbreaking:2
+    - ender_pearl 16
+    - totem_of_undying 1
+    - golden_carrot 64
+    - golden_apple 48
+    - dark_oak_log 64
+    - strong_healing_tipped_arrow 32
+    - ender_pearl 16
+    - totem_of_undying 1
+    - chorus_fruit 64
+    - enchanted_golden_apple 5
+    - brown_concrete 64
+    - brown_terracotta 64
+    - brown_wool 64
+    - gray_stained_glass 64
+    - water_tipped_arrow 8 name:&b&lСтрела_Бури lore:&4Тошнота_&7(00:12)|&4Регенирация_&7(00:10)|&4Слепота_&7(00:12)|&4Утомление_&7(00:12)
+      itemflags:HIDE_PLACED_ON,HIDE_POTION_EFFECTS,HIDE_DYEsplash:false effect:confusion
+      power:0 duration:10 splash:false effect:slow_digging power:0 duration:12 splash:false
+      effect:regeneration power:0 duration:12 splash:false effect:blindness power:0
+      duration:12
+    - ender_pearl 16
+    - totem_of_undying 1
+    - elytra 1 name:&3&lКрылья_Ангела mending:1 thorns:1 unbreaking:5 itemflags:HIDE_ATTRIBUTES
+    - firework_rocket 64
+    - diamond_block 32
+    - gold_block 32
+    - iron_block 32
+    - lapis_block 32
+    - arrow 64
+    - brown_shulker_box 1
+    - totem_of_undying 1
+    - obsidian 64
+    - end_crystal 22
+    - netherite_boots 1 depth_strider:3 feather_falling:2 protection:4 unbreaking:3
+    - netherite_leggings 1 protection:4 unbreaking:3
+    - netherite_chestplate 1 protection:4 unbreaking:3
+    - netherite_helmet 1 aqua_affinity:1 protection:4 respiration:3 unbreaking:3
+    - player_head 1 name:&b&lГолова_Пегаса lore:&b&lПри_нажатии_на_SHIFT:|&b&lВы_получаете_СКОРОСТЬ_III_(0:10)
+      vanishing_curse:1
+  neiro:
+    delay: 10000
+    items:
+    - netherite_sword 1 fire_aspect:2 sharpness:5 unbreaking:3
+    - netherite_pickaxe 1 efficiency:5 unbreaking:3
+    - netherite_axe 1 efficiency:5 unbreaking:3
+    - netherite_shovel 1 efficiency:4 unbreaking:3
+    - bow 1 flame:1 infinity:1 mending:1 power:5 punch:2 unbreaking:2
+    - ender_pearl 16
+    - totem_of_undying 1
+    - golden_carrot 64
+    - enchanted_golden_apple 5
+    - golden_apple 48
+    - dark_oak_log 64
+    - strong_healing_tipped_arrow 32
+    - ender_pearl 16
+    - totem_of_undying 1
+    - chorus_fruit 64
+    - purple_concrete 64
+    - purple_terracotta 64
+    - purple_wool 64
+    - gray_stained_glass 64
+    - water_tipped_arrow 19 name:&b&lСтрела_Бури lore:&4Тошнота_&7(00:12)|&4Регенирация_&7(00:10)|&4Слепота_&7(00:12)|&4Утомление_&7(00:12)
+      itemflags:HIDE_PLACED_ON,HIDE_POTION_EFFECTS,HIDE_DYEsplash:false effect:confusion
+      power:0 duration:10 splash:false effect:slow_digging power:0 duration:12 splash:false
+      effect:regeneration power:0 duration:12 splash:false effect:blindness power:0
+      duration:12
+    - ender_pearl 16
+    - totem_of_undying 1
+    - elytra 1 name:&r&5&lКрылья_Нейро&5&l mending:1 thorns:1 unbreaking:5 itemflags:HIDE_ATTRIBUTES
+    - firework_rocket 64
+    - diamond_block 64
+    - iron_block 64
+    - lapis_block 64
+    - arrow 64
+    - purple_shulker_box 1
+    - totem_of_undying 1
+    - obsidian 64
+    - end_crystal 22
+    - netherite_boots 1 depth_strider:3 feather_falling:2 protection:4 unbreaking:3
+    - netherite_leggings 1 protection:4 unbreaking:3
+    - netherite_chestplate 1 protection:4 unbreaking:3
+    - netherite_helmet 1 aqua_affinity:1 protection:4 respiration:3 unbreaking:3
+    - player_head 1 name:&r&5&lГолова_Нейро&5&l vanishing_curse:1 itemflags:HIDE_DYEplayer:Astronaut

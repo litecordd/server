@@ -1,0 +1,1013 @@
+# NeiroItemsRW - Шары (сферы)
+# Источники: AnSharRW, NItems, IoItems, IoKeshki, AnOgorodnik
+
+# ==================== AnSharRW / NItems ====================
+
+sphere1:
+  name: "&c&lШар Огня"
+  material: PLAYER_HEAD
+  custom-model-data: 5003
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7Когда в руке"
+    - "&7Огнеупорность"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +0.3 Скорость атаки"
+    - "&9 +2.5 Урон атаки"
+    - "&9 +4 Макс. здоровье"
+  attributes:
+    attack_speed: 0.3
+    attack_damage: 2.5
+    max_health: 4
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  effect: FIRE_RESISTANCE
+  effect-duration: 999999
+  effect-amplifier: 0
+  notification:
+    sound: false
+    message: true
+    messageText: "&c&lШар Огня &7» &aВы использовали шар огня"
+    title: false
+
+sphere2:
+  name: "&9&lШар Воды"
+  material: PLAYER_HEAD
+  custom-model-data: 5005
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7Когда во второй руке"
+    - "&7При нажатии SHIFT:"
+    - "&7Подводное дыхание (01:00)"
+    - "&7Грация дельфина (00:10)"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +30% Скорость передвижения"
+    - "&9 +12 Макс. здоровье"
+  attributes:
+    movement_speed: 0.03
+    max_health: 12
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  ability:
+    effect: "WATER_BREATHING"
+    level: 0
+    duration: 60
+    default-cooldown: 120
+  notification:
+    sound: false
+    message: true
+    messageText: "&9&lШар Воды &7» &aВы использовали шар воды"
+    title: false
+
+sphere3:
+  name: "&6&lШар Земли"
+  material: PLAYER_HEAD
+  custom-model-data: 5002
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7Когда во второй руке"
+    - "&7При нажатии SHIFT:"
+    - "&7Спешка II (00:08)"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +4.5 Броня"
+    - "&9 +2 Сопротивление отбрасыванию"
+    - "&9 +4 Прочность брони"
+  attributes:
+    armor: 5
+    knockback_resistance: 2.0
+    armor_toughness: 4.0
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  ability:
+    effect: "FAST_DIGGING"
+    level: 1
+    duration: 8
+    default-cooldown: 60
+  notification:
+    sound: false
+    message: true
+    messageText: "&6&lШар Земли &7» &aВы использовали шар земли"
+    title: false
+
+sphere4:
+  name: "&e&lШар Света"
+  material: PLAYER_HEAD
+  custom-model-data: 5004
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7Когда во второй руке"
+    - "&7При нажатии SHIFT:"
+    - "&7В радиусе 16 блоков"
+    - "&7Светлячок (01:00)"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +3.5 Удача"
+    - "&9 +3 Броня"
+    - "&9 +2 Урон атаки"
+  attributes:
+    luck: 3.5
+    armor: 3
+    attack_damage: 2.0
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  ability:
+    effect: "GLOWING"
+    level: 0
+    duration: 60
+    target-others: true
+    radius: 16
+    default-cooldown: 60
+  notification:
+    sound: false
+    message: true
+    messageText: "&e&lШар Света &7» &aВы использовали шар света"
+    title: false
+
+sphere5:
+  name: "&d&lШар Порядка"
+  material: PLAYER_HEAD
+  custom-model-data: 5006
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7Когда во второй руке"
+    - "&7При нажатии SHIFT:"
+    - "&7Регенерация II (00:08)"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +2 Броня"
+    - "&9 +20 Макс. здоровье"
+    - "&9 +15% Скорость передвижения"
+  attributes:
+    armor: 2
+    max_health: 20.0
+    movement_speed: 0.015
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  ability:
+    effect: "REGENERATION"
+    level: 1
+    duration: 8
+    default-cooldown: 90
+  notification:
+    sound: false
+    message: true
+    messageText: "&d&lШар Порядка &7» &aВы использовали шар порядка"
+    title: false
+
+sphere6:
+  name: "&5&lШар Хаоса"
+  material: PLAYER_HEAD
+  custom-model-data: 10001
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7Когда во второй руке"
+    - "&7При нажатии SHIFT:"
+    - "&7В радиусе 8 блоков"
+    - "&7Слабость II (00:10)"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +0.4 Скорость атаки"
+    - "&9 +2.5 Броня"
+    - "&9 +3 Урон атаки"
+    - "&c -10 Макс. здоровье"
+  attributes:
+    attack_speed: 0.4
+    armor: 3
+    attack_damage: 3.0
+    max_health: -10.0
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  ability:
+    effect: "WEAKNESS"
+    level: 1
+    duration: 10
+    radius: 8
+    target-others: true
+    default-cooldown: 60
+  notification:
+    sound: false
+    message: true
+    messageText: "&5&lШар Хаоса &7» &aВы использовали шар хаоса"
+    title: false
+
+sphere7:
+  name: "&f&lШар Воздуха"
+  material: PLAYER_HEAD
+  custom-model-data: 5001
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7Когда во второй руке"
+    - "&7При нажатии SHIFT:"
+    - "&7Левитация II (00:08)"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +2.3 Урон атаки"
+    - "&9 +1.5 Отбрасывание атаки"
+    - "&9 +35% Скорость передвижения"
+  attributes:
+    attack_damage: 2.3
+    knockback_resistance: 1.5
+    movement_speed: 0.035
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  ability:
+    effect: "LEVITATION"
+    level: 1
+    duration: 8
+    default-cooldown: 60
+  notification:
+    sound: false
+    message: true
+    messageText: "&f&lШар Воздуха &7» &aВы использовали шар воздуха"
+    title: false
+
+# ==================== IoItems (головы супергероев) ====================
+
+superman:
+  name: "&b&lСила СуперМена"
+  material: PLAYER_HEAD
+  base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDU0MzVjMzdlZGFmZTE2NWM5MmFlMzczNmUxNWM0NjRhZDYyMWQ2MTIyMDQzNWQxYTM5YWRiNDcwNWZiODg2In19fQ=="
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7При экипировке в голове:"
+    - "&9 +2 Урон атаки"
+    - "&9 +15 Макс. здоровье"
+    - "&9 +15% Скорость передвижения"
+  slot: HEAD
+  attributes:
+    attack_damage: 2.0
+    max_health: 15.0
+    movement_speed: 0.015
+
+batman:
+  name: "&5&lГолова Бетмена"
+  material: PLAYER_HEAD
+  base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjAxODdkMjE4OTU0MWJhZjQ0NjlhZDc4YTE0ZjNhZTU1Mzk3OTliNmYyN2E3ZmFhYTU2OTdkN2U0ZjcifX19"
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +2.5 Броня"
+    - "&9 +1.5 Урон атаки"
+    - "&9 +0.3 Скорость атаки"
+  slot: OFFHAND
+  attributes:
+    armor: 2.5
+    attack_damage: 1.5
+    attack_speed: 0.3
+
+thor:
+  name: "&b&lГолова Тора"
+  material: PLAYER_HEAD
+  base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmE5ZjgzMzI5YTJlNDc1YTc1MzM1YjM5NDlhYTRkMDU0ZjlkZTQxM2JmYjI4YWE2MGRlMmU1MjU5ZWNhYWQxIn19fQ=="
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +100 Удача"
+    - "&9 +100 Скорость полёта"
+    - "&9 +1 Сопротивление отбрасыванию"
+    - "&9 +4 Урон атаки"
+    - "&c -10 Макс. здоровье"
+  slot: OFFHAND
+  attributes:
+    luck: 100.0
+    flying_speed: 7.5
+    knockback_resistance: 1.0
+    attack_damage: 4.0
+    max_health: -10.0
+
+spiderman:
+  name: "&c&lГолова Человека-Паука"
+  material: PLAYER_HEAD
+  base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTc0MGM5ZjkxYmM5YmFiYzYzM2JmYWQ0NWNhNWFkOWU5ZDYyZDk0YjdkNDM1OTM2OWYyNTBhOGI2NjA4In19fQ=="
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +2.5 Урон атаки"
+    - "&9 +0.3 Скорость атаки"
+    - "&c -8 Макс. здоровье"
+    - "&9 +25% Скорость передвижения"
+  slot: OFFHAND
+  attributes:
+    attack_damage: 2.5
+    attack_speed: 0.3
+    max_health: -8.0
+    movement_speed: 0.025
+
+hulk:
+  name: "&2&lГОЛОВА ХАЛКА"
+  material: PLAYER_HEAD
+  base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2NkY2MyMzJjYTRiY2M0MjgyZWNjZDdlYzI1ODQ4ODE2ODFhNWZhNGRlZGJkNWU0YmEyYjhiNDdmMzY5ZGUifX19"
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +0.5 Сопротивление отбрасыванию"
+    - "&9 +3 Урон атаки"
+    - "&9 +15 Макс. здоровье"
+  slot: OFFHAND
+  attributes:
+    knockback_resistance: 0.5
+    attack_damage: 3.0
+    max_health: 15.0
+
+ironman:
+  name: "&e&lГолова Железного Человека"
+  material: PLAYER_HEAD
+  base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDA5MjFjZWJjZTE3NDFlNzg0NjQ0MGEyZmQzMmI4MjIxY2NlZmY0NTU4ZDJlN2VkMTk3ZmY0NDhkMWNhZmYzZSJ9fX0="
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +4 Броня"
+    - "&9 +10 Макс. здоровье"
+    - "&c -25% Скорость передвижения"
+  slot: OFFHAND
+  attributes:
+    armor: 4.0
+    max_health: 10.0
+    movement_speed: -0.025
+
+rabbit:
+  name: "&7&lГолова Кролика"
+  material: PLAYER_HEAD
+  base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjMzODlhMzI0M2EyOWRiZjg4OTkwYmQ0MmM4OTQ1ZWMyMDFmNjk4MTQ5OWU3OGU1MWQwMTU3MjQzMGU5Mzk4YSJ9fX0="
+  lore:
+    - "&7"
+    - "&7При экипировке в голове:"
+    - "&c -20% Скорость передвижения"
+    - "&9 +10 Макс. здоровье"
+    - "&9 +2.5 Броня"
+  slot: HEAD
+  attributes:
+    movement_speed: -0.02
+    max_health: 10.0
+    armor: 2.5
+
+# ==================== IoKeshki (шары Бога и Пегаса) ====================
+
+sharbog:
+  name: "&f&lШАР БОГА"
+  material: PLAYER_HEAD
+  base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjZkNDI3YTg5YzRjYmZkOTk4ODI2YzY0MjViNjNiZmM3ZmJkMmVkZjgxZWI3ZjUyODE4NmJlNjZjNTQ1ZTc5In19fQ=="
+  lore:
+    - "&cПроклятие утраты"
+    - "&7Когда во второй руке:"
+    - "&7При нажатии SHIFT:"
+    - "&7Сопротивление III (00:06)"
+  attributes:
+    armor: 3.0
+    movement_speed: 0.025
+    attack_damage: 2.5
+    max_health: 0.0
+    attack_speed: 0.0
+  ability:
+    duration: 6
+    effect: "DAMAGE_RESISTANCE"
+    level: 2
+    default-cooldown: 90
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+
+sharpegas:
+  name: "&b&lГолова Пегаса"
+  material: PLAYER_HEAD
+  base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmU3OGM0NzYyNjc0ZGRlOGIxYTVhMWU4NzNiMzNmMjhlMTNlN2MxMDJiMTkzZjY4MzU0OWIzOGRjNzBlMCJ9fX0="
+  lore:
+    - "&cПроклятие утраты"
+    - "&b&lПри нажатии SHIFT:"
+    - "&b&lВы получаете СКОРОСТЬ III (0:10)"
+  attributes:
+    armor: 3.5
+    attack_damage: 2.5
+    max_health: 7.0
+    attack_speed: 0.2
+  ability:
+    duration: 10
+    effect: "SPEED"
+    level: 2
+    default-cooldown: 90
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+
+# ==================== AnOgorodnik ====================
+
+ogorodnik_head:
+  name: "&aШар огородника"
+  material: PLAYER_HEAD
+  base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWFmMzI4Yzg3YjA2ODUwOWFjYTk4MzRlZmFjZTE5NzcwNWZlNWQ0ZjA4NzE3MzFiN2IyMWNkOTliOWZkZGMifX19"
+  lore:
+    - "&cПроклятье утраты"
+    - "&7Удача III (На растения)"
+    - ""
+    - "&7Когда во второй руке"
+    - "&7При нажатии SHIFT:"
+    - "&9Выращивает растения вокруг вас"
+  enchantments:
+    FORTUNE: 5
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+
+# ==================== NItems (доп. шары) ====================
+
+cobra_ball:
+  name: "&2&lГолова Кобры"
+  material: PLAYER_HEAD
+  base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWRhMjgxM2Q0ZjVhY2Q2OWVkNTkwYzFkOGE0NDJiNTk1NTE5ZGNiYzBlMTcxOThhZGZhYWFhZjE1Zjg5YjAifX19"
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7Когда во второй руке:"
+    - "&a+3.0 к Урону"
+    - "&a+20% к Скорости атаки"
+    - "&a+2.5 к Стойкости"
+    - "&aОтравляет врагов ядом"
+  attributes:
+    attack_damage: 3.0
+    attack_speed: 0.2
+    armor: 2.5
+
+bunny_ball:
+  name: "&8&lШар BUNNY"
+  material: PLAYER_HEAD
+  base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGNhMDNmN2U2Mzg1MTJjNzBhNDRjNDI5OTQyZTc4YzM2YTNkYWY5ZDBhNTMyOThhOWU4NjYyYzJiNjMyZTEyOSJ9fX0="
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7Когда во второй руке:"
+    - "&9+3.9 к Броне"
+    - "&9+21% к Скорости"
+  attributes:
+    armor: 3.9
+    movement_speed: 0.021
+
+# ==================== NItems (головы с эффектами) ====================
+
+dracula_head:
+  name: "&c&lГолова Люцифера"
+  material: PLAYER_HEAD
+  base64: "ewogICJ0aW1lc3RhbXAiIDogMTY2NzAwNTExMDk4MCwKICAicHJvZmlsZUlkIiA6ICI1YjcyYmU5MGZiYjg0OGNiODFiZTNhMGVlNmNlOGUzZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJHb3JuZSIsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yZTlhYzBjYzA1ZjUyODA1MTBmOTE2NzIxZDc4ODI5NTVjNjgzMTRjODkxNzBkZTgzNWQzZDMxNjQwNjAzZTliIgogICAgfQogIH0KfQ=="
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7Вампиризм"
+    - ""
+    - "&7Когда надето на голову:"
+    - "&9+19% Скорость"
+  slot: HEAD
+  attributes:
+    movement_speed: 0.019
+
+regeneration_ball:
+  name: "&dШар Регенерации"
+  material: PLAYER_HEAD
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7Когда во второй руке"
+    - "&7При нажатии SHIFT:"
+    - "&9Регенерация (00:10)"
+  ability:
+    effect: "REGENERATION"
+    level: 1
+    duration: 10
+    default-cooldown: 30
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+
+# ==================== Season (шары напитков) ====================
+
+red_bull_ball:
+  name: "&b&lШар Ред&4&lБулла"
+  material: PLAYER_HEAD
+  base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTBlNDVjNDI1NzU2M2FkYTYzNGM3YTdjZjE2NjQxMDk4MjljNjE1ZGZhNDFhZGM2MzE3ZWNjOWYxM2FkIn19fQ=="
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 -8 Макс. здоровье"
+    - "&9 +3 Урон атаки"
+    - "&9 +2 Броня"
+  attributes:
+    max_health: -8.0
+    attack_damage: 3.0
+    armor: 2.0
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+
+fanta_ball:
+  name: "&6&lШар Фанты"
+  material: PLAYER_HEAD
+  base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmJlOTUwNWEzOGExNGQxNTEyYzc4OTJmYzQ0ZDNkN2NlNjMzOGIxYmYwZjkxMjM3MjFiMTIxYTE0YjA5NWEzIn19fQ=="
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +10 Макс. здоровье"
+    - "&9 +4 Броня"
+  attributes:
+    max_health: 10.0
+    armor: 4.0
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+
+sprite_ball:
+  name: "&a&lШар Спрайта"
+  material: PLAYER_HEAD
+  base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjhhMzRkODZhN2JiMTNkNDVhZmRjNTBkM2RjZTVlZWQ5NWUxODQ0ZmJkZWUwY2NhNzUzYzZkMzM0NmUzMzllIn19fQ=="
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +30% Скорость передвижения"
+    - "&9 +6 Макс. здоровье"
+    - "&9 +2 Урон атаки"
+  attributes:
+    movement_speed: 0.03
+    max_health: 6.0
+    attack_damage: 2.0
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+
+green_tea_cup:
+  name: "&2&lЧашка Зелёного Чая"
+  material: PLAYER_HEAD
+  base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDIxNjhkZmM1MTNjMzFiMWUxYzJkODUzZTgxNjkwMTUzODFjODM3OGVlZTIyNGFlNmRiYjFlMTI0ODVlOWE5OCJ9fX0="
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +20% Скорость передвижения"
+    - "&9 +20 Макс. здоровье"
+    - "&9 +10 Удача"
+  attributes:
+    movement_speed: 0.02
+    max_health: 20.0
+    luck: 10.0
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+
+pepsi_ball:
+  name: "&9&lШар Пепси"
+  material: PLAYER_HEAD
+  base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmJiYWU2ZGY5OWRjODJiZWFmNDlkMDY0ZGY3NGExYmJjMTVlOGUzNzY1MzMyNzY5MTJjOGM4ZmU1OWNiNGY0In19fQ=="
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 -25% Скорость передвижения"
+    - "&9 +0.3 Скорость атаки"
+    - "&9 +2 Урон атаки"
+  attributes:
+    movement_speed: -0.025
+    attack_speed: 0.3
+    attack_damage: 2.0
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+
+coca_cola_ball:
+  name: "&c&lШар КокаКолы"
+  material: PLAYER_HEAD
+  base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjlmYTMxNjM1YTZiY2JkNjAwNjEzNTYxNTQ5YTMwYzE4ODg4ZWQ2MmZiMDViZjJkYTIzMTM5OGY4ODJlYTNkIn19fQ=="
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +30% Скорость передвижения"
+    - "&9 +0.3 Скорость атаки"
+    - "&9 +1.5 Урон атаки"
+    - "&9 -1.5 Броня"
+  attributes:
+    movement_speed: 0.03
+    attack_speed: 0.3
+    attack_damage: 1.5
+    armor: -1.5
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+
+# ==================== Сезонные головы (из oscolki) ====================
+# Это целые головы (шары с атрибутами). Их осколки — в shards.yml (model-data там).
+
+hydra_ball:
+  name: "&a&lГолова Гидры"
+  material: PLAYER_HEAD
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +5 Броня"
+    - "&9 +10 Макс. здоровье"
+    - "&9 +20% Скорость передвижения"
+  attributes:
+    armor: 5.0
+    max_health: 10.0
+    movement_speed: 0.02
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+
+tiger_ball:
+  name: "&6&lТигринная голова"
+  material: PLAYER_HEAD
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +2.5 Урон атаки"
+    - "&9 +25% Скорость передвижения"
+    - "&9 +1 Макс. здоровье"
+  attributes:
+    attack_damage: 2.5
+    movement_speed: 0.025
+    max_health: 1.0
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+
+dhelper_ball:
+  name: "&6&lШар Д.Хелпера"
+  material: PLAYER_HEAD
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +7 Макс. здоровье"
+    - "&9 +3 Броня"
+    - "&9 +0.6 Скорость атаки"
+  attributes:
+    max_health: 7.0
+    armor: 3.0
+    attack_speed: 0.6
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+
+easter_egg_ball:
+  name: "&e&lПасхальное яйцо"
+  material: PLAYER_HEAD
+  lore:
+    - "&7Когда во второй руке:"
+    - "&e+2.5 к урону"
+    - "&e+6.5 к стойкости"
+  attributes:
+    attack_damage: 2.5
+    armor: 6.5
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+
+rudolph_head:
+  name: "&c&lГолова Рудольфа"
+  material: PLAYER_HEAD
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +3.5 Броня"
+    - "&9 -0.4 Скорость атаки"
+    - "&9 +20 Макс. здоровье"
+  attributes:
+    armor: 3.5
+    attack_speed: -0.4
+    max_health: 20.0
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+
+grinch_head:
+  name: "&2&lГолова Гринча"
+  material: PLAYER_HEAD
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +2 Броня"
+    - "&9 +0.2 Скорость атаки"
+    - "&9 -4 Макс. здоровье"
+    - "&9 +30% Скорость передвижения"
+  attributes:
+    armor: 2.0
+    attack_speed: 0.2
+    max_health: -4.0
+    movement_speed: 0.03
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+
+penguin_head:
+  name: "&b&lГолова Пингвина"
+  material: PLAYER_HEAD
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +3 Броня"
+    - "&9 +3 Урон атаки"
+    - "&9 -30% Скорость передвижения"
+  attributes:
+    armor: 3.0
+    attack_damage: 3.0
+    movement_speed: -0.03
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+
+elf_head:
+  name: "&a&lГолова Эльфа"
+  material: PLAYER_HEAD
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +1.5 Броня"
+    - "&9 +10 Макс. здоровье"
+    - "&9 +30% Скорость передвижения"
+  attributes:
+    armor: 1.5
+    max_health: 10.0
+    movement_speed: 0.03
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+
+bell_head:
+  name: "&e&lКолокольчик"
+  material: PLAYER_HEAD
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +2 Броня"
+    - "&9 +8 Макс. здоровье"
+    - "&9 -15% Скорость передвижения"
+  attributes:
+    armor: 2.0
+    max_health: 8.0
+    movement_speed: -0.015
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+
+santa_head:
+  name: "&f&lГолова Санты"
+  material: PLAYER_HEAD
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 -0.3 Скорость атаки"
+    - "&9 +0.02 Сопротивление отбрасыванию"
+    - "&9 +6 Макс. здоровье"
+    - "&9 +4 Прочность брони"
+  attributes:
+    attack_speed: -0.3
+    knockback_resistance: 0.02
+    max_health: 6.0
+    armor_toughness: 4.0
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+
+nutcracker_head:
+  name: "&6&lГолова Щелкунчика"
+  material: PLAYER_HEAD
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +0.3 Скорость атаки"
+    - "&9 -8 Макс. здоровье"
+    - "&9 +2 Урон атаки"
+  attributes:
+    attack_speed: 0.3
+    max_health: -8.0
+    attack_damage: 2.0
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+
+gingerbread_head:
+  name: "&6&lГолова Пряника"
+  material: PLAYER_HEAD
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +0.4 Скорость атаки"
+    - "&9 -6 Макс. здоровье"
+    - "&9 +2.5 Урон атаки"
+  attributes:
+    attack_speed: 0.4
+    max_health: -6.0
+    attack_damage: 2.5
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+
+# ==================== Новые головы (сезонус) ====================
+
+jack_head:
+  name: "&5&lГолова Джека"
+  material: PLAYER_HEAD
+  base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzhjNmI0ZmFhMzU0MTYyZjMzNDc2ZTZkMzQ1NDk2ZGFhM2ZmYzc2MDFiZGU3MjRmY2Q0OTcwODA3YjFmNzk1YyJ9fX0="
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7Когда надето на голову:"
+    - "&9 +2 Твёрдость брони"
+    - "&9 +3 Броня"
+    - "&9 +6 Максимального здоровье"
+  slot: HEAD
+  attributes:
+    armor: 3.0
+    max_health: 6.0
+    armor_toughness: 2.0
+  enchantments:
+    PROTECTION_ENVIRONMENTAL: 4
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+
+demon_head:
+  name: "&c&lГолова Демона"
+  material: PLAYER_HEAD
+  base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJlNjg1OGQ1ZTIzZGNmY2M3YTY2MmIzZmM2ZTlkZjg0ZTdjMjFhNDcyNTJhNjA3NDJhZDIyZDNjZTk0ZSJ9fX0="
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +8 Макс. здоровье"
+    - "&9 +2.5 Броня"
+    - "&9 -25% Скорость передвижения"
+    - "&9 +2 Урон атаки"
+    - ""
+    - "&7Вампиризм при ударе"
+  attributes:
+    max_health: 8.0
+    armor: 2.5
+    movement_speed: -0.025
+    attack_damage: 2.0
+  shift-effect: "vampirism_tier1"
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+
+pumpkin_monster_head:
+  name: "&6&lГолова Тыквенного Чудовища"
+  material: PLAYER_HEAD
+  base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWVlMzEyNmZmMmMzNDNkYTUyNWVlZjJiOTMyNzJiOWZlZDM2MjczZDBlYTA4YzI2MTZiODAwMDk5NDhhZDU3ZSJ9fX0="
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +0.4 Скорость атаки"
+    - "&9 -7 Макс. здоровье"
+    - "&9 +30% Скорость передвижения"
+    - "&9 +2 Урон атаки"
+  attributes:
+    attack_speed: 0.4
+    max_health: -7.0
+    movement_speed: 0.03
+    attack_damage: 2.0
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+
+mummy_head:
+  name: "&f&lГолова Мумии"
+  material: PLAYER_HEAD
+  base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODc1NGNiODI1ZTdmNTJjMTk4OTlmYWMyNDgyMzgxZGRjNWJiNmVkYTgxYjVmNTk3Y2YzMGNkODU2NDlmNzEifX19"
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 -0.2 Скорость атаки"
+    - "&9 +3 Броня"
+    - "&9 +8 Макс. здоровье"
+    - "&9 +3 Прочность брони"
+  attributes:
+    attack_speed: -0.2
+    armor: 3.0
+    max_health: 8.0
+    armor_toughness: 3.0
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+
+reaper_head:
+  name: "&8&lГолова Жнеца"
+  material: PLAYER_HEAD
+  base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWI2YWM0NjY4ZjI3YzNkZDM2N2NhMjg4ZTMyNjBjOTg3MjAxMzVhZDI4Njc4NWY2ZDFiNWY0ZjU2YjkxZGUxIn19fQ=="
+  lore:
+    - "&cПроклятие утраты"
+    - ""
+    - "&7При экипировке в левой руке:"
+    - "&9 +1 Сопротивление отбрасыванию"
+    - "&9 +25% Скорость передвижения"
+    - "&9 +2.7 Урон атаки"
+    - ""
+    - "&7Отравляет врагов при ударе"
+  attributes:
+    knockback_resistance: 1.0
+    movement_speed: 0.025
+    attack_damage: 2.7
+  shift-effect: "venom_tier1"
+  enchantments:
+    CURSE_OF_VANISHING: 1
+  flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS

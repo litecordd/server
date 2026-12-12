@@ -1,0 +1,210 @@
+header-footer:
+  enabled: true
+  designs:
+    default:
+      display-condition: '%world%!=disabledworld'
+      header:
+      - ''
+      - <#FDBE00>&lГРИФЕРСКОЕ ВЫЖИВАНИЕ</#FB5B29>
+      - ''
+      - '&fОнлайн сервера: &6%online%'
+      - '&fОбщий онлайн сервера: &6%bungee_total%'
+      - ''
+      footer:
+      - ''
+      - '&fНаш сайт: <#FDBE00>&lNeiroDev.fun</#FB5B29>'
+      - '&fНаш <#00B2FE>Телеграмм:</#0066FE> <#FDBE00>&lt.me/NeiroDevs</#FB5B29>'
+      - '&fНаш <#5865F2>Дискорд:</#3B42A4> <#FDBE00>&ldsc.gg/NeiroDevv</#FB5B29>'
+      - ''
+tablist-name-formatting:
+  enabled: true
+  disable-condition: '%world%=disabledworld'
+scoreboard-teams:
+  enabled: true
+  enable-collision: true
+  invisible-nametags: false
+  sorting-types:
+  - GROUPS:owner,dodev,admin,tex.admin,mladmin,curator,glmoder,offglmoder,stmoder,youtube,offstmoder,moder+,moder,d.owner,d.admin,d.moder,offmoder,mlmoder,offmlmoder,media,helper,offhelper,neiro,shock,moon,barni,king,sponsor,dhelper,vampire,pegas,god,rabbit,sahur,ghost,cobra,hydra,dracula,bunny,tiger,bull,dragon,imperator,magister,overlord,avenger,titan,hero,default
+  - PLACEHOLDER_A_TO_Z:%player%
+  case-sensitive-sorting: true
+  can-see-friendly-invisibles: false
+  disable-condition: '%world%=disabledworld'
+playerlist-objective:
+  enabled: false
+  value: '%ping%'
+  fancy-value: '&7Ping: %ping%'
+  title: TAB
+  render-type: INTEGER
+  disable-condition: '%world%=disabledworld'
+belowname-objective:
+  enabled: true
+  value: '%health%'
+  title: '&c❤'
+  fancy-value: '&c%health%'
+  fancy-value-default: NPC
+  disable-condition: '%world%=disabledworld'
+prevent-spectator-effect:
+  enabled: false
+bossbar:
+  enabled: true
+  toggle-command: /bossbar
+  remember-toggle-choice: false
+  hidden-by-default: false
+  bars:
+    Discount:
+      style: PROGRESS
+      color: YELLOW
+      progress: '0'
+      text: '<#FFFB5E>УСПЕЙ КУПИТЬ</#EFD956> &fдонат по скидке <#FFFB5E>25%</#EFD956> на сайте »
+        <#FDBE00>&lNeiroDev.fun</#FB5B29>'
+scoreboard:
+  enabled: true
+  toggle-command: /sb
+  remember-toggle-choice: false
+  hidden-by-default: false
+  delay-on-join-milliseconds: 0
+  scoreboards:
+    scoreboard:
+      title: '<#FDBE00>&lГРИФ #1</#FB5B29>'
+      lines:
+      - ''
+      - ' {#F86126}ꐁ &fНик: <#F86126>%player%</#F86126>'
+      - ' {#F86823}ꐁ &fРанг: %luckperms_prefix%'
+      - ' {#F96E20}ꐁ &fКлан: %nClans_clan_name_board%'
+      - ' {#F9771C}ꐀ &fУ/С: {#F9771C}%statistic_player_kills%&7/{#F9771C}%statistic_deaths%'
+      - ''
+      - ' {#F87C1A}ꐁ &fБаланс: {#F87C1A}%vault_eco_balance_commas% &fꐂ'
+      - ' {#F88217}ꐁ &fРилликов: {#F88217}%playerpoints_points_formatted% &fꐃ'
+      - ' {#F98B15}ꐀ &fРомашки: {#F98B15}%mobcoinsplus_playerbalance% &fꐄ'
+      - ''
+      - ' {#F99212}ꐀ &fПинг: {#F99212}%ping% &fꐅ'
+      - ''
+      - '    <#FDBE00>&lNeiroDev.fun</#FB5B29>'
+      - ''
+layout:
+  enabled: false
+  direction: COLUMNS
+  default-skin: mineskin:383747683
+  enable-remaining-players-text: true
+  remaining-players-text: '... and %s more'
+  empty-slot-ping-value: 1000
+  layouts:
+    default:
+      fixed-slots:
+      - '1|&3Website&f:'
+      - 2|&bmyserver.net
+      - '3|&8&m                       '
+      - '4|&3Name&f:'
+      - 5|&b%player%
+      - '7|&3Rank&f:'
+      - '8|Rank: %group%'
+      - '10|&3World&f:'
+      - 11|&b%world%
+      - '13|&3Time&f:'
+      - 14|&b%time%
+      - '21|&3Teamspeak&f:'
+      - 22|&bts.myserver.net
+      - '23|&8&m                       '
+      - '41|&3Store&f:'
+      - 42|&bshop.myserver.net
+      - '43|&8&m                       '
+      groups:
+        staff:
+          slots:
+          - 24-40
+          display-condition: permission:tab.staff
+        players:
+          slots:
+          - 44-80
+ping-spoof:
+  enabled: false
+  value: 0
+placeholders:
+  date-format: dd.MM.yyyy
+  time-format: '[HH:mm:ss / h:mm a]'
+  time-offset: 0
+  register-tab-expansion: false
+  locale: en-US
+placeholder-output-replacements:
+  '%essentials_vanished%':
+    'yes': '&7| Vanished'
+    'no': ''
+conditions:
+  nick:
+    conditions:
+    - '%player%=%essentials_nickname%'
+    true: '%player%'
+    false: ~%essentials_nickname%
+placeholder-refresh-intervals:
+  default-refresh-interval: 2500
+  '%server_uptime%': 1000
+  '%server_tps_1_colored%': 1000
+  '%server_unique_joins%': 5000
+  '%player_health%': 200
+  '%player_ping%': 1000
+  '%vault_prefix%': 1000
+  '%rel_factionsuuid_relation_color%': 1000
+assign-groups-by-permissions: false
+primary-group-finding-list:
+- Owner
+- Admin
+- Mod
+- Helper
+- default
+permission-refresh-interval: 1000
+debug: false
+mysql:
+  enabled: false
+  host: 127.0.0.1
+  port: 3306
+  database: tab
+  username: user
+  password: password
+  useSSL: true
+proxy-support:
+  enabled: true
+  type: PLUGIN
+  plugin:
+    name: RedisBungee
+  redis:
+    url: redis://:password@localhost:6379/0
+  rabbitmq:
+    exchange: plugin
+    url: amqp://guest:guest@localhost:5672/%2F
+  channel-name-suffix: TAB
+per-world-playerlist:
+  enabled: false
+  allow-bypass-permission: false
+  ignore-effect-in-worlds:
+  - ignoredworld
+  - build
+  shared-playerlist-world-groups:
+    lobby:
+    - lobby1
+    - lobby2
+    minigames:
+    - paintball
+    - bedwars
+compensate-for-packetevents-bug: false
+global-playerlist:
+  enabled: false
+  display-others-as-spectators: false
+  display-vanished-players-as-spectators: true
+  isolate-unlisted-servers: false
+  update-latency: false
+  spy-servers:
+  - spyserver1
+  - spyserver2
+  server-groups:
+    lobbies:
+    - lobby1
+    - lobby2
+    group2:
+    - server1
+    - server2
+use-bukkit-permissions-manager: false
+use-online-uuid-in-tablist: true
+config-version: 6
+components:
+  minimessage-support: true
+  disable-shadow-for-heads: true

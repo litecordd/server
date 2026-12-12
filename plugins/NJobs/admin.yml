@@ -1,0 +1,20 @@
+menu:
+  buyer:
+    title: "§fꈁꀀꈂꍄꈂꀁ§0ꈃꄠ"
+    items:
+      info:
+        slot:
+          - 3
+        item: "CLOCK"
+        modelData: 10001
+        title: "&r"
+      craftItem:
+        slot:
+          - 5
+        item: "CRAFTING_TABLE"
+        title: "&r"
+        lore:
+          - "  &6Уникальные крафты  "
+          - "&r"
+          - "  &7Открываются по достижению уровня: &5Легенда  "
+          - "&r"

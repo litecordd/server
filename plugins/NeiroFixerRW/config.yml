@@ -1,0 +1,229 @@
+############################################################# NeiroFixerRW ###########################################################
+# NeiroFixerRW - All-in-one fixer plugin
+# Author: YThome123
+# Все конфиги объединены в один файл для удобства
+############################################################# NeiroFixerRW ###########################################################
+
+############################################################# NeiroAntiLag ###########################################################
+# Лимиты блоков на чанк + запрет снарядов на спавне
+anti-lag:
+  enabled: true
+  actionbar-message: "&cВы достигли лимита блоков в этом чанке!"
+  redstone-ore-limit: 48
+  redstone-torch-limit: 5
+  redstone-wire-limit: 48
+  redstone-lamp-limit: 7
+  redstone-block-limit: 7
+  repeater-limit: 8
+  dispenser-limit: 32
+  dropper-limit: 10
+  hopper-limit: 36
+  piston-limit: 16
+  sticky-piston-limit: 3
+  command-block-limit: 0
+  chain-command-block-limit: 4
+  repeating-command-block-limit: 3
+  shulker-box-limit: 6
+  # Запрет метания стрел на спавне (перки, зелья, эндер-жемчуг - разрешены)
+  block-projectiles-on-spawn: false
+  spawn-world: "spawn"
+  projectile-blocked-message: "&6NeiroFixer &7» &cВы не можете использовать это на спавне"
+############################################################# NeiroAntiLag ###########################################################
+
+############################################################# NeiroAntiRedstoneClock ###########################################################
+# Анти-редстоун-часы: молния бьет в механизмы при частом спаме рычагами/кнопками
+anti-redstone-clock:
+  enabled: true
+  # Максимум кликов за период до удара молнии
+  max-clicks: 8
+  # Период проверки в секундах
+  period-seconds: 3
+  # Задержка между ударами молнии для одного места (секунды)
+  strike-cooldown-seconds: 10
+  # Радиус разрушения вокруг механизма (блоки)
+  break-radius: 2
+  # Интервал очистки кэша в секундах
+  cleanup-interval-seconds: 30
+  # Сообщение при ударе молнии (пусто = отключить)
+  strike-message: "&c⚡ Молния уничтожила перегруженный редстоун-механизм!"
+  # Логировать удары молнии в консоль
+  log-strikes: true
+############################################################# NeiroAntiRedstoneClock ###########################################################
+
+############################################################# NeiroExploitFixes ###########################################################
+# Защита от эксплойта tab-complete с длинным буфером
+exploit-fixes:
+  enabled: true
+  log-reports: true
+  max-tab-buffer-length: 256
+############################################################# NeiroExploitFixes ###########################################################
+
+############################################################# NeiroIOFixer ###########################################################
+# FAWE + рецепты + трезубец (оригинальный IOFixer)
+io-fixer:
+  enabled: true
+  fawe:
+    enabled: true
+    commands:
+      - "/wand"
+      - "//wand"
+      - "//toggleeditwand"
+    message: "&8(&4&lFAWE&8) &7Команда заблокирована, так как инвентарь игрока заполнен"
+  sim-dupe-recipe-fix:
+    enabled: true
+############################################################# NeiroIOFixer ###########################################################
+
+############################################################# NeiroConsoleSpamFix ###########################################################
+# Фильтр спама в консоли
+console-spam-fix:
+  enabled: true
+  # Регистр учитывать при фильтрации (true = без учета)
+  ignore-case: true
+  # Использовать regex-правила вместо contains
+  use-regex: false
+  messages-to-hide-filter:
+    - 'First example message'
+    - 'Second example message'
+  chat-messages:
+    no-permission: '&4[System] &cУ вас нет прав!'
+    cmd-help: '&4[System] &cДоступные команды:&6 /neirocsf reload, /neirocsf stats'
+    cmd-reload: '&2[System] &aКонфиг перезагружен!'
+    cmd-stats: '&6[CSF] &f%stats%'
+############################################################# NeiroConsoleSpamFix ###########################################################
+
+############################################################# NeiroTridentFix ###########################################################
+# Лучший фикс дюпа трезубцем (объединяет TridentDupeFixer + TridentFix + LTridentFix)
+# Блокирует инвентарь, команды и аукцион пока трезубец натянут
+trident-fix:
+  enabled: true
+  # Блокировать команды при натянутом трезубце
+  block-commands: true
+  # Блокировать клики в инвентаре при натянутом трезубце
+  block-inventory-click: true
+  # Блокировать аукцион при натянутом трезубце
+  block-auction: true
+  # Команда аукциона
+  ah-command: "/ah sell"
+  debug: false
+############################################################# NeiroTridentFix ###########################################################
+
+############################################################# NeiroBedDupeFix ###########################################################
+# Фикс дюпа через кровати
+bed-dupe-fix:
+  enabled: true
+  # Проверять WG регионы при постановке кровати
+  check-regions: true
+  # Защищённые регионы (нельзя ставить кровати)
+  protected-regions:
+    - "spawn"
+    - "shop"
+    - "pvp"
+    - "admin"
+  # Радиус проверки (10x10x10)
+  check-radius: 10
+  # Блоки грядок (farmland), рядом с которыми нельзя ставить кровати
+  farmland-blocks:
+    - "FARMLAND"
+  # Блоки культур, на грядках с которыми нельзя ставить кровати
+  crop-blocks:
+    - "WHEAT"
+    - "CARROTS"
+    - "POTATOES"
+    - "BEETROOTS"
+    - "MELON_STEM"
+    - "PUMPKIN_STEM"
+    - "NETHER_WART"
+    - "SUGAR_CANE"
+    - "BAMBOO"
+    - "COCOA"
+    - "SWEET_BERRY_BUSH"
+  messages:
+    bed-blocked: "&cПоставить кровать здесь нельзя! Рядом ферма!"
+    bed-blocked-farmland: "&cНельзя ставить кровать рядом с грядками в радиусе 10 блоков!"
+    bed-blocked-region: "&cПоставить кровать запрещено! Вы находитесь в регионе!"
+    anti-dupe-enabled: "&aЗащита от дюпа включена!"
+    anti-dupe-disabled: "&cЗащита от дюпа выключена!"
+    no-permission: "&cУ вас нет прав на эту команду!"
+    command-usage: "&eИспользование: /wantidupe <on|off>"
+############################################################# NeiroBedDupeFix ###########################################################
+
+############################################################# NeiroRegions ###########################################################
+# Защита регионов WorldGuard
+regions:
+  enabled: true
+  # Ограничение длины названия региона
+  max-region-length: 16
+  error-message: "§6Приваты §7» §сНазвание региона не может превышать %max% символов!"
+  # Разрешить поршни в регионах (отмена запрета WG)
+  pistons: true
+  minecart: true
+  excluded-worlds:
+    - world_spawn
+  # Вертикальное расширение при привате
+  claim-vertexpand: true
+  # Лимиты блоков для привата
+  claim-blocklimits:
+    enabled: true
+    limits:
+      admin: 1000000
+      mladmin: 1000000
+      downer: 10000000
+      dadmin: 10000000
+      glmoder: 1000000
+      stmoder: 1000000
+      dmoder: 1000000
+      youtube: 1000000
+      moder: 1000000
+      sthelper: 1000000
+      helper: 1000000
+      media: 1000000
+      cobra: 1000000
+      dhelper: 1000000
+      hydra: 1000000
+      rabbit: 1000000
+      dracula: 1000000
+      bunny: 1000000
+      tiger: 1000000
+      bull: 1000000
+      dragon: 1000000
+      imperator: 1000000
+      magister: 1000000
+      overlord: 1000000
+      avenger: 1000000
+      titan: 1000000
+      hero: 1000000
+      default: 1000000
+  # Защита от течи жидкостей
+  regionprotect:
+    flow:
+      lava: false
+      water: false
+      other: false
+    fire:
+      spread:
+        toregion: false
+        inregion: false
+      burn: false
+    explosion:
+      block: false
+      entity: false
+  # Авто-флаги при привате региона
+  autoflags:
+    enabled: false
+    flags: {}
+  # Ограничение команд в чужих регионах
+  restrictcommands:
+    enabled: false
+    commands: []
+  # Расширенная палочка WorldEdit
+  extendedwewand: false
+  # Режим PvP флага (allow/deny/default)
+  misc:
+    pvpmode: "default"
+############################################################# NeiroRegions ###########################################################
+
+############################################################# NeiroRecipeGuiDisabler ###########################################################
+# Блокировка отправки клиенту списка рецептов (требуется ProtocolLib)
+recipe-gui-disabler:
+  enabled: true
+############################################################# NeiroRecipeGuiDisabler ###########################################################

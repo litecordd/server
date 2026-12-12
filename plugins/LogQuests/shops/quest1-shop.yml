@@ -1,0 +1,146 @@
+menu:
+  title: "&fꈁꀃ"
+  size: 54
+
+items:
+  abyss_potion:
+    slot: 20
+    material: POTION
+    name: "&c&lЗелье Бездны"
+    lore:
+      - "&9Сила III (00:45)"
+      - "&9Скорость III (00:45)"
+      - "&9Огнестойкость III (08:00)"
+      - "&9Отравление (00:45)"
+      - ""
+      - "&7Цена: &6{price}"
+      - "&7Продано: &6{purchased}/{limit}"
+      - ""
+      - "&6Нажмите, чтобы купить предмет"
+    price: 119000
+    limit: 10
+    command: "ib give {player} saved:abyss_potion 1"
+
+  healer_potion:
+    slot: 21
+    material: POTION
+    name: "&d&lЗелье Целителя"
+    lore:
+      - "&9Прибавка здоровья III (00:30)"
+      - "&9Скорость (01:20)"
+      - "&9Регенерация III (00:15)"
+      - "&9Усталость IV (00:15)"
+      - ""
+      - "&7Цена: &6{price}"
+      - "&7Продано: &6{purchased}/{limit}"
+      - ""
+      - "&6Нажмите, чтобы купить предмет"
+    price: 69000
+    limit: 10
+    command: "ib give {player} saved:healer_potion 1"
+
+  random_potion:
+    slot: 22
+    material: POTION
+    name: "&b&lРандомное зелье"
+    lore:
+      - "&9Неизготавливаемое зелье"
+      - "&9&kРандомное зелье"
+      - "&9Дает 3 случайных эффекта"
+      - ""
+      - "&7Цена: &6{price}"
+      - "&7Продано: &6{purchased}/{limit}"
+      - ""
+      - "&6Нажмите, чтобы купить предмет"
+    price: 79000
+    limit: 10
+    command: "ib give {player} saved:random_potion 1"
+
+  levitation_arrow:
+    slot: 23
+    material: TIPPED_ARROW
+    name: "&6Гравитационная стрела"
+    lore:
+      - "&7Количество: &f8 шт."
+      - "&9Левитация II (00:12)"
+      - ""
+      - "&7Цена: &6{price}"
+      - "&7Продано: &6{purchased}/{limit}"
+      - ""
+      - "&6Нажмите, чтобы купить предмет"
+    price: 99000
+    limit: 10
+    command: "ib give {player} saved:levitation_arrow 8"
+
+  arrow_frostbite:
+    slot: 24
+    material: TIPPED_ARROW
+    name: "&bСтрела обморожения"
+    lore:
+      - "&7Количество: &f8 шт."
+      - "&9Слепота (0:04)"
+      - "&9Стан (0:04)"
+      - ""
+      - "&7Цена: &6{price}"
+      - "&7Продано: &6{purchased}/{limit}"
+      - ""
+      - "&6Нажмите, чтобы купить предмет"
+    price: 109000
+    limit: 10
+    command: "ib give {player} saved:arrow_frostbite 8"
+
+  arrow_storm:
+    slot: 30
+    material: TIPPED_ARROW
+    name: "&b&lСтрела Бури"
+    lore:
+      - "&7Количество: &f8 шт."
+      - "&4Тошнота, Регенирация"
+      - "&4Слепота, Утомление"
+      - ""
+      - "&7Цена: &6{price}"
+      - "&7Продано: &6{purchased}/{limit}"
+      - ""
+      - "&6Нажмите, чтобы купить предмет"
+    price: 99000
+    limit: 10
+    command: "ib give {player} saved:arrow_storm 8"
+
+  clear_arrow:
+    slot: 31
+    material: TIPPED_ARROW
+    name: "&f&lКлирик"
+    lore:
+      - "&7Количество: &f2 шт."
+      - "&9Очищает все эффекты c врага"
+      - ""
+      - "&7Цена: &6{price}"
+      - "&7Продано: &6{purchased}/{limit}"
+      - ""
+      - "&6Нажмите, чтобы купить предмет"
+    price: 219000
+    limit: 5
+    command: "ib give {player} saved:clear_arrow 2"
+
+  fault_potion:
+    slot: 32
+    material: POTION
+    name: "&5&lЗелье Разлома"
+    lore:
+      - "&9Огнестойкость (10:00)"
+      - "&9Невидимость (04:00)"
+      - "&9Голод IV (00:30)"
+      - "&9Сила, Скорость"
+      - ""
+      - "&7Цена: &6{price}"
+      - "&7Продано: &6{purchased}/{limit}"
+      - ""
+      - "&6Нажмите, чтобы купить предмет"
+    price: 69000
+    limit: 10
+    command: "ib give {player} saved:fault_potion 1"
+
+messages:
+  success_purchase: "&6Квесты &7» &fУспешная покупка!"
+  not_enough_money: "&6Квесты &7» &cУ вас недостаточно монет!"
+  limit_reached: "&6Квесты &7» &cВы достигли лимита покупок этого предмета!"

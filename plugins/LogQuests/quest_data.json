@@ -1,0 +1,2311 @@
+{
+  "version": 4,
+  "generated": true,
+  "seed": 1783509409656,
+  "questsByLevel": {
+    "1": [
+      {
+        "id": 101,
+        "type": "BREAK_BLOCK",
+        "material": "REDSTONE_BLOCK",
+        "needed": 30,
+        "level": 1
+      },
+      {
+        "id": 102,
+        "type": "BREAK_BLOCK",
+        "material": "LAPIS_BLOCK",
+        "needed": 33,
+        "level": 1
+      },
+      {
+        "id": 103,
+        "type": "PASS_ITEM",
+        "material": "NETHER_QUARTZ_ORE",
+        "needed": 14,
+        "level": 1
+      },
+      {
+        "id": 104,
+        "type": "BREAK_BLOCK",
+        "material": "LAPIS_BLOCK",
+        "needed": 43,
+        "level": 1
+      },
+      {
+        "id": 105,
+        "type": "PASS_ITEM",
+        "material": "GOLDEN_AXE",
+        "needed": 21,
+        "level": 1
+      },
+      {
+        "id": 106,
+        "type": "PASS_ITEM",
+        "material": "DIORITE",
+        "needed": 25,
+        "level": 1
+      },
+      {
+        "id": 107,
+        "type": "BREAK_BLOCK",
+        "material": "GOLD_BLOCK",
+        "needed": 57,
+        "level": 1
+      },
+      {
+        "id": 108,
+        "type": "BREAK_BLOCK",
+        "material": "GOLD_ORE",
+        "needed": 60,
+        "level": 1
+      },
+      {
+        "id": 109,
+        "type": "PASS_ITEM",
+        "material": "FISHING_ROD",
+        "needed": 37,
+        "level": 1
+      },
+      {
+        "id": 110,
+        "type": "KILL_MOB",
+        "material": "ROTTEN_FLESH",
+        "entityType": "DROWNED",
+        "needed": 8,
+        "level": 1
+      },
+      {
+        "id": 111,
+        "type": "PASS_ITEM",
+        "material": "PUFFERFISH",
+        "needed": 44,
+        "level": 1
+      },
+      {
+        "id": 112,
+        "type": "BREW_POTION",
+        "material": "BREWING_STAND",
+        "potionType": "SPEED",
+        "needed": 3,
+        "level": 1
+      },
+      {
+        "id": 113,
+        "type": "PASS_ITEM",
+        "material": "KELP",
+        "needed": 53,
+        "level": 1
+      },
+      {
+        "id": 114,
+        "type": "KILL_MOB",
+        "material": "TROPICAL_FISH_SPAWN_EGG",
+        "entityType": "TROPICAL_FISH",
+        "needed": 8,
+        "level": 1
+      },
+      {
+        "id": 115,
+        "type": "KILL_MOB_FROM_DISTANCE",
+        "material": "BOW",
+        "entityType": "SQUID",
+        "needed": 6,
+        "level": 1
+      },
+      {
+        "id": 116,
+        "type": "PASS_ITEM",
+        "material": "SALMON",
+        "needed": 64,
+        "level": 1
+      },
+      {
+        "id": 117,
+        "type": "PASS_ITEM",
+        "material": "WOODEN_SWORD",
+        "needed": 68,
+        "level": 1
+      },
+      {
+        "id": 118,
+        "type": "PASS_ITEM",
+        "material": "GOLDEN_HELMET",
+        "needed": 75,
+        "level": 1
+      },
+      {
+        "id": 119,
+        "type": "KILL_PLAYER_WITH_ITEM",
+        "material": "DIAMOND_SWORD",
+        "needed": 35,
+        "level": 1
+      },
+      {
+        "id": 120,
+        "type": "KILL_MOB",
+        "material": "ENDER_PEARL",
+        "entityType": "ENDERMAN",
+        "needed": 10,
+        "level": 1
+      },
+      {
+        "id": 121,
+        "type": "KILL_MOB",
+        "material": "GUNPOWDER",
+        "entityType": "CREEPER",
+        "needed": 10,
+        "level": 1
+      },
+      {
+        "id": 122,
+        "type": "KILL_PLAYER_WITH_ITEM",
+        "material": "NETHERITE_AXE",
+        "needed": 37,
+        "level": 1
+      },
+      {
+        "id": 123,
+        "type": "KILL_PLAYER_WITH_ITEM",
+        "material": "NETHERITE_SHOVEL",
+        "needed": 38,
+        "level": 1
+      },
+      {
+        "id": 124,
+        "type": "BREW_POTION",
+        "material": "BREWING_STAND",
+        "potionType": "STRENGTH",
+        "needed": 5,
+        "level": 1
+      },
+      {
+        "id": 125,
+        "type": "BREAK_BLOCK",
+        "material": "CAKE",
+        "needed": 167,
+        "level": 1
+      },
+      {
+        "id": 126,
+        "type": "BREAK_BLOCK",
+        "material": "BARREL",
+        "needed": 170,
+        "level": 1
+      },
+      {
+        "id": 127,
+        "type": "BREAK_BLOCK",
+        "material": "OAK_LEAVES",
+        "needed": 179,
+        "level": 1
+      },
+      {
+        "id": 128,
+        "type": "BREAK_BLOCK",
+        "material": "SUGAR_CANE",
+        "needed": 187,
+        "level": 1
+      },
+      {
+        "id": 129,
+        "type": "PASS_ITEM",
+        "material": "ACACIA_PLANKS",
+        "needed": 122,
+        "level": 1
+      },
+      {
+        "id": 130,
+        "type": "ENCHANT_ITEM",
+        "material": "IRON_LEGGINGS",
+        "enchantmentKey": "projectile_protection",
+        "needed": 9,
+        "level": 1
+      },
+      {
+        "id": 131,
+        "type": "PASS_ITEM",
+        "material": "APPLE",
+        "needed": 137,
+        "level": 1
+      },
+      {
+        "id": 132,
+        "type": "PLACE_BLOCK",
+        "material": "DARK_OAK_LOG",
+        "needed": 94,
+        "level": 1
+      },
+      {
+        "id": 133,
+        "type": "PLACE_BLOCK",
+        "material": "POLISHED_GRANITE",
+        "needed": 99,
+        "level": 1
+      },
+      {
+        "id": 134,
+        "type": "CRAFT_ITEM",
+        "material": "SPRUCE_PLANKS",
+        "needed": 100,
+        "level": 1
+      },
+      {
+        "id": 135,
+        "type": "PASS_ITEM",
+        "material": "SANDSTONE",
+        "needed": 151,
+        "level": 1
+      },
+      {
+        "id": 136,
+        "type": "BREW_POTION",
+        "material": "BREWING_STAND",
+        "potionType": "SLOWNESS",
+        "needed": 7,
+        "level": 1
+      },
+      {
+        "id": 137,
+        "type": "PLACE_BLOCK",
+        "material": "BLUE_WOOL",
+        "needed": 108,
+        "level": 1
+      },
+      {
+        "id": 138,
+        "type": "KILL_PLAYER",
+        "material": "PLAYER_HEAD",
+        "needed": 48,
+        "level": 1
+      },
+      {
+        "id": 139,
+        "type": "CRAFT_ITEM",
+        "material": "BLACK_WOOL",
+        "needed": 115,
+        "level": 1
+      },
+      {
+        "id": 140,
+        "type": "PASS_ITEM",
+        "material": "SPRUCE_PLANKS",
+        "needed": 180,
+        "level": 1
+      }
+    ],
+    "2": [
+      {
+        "id": 201,
+        "type": "KILL_MOB",
+        "material": "PUFFERFISH_SPAWN_EGG",
+        "entityType": "PUFFERFISH",
+        "needed": 8,
+        "level": 2
+      },
+      {
+        "id": 202,
+        "type": "PASS_ITEM",
+        "material": "PUFFERFISH",
+        "needed": 20,
+        "level": 2
+      },
+      {
+        "id": 203,
+        "type": "KILL_MOB",
+        "material": "SALMON_SPAWN_EGG",
+        "entityType": "SALMON",
+        "needed": 9,
+        "level": 2
+      },
+      {
+        "id": 204,
+        "type": "PASS_ITEM",
+        "material": "PRISMARINE",
+        "needed": 30,
+        "level": 2
+      },
+      {
+        "id": 205,
+        "type": "KILL_MOB",
+        "material": "ROTTEN_FLESH",
+        "entityType": "DROWNED",
+        "needed": 9,
+        "level": 2
+      },
+      {
+        "id": 206,
+        "type": "KILL_MOB",
+        "material": "TROPICAL_FISH_SPAWN_EGG",
+        "entityType": "TROPICAL_FISH",
+        "needed": 9,
+        "level": 2
+      },
+      {
+        "id": 207,
+        "type": "PASS_ITEM",
+        "material": "SEA_PICKLE",
+        "needed": 44,
+        "level": 2
+      },
+      {
+        "id": 208,
+        "type": "PASS_ITEM",
+        "material": "FISHING_ROD",
+        "needed": 51,
+        "level": 2
+      },
+      {
+        "id": 209,
+        "type": "KILL_MOB",
+        "material": "BLAZE_ROD",
+        "entityType": "BLAZE",
+        "needed": 10,
+        "level": 2
+      },
+      {
+        "id": 210,
+        "type": "PASS_ITEM",
+        "material": "WOODEN_SWORD",
+        "needed": 59,
+        "level": 2
+      },
+      {
+        "id": 211,
+        "type": "KILL_MOB",
+        "material": "ROTTEN_FLESH",
+        "entityType": "ZOMBIE",
+        "needed": 11,
+        "level": 2
+      },
+      {
+        "id": 212,
+        "type": "BREW_POTION",
+        "material": "BREWING_STAND",
+        "potionType": "FIRE_RESISTANCE",
+        "needed": 5,
+        "level": 2
+      },
+      {
+        "id": 213,
+        "type": "PASS_ITEM",
+        "material": "SPECTRAL_ARROW",
+        "needed": 77,
+        "level": 2
+      },
+      {
+        "id": 214,
+        "type": "KILL_PLAYER_WITH_ITEM",
+        "material": "NETHERITE_AXE",
+        "needed": 49,
+        "level": 2
+      },
+      {
+        "id": 215,
+        "type": "ENCHANT_ITEM",
+        "material": "GOLDEN_HELMET",
+        "enchantmentKey": "projectile_protection",
+        "needed": 12,
+        "level": 2
+      },
+      {
+        "id": 216,
+        "type": "KILL_PLAYER_WITH_ITEM",
+        "material": "DIAMOND_HOE",
+        "needed": 50,
+        "level": 2
+      },
+      {
+        "id": 217,
+        "type": "PASS_ITEM",
+        "material": "ACACIA_LOG",
+        "needed": 104,
+        "level": 2
+      },
+      {
+        "id": 218,
+        "type": "KILL_PLAYER",
+        "material": "PLAYER_HEAD",
+        "needed": 39,
+        "level": 2
+      },
+      {
+        "id": 219,
+        "type": "PLACE_BLOCK",
+        "material": "CAMPFIRE",
+        "needed": 91,
+        "level": 2
+      },
+      {
+        "id": 220,
+        "type": "PLACE_BLOCK",
+        "material": "CAKE",
+        "needed": 98,
+        "level": 2
+      },
+      {
+        "id": 221,
+        "type": "BREAK_BLOCK",
+        "material": "BARREL",
+        "needed": 229,
+        "level": 2
+      },
+      {
+        "id": 222,
+        "type": "PLACE_BLOCK",
+        "material": "OAK_PLANKS",
+        "needed": 112,
+        "level": 2
+      },
+      {
+        "id": 223,
+        "type": "BREAK_BLOCK",
+        "material": "CACTUS",
+        "needed": 245,
+        "level": 2
+      },
+      {
+        "id": 224,
+        "type": "KILL_MOB_WITH_EFFECT",
+        "material": "LEATHER",
+        "entityType": "COW",
+        "potionEffectTypeName": "INCREASE_DAMAGE",
+        "needed": 12,
+        "level": 2
+      },
+      {
+        "id": 225,
+        "type": "PLACE_BLOCK",
+        "material": "CRAFTING_TABLE",
+        "needed": 119,
+        "level": 2
+      },
+      {
+        "id": 226,
+        "type": "PLACE_BLOCK",
+        "material": "WHITE_CONCRETE",
+        "needed": 127,
+        "level": 2
+      },
+      {
+        "id": 227,
+        "type": "PASS_ITEM",
+        "material": "POLISHED_ANDESITE",
+        "needed": 163,
+        "level": 2
+      },
+      {
+        "id": 228,
+        "type": "CRAFT_ITEM",
+        "material": "SPRUCE_PLANKS",
+        "needed": 135,
+        "level": 2
+      },
+      {
+        "id": 229,
+        "type": "CRAFT_ITEM",
+        "material": "GLASS_PANE",
+        "needed": 133,
+        "level": 2
+      },
+      {
+        "id": 230,
+        "type": "VILLAGER_TRADE",
+        "material": "EMERALD",
+        "entityType": "VILLAGER",
+        "needed": 23,
+        "level": 2
+      },
+      {
+        "id": 231,
+        "type": "PASS_ITEM",
+        "material": "LAPIS_BLOCK",
+        "needed": 200,
+        "level": 2
+      },
+      {
+        "id": 232,
+        "type": "CRAFT_ITEM",
+        "material": "LADDER",
+        "needed": 150,
+        "level": 2
+      },
+      {
+        "id": 233,
+        "type": "BREAK_BLOCK",
+        "material": "COAL_ORE",
+        "needed": 357,
+        "level": 2
+      },
+      {
+        "id": 234,
+        "type": "PASS_ITEM",
+        "material": "REDSTONE_BLOCK",
+        "needed": 215,
+        "level": 2
+      },
+      {
+        "id": 235,
+        "type": "BREAK_BLOCK",
+        "material": "DIORITE",
+        "needed": 372,
+        "level": 2
+      },
+      {
+        "id": 236,
+        "type": "SHEAR_SHEEP",
+        "material": "SHEARS",
+        "entityType": "SHEEP",
+        "needed": 25,
+        "level": 2
+      },
+      {
+        "id": 237,
+        "type": "BREAK_BLOCK",
+        "material": "GOLD_BLOCK",
+        "needed": 397,
+        "level": 2
+      },
+      {
+        "id": 238,
+        "type": "KILL_PLAYER",
+        "material": "PLAYER_HEAD",
+        "needed": 91,
+        "level": 2
+      },
+      {
+        "id": 239,
+        "type": "PASS_ITEM",
+        "material": "STONE_AXE",
+        "needed": 260,
+        "level": 2
+      },
+      {
+        "id": 240,
+        "type": "BREAK_BLOCK",
+        "material": "POLISHED_ANDESITE",
+        "needed": 405,
+        "level": 2
+      }
+    ],
+    "3": [
+      {
+        "id": 301,
+        "type": "KILL_MOB",
+        "material": "BLAZE_ROD",
+        "entityType": "BLAZE",
+        "needed": 10,
+        "level": 3
+      },
+      {
+        "id": 302,
+        "type": "KILL_MOB",
+        "material": "ROTTEN_FLESH",
+        "entityType": "ZOMBIE",
+        "needed": 10,
+        "level": 3
+      },
+      {
+        "id": 303,
+        "type": "KILL_MOB",
+        "material": "GUNPOWDER",
+        "entityType": "CREEPER",
+        "needed": 10,
+        "level": 3
+      },
+      {
+        "id": 304,
+        "type": "PASS_ITEM",
+        "material": "ROTTEN_FLESH",
+        "needed": 41,
+        "level": 3
+      },
+      {
+        "id": 305,
+        "type": "PASS_ITEM",
+        "material": "DIAMOND_SWORD",
+        "needed": 48,
+        "level": 3
+      },
+      {
+        "id": 306,
+        "type": "PASS_ITEM",
+        "material": "IRON_SWORD",
+        "needed": 55,
+        "level": 3
+      },
+      {
+        "id": 307,
+        "type": "PASS_ITEM",
+        "material": "BLAZE_ROD",
+        "needed": 59,
+        "level": 3
+      },
+      {
+        "id": 308,
+        "type": "KILL_MOB",
+        "material": "ENDER_PEARL",
+        "entityType": "ENDERMAN",
+        "needed": 12,
+        "level": 3
+      },
+      {
+        "id": 309,
+        "type": "PASS_ITEM",
+        "material": "SWEET_BERRIES",
+        "needed": 72,
+        "level": 3
+      },
+      {
+        "id": 310,
+        "type": "PASS_ITEM",
+        "material": "BIRCH_LEAVES",
+        "needed": 85,
+        "level": 3
+      },
+      {
+        "id": 311,
+        "type": "KILL_PLAYER",
+        "material": "PLAYER_HEAD",
+        "needed": 34,
+        "level": 3
+      },
+      {
+        "id": 312,
+        "type": "KILL_MOB_FROM_DISTANCE",
+        "material": "BOW",
+        "entityType": "WOLF",
+        "needed": 11,
+        "level": 3
+      },
+      {
+        "id": 313,
+        "type": "BREAK_BLOCK",
+        "material": "BIRCH_LOG",
+        "needed": 226,
+        "level": 3
+      },
+      {
+        "id": 314,
+        "type": "BREAK_BLOCK",
+        "material": "COMPOSTER",
+        "needed": 226,
+        "level": 3
+      },
+      {
+        "id": 315,
+        "type": "BREW_POTION",
+        "material": "BREWING_STAND",
+        "potionType": "INVISIBILITY",
+        "needed": 8,
+        "level": 3
+      },
+      {
+        "id": 316,
+        "type": "PLACE_BLOCK",
+        "material": "OAK_FENCE_GATE",
+        "needed": 124,
+        "level": 3
+      },
+      {
+        "id": 317,
+        "type": "PLACE_BLOCK",
+        "material": "STICKY_PISTON",
+        "needed": 131,
+        "level": 3
+      },
+      {
+        "id": 318,
+        "type": "CRAFT_ITEM",
+        "material": "CRAFTING_TABLE",
+        "needed": 118,
+        "level": 3
+      },
+      {
+        "id": 319,
+        "type": "CRAFT_ITEM",
+        "material": "STICKY_PISTON",
+        "needed": 121,
+        "level": 3
+      },
+      {
+        "id": 320,
+        "type": "PLACE_BLOCK",
+        "material": "RED_WOOL",
+        "needed": 153,
+        "level": 3
+      },
+      {
+        "id": 321,
+        "type": "PLACE_BLOCK",
+        "material": "BIRCH_STAIRS",
+        "needed": 152,
+        "level": 3
+      },
+      {
+        "id": 322,
+        "type": "PLACE_BLOCK",
+        "material": "GOLD_BLOCK",
+        "needed": 33,
+        "level": 3
+      },
+      {
+        "id": 323,
+        "type": "CRAFT_ITEM",
+        "material": "GREEN_WOOL",
+        "needed": 154,
+        "level": 3
+      },
+      {
+        "id": 324,
+        "type": "KILL_PLAYER",
+        "material": "PLAYER_HEAD",
+        "needed": 82,
+        "level": 3
+      },
+      {
+        "id": 325,
+        "type": "BREAK_BLOCK",
+        "material": "IRON_ORE",
+        "needed": 403,
+        "level": 3
+      },
+      {
+        "id": 326,
+        "type": "BREAK_BLOCK",
+        "material": "REDSTONE_BLOCK",
+        "needed": 406,
+        "level": 3
+      },
+      {
+        "id": 327,
+        "type": "BREAK_BLOCK",
+        "material": "COAL_ORE",
+        "needed": 422,
+        "level": 3
+      },
+      {
+        "id": 328,
+        "type": "PASS_ITEM",
+        "material": "LAPIS_ORE",
+        "needed": 239,
+        "level": 3
+      },
+      {
+        "id": 329,
+        "type": "BREAK_BLOCK",
+        "material": "DIAMOND_BLOCK",
+        "needed": 483,
+        "level": 3
+      },
+      {
+        "id": 330,
+        "type": "SHEAR_SHEEP",
+        "material": "SHEARS",
+        "entityType": "SHEEP",
+        "needed": 33,
+        "level": 3
+      },
+      {
+        "id": 331,
+        "type": "PASS_ITEM",
+        "material": "REDSTONE",
+        "needed": 150,
+        "level": 3
+      },
+      {
+        "id": 332,
+        "type": "PASS_ITEM",
+        "material": "GOLDEN_PICKAXE",
+        "needed": 262,
+        "level": 3
+      },
+      {
+        "id": 333,
+        "type": "KILL_MOB",
+        "material": "PUFFERFISH_SPAWN_EGG",
+        "entityType": "PUFFERFISH",
+        "needed": 23,
+        "level": 3
+      },
+      {
+        "id": 334,
+        "type": "KILL_MOB",
+        "material": "SALMON_SPAWN_EGG",
+        "entityType": "SALMON",
+        "needed": 23,
+        "level": 3
+      },
+      {
+        "id": 335,
+        "type": "PASS_ITEM",
+        "material": "TRIDENT",
+        "needed": 293,
+        "level": 3
+      },
+      {
+        "id": 336,
+        "type": "KILL_MOB_FROM_DISTANCE",
+        "material": "BOW",
+        "entityType": "SQUID",
+        "needed": 23,
+        "level": 3
+      },
+      {
+        "id": 337,
+        "type": "KILL_PLAYER",
+        "material": "PLAYER_HEAD",
+        "needed": 140,
+        "level": 3
+      },
+      {
+        "id": 338,
+        "type": "PASS_ITEM",
+        "material": "TRIDENT",
+        "needed": 331,
+        "level": 3
+      },
+      {
+        "id": 339,
+        "type": "PASS_ITEM",
+        "material": "PRISMARINE",
+        "needed": 334,
+        "level": 3
+      },
+      {
+        "id": 340,
+        "type": "PASS_ITEM",
+        "material": "COD",
+        "needed": 340,
+        "level": 3
+      }
+    ],
+    "4": [
+      {
+        "id": 401,
+        "type": "PASS_ITEM",
+        "material": "KELP",
+        "needed": 24,
+        "level": 4
+      },
+      {
+        "id": 402,
+        "type": "KILL_MOB",
+        "material": "PUFFERFISH_SPAWN_EGG",
+        "entityType": "PUFFERFISH",
+        "needed": 10,
+        "level": 4
+      },
+      {
+        "id": 403,
+        "type": "FISH_ITEM",
+        "material": "SALMON",
+        "needed": 13,
+        "level": 4
+      },
+      {
+        "id": 404,
+        "type": "FISH_ITEM",
+        "material": "PUFFERFISH",
+        "needed": 14,
+        "level": 4
+      },
+      {
+        "id": 405,
+        "type": "CRAFT_ITEM",
+        "material": "FISHING_ROD",
+        "needed": 30,
+        "level": 4
+      },
+      {
+        "id": 406,
+        "type": "FISH_ITEM",
+        "material": "PUFFERFISH",
+        "needed": 15,
+        "level": 4
+      },
+      {
+        "id": 407,
+        "type": "FISH_ITEM",
+        "material": "COD",
+        "needed": 16,
+        "level": 4
+      },
+      {
+        "id": 408,
+        "type": "KILL_MOB",
+        "material": "PUFFERFISH_SPAWN_EGG",
+        "entityType": "PUFFERFISH",
+        "needed": 12,
+        "level": 4
+      },
+      {
+        "id": 409,
+        "type": "CRAFT_ITEM",
+        "material": "FISHING_ROD",
+        "needed": 55,
+        "level": 4
+      },
+      {
+        "id": 410,
+        "type": "FISH_ITEM",
+        "material": "SALMON",
+        "needed": 18,
+        "level": 4
+      },
+      {
+        "id": 411,
+        "type": "CRAFT_ITEM",
+        "material": "FISHING_ROD",
+        "needed": 65,
+        "level": 4
+      },
+      {
+        "id": 412,
+        "type": "KILL_MOB",
+        "material": "ROTTEN_FLESH",
+        "entityType": "DROWNED",
+        "needed": 13,
+        "level": 4
+      },
+      {
+        "id": 413,
+        "type": "PASS_ITEM",
+        "material": "SALMON",
+        "needed": 109,
+        "level": 4
+      },
+      {
+        "id": 414,
+        "type": "CRAFT_ITEM",
+        "material": "FISHING_ROD",
+        "needed": 89,
+        "level": 4
+      },
+      {
+        "id": 415,
+        "type": "KILL_MOB",
+        "material": "ROTTEN_FLESH",
+        "entityType": "DROWNED",
+        "needed": 14,
+        "level": 4
+      },
+      {
+        "id": 416,
+        "type": "CRAFT_ITEM",
+        "material": "FISHING_ROD",
+        "needed": 102,
+        "level": 4
+      },
+      {
+        "id": 417,
+        "type": "KILL_MOB",
+        "material": "COD_SPAWN_EGG",
+        "entityType": "COD",
+        "needed": 15,
+        "level": 4
+      },
+      {
+        "id": 418,
+        "type": "CRAFT_ITEM",
+        "material": "FISHING_ROD",
+        "needed": 117,
+        "level": 4
+      },
+      {
+        "id": 419,
+        "type": "FISH_ITEM",
+        "material": "COD",
+        "needed": 25,
+        "level": 4
+      },
+      {
+        "id": 420,
+        "type": "PASS_ITEM",
+        "material": "PRISMARINE",
+        "needed": 160,
+        "level": 4
+      },
+      {
+        "id": 421,
+        "type": "FISH_ITEM",
+        "material": "COD",
+        "needed": 26,
+        "level": 4
+      },
+      {
+        "id": 422,
+        "type": "PASS_ITEM",
+        "material": "TROPICAL_FISH",
+        "needed": 178,
+        "level": 4
+      },
+      {
+        "id": 423,
+        "type": "FISH_ITEM",
+        "material": "PUFFERFISH",
+        "needed": 27,
+        "level": 4
+      },
+      {
+        "id": 424,
+        "type": "PASS_ITEM",
+        "material": "SEAGRASS",
+        "needed": 196,
+        "level": 4
+      },
+      {
+        "id": 425,
+        "type": "KILL_MOB",
+        "material": "TROPICAL_FISH_SPAWN_EGG",
+        "entityType": "TROPICAL_FISH",
+        "needed": 18,
+        "level": 4
+      },
+      {
+        "id": 426,
+        "type": "KILL_MOB",
+        "material": "SALMON_SPAWN_EGG",
+        "entityType": "SALMON",
+        "needed": 18,
+        "level": 4
+      },
+      {
+        "id": 427,
+        "type": "FISH_ITEM",
+        "material": "TROPICAL_FISH",
+        "needed": 32,
+        "level": 4
+      },
+      {
+        "id": 428,
+        "type": "FISH_ITEM",
+        "material": "SALMON",
+        "needed": 32,
+        "level": 4
+      },
+      {
+        "id": 429,
+        "type": "FISH_ITEM",
+        "material": "TROPICAL_FISH",
+        "needed": 32,
+        "level": 4
+      },
+      {
+        "id": 430,
+        "type": "CRAFT_ITEM",
+        "material": "FISHING_ROD",
+        "needed": 195,
+        "level": 4
+      },
+      {
+        "id": 431,
+        "type": "FISH_ITEM",
+        "material": "SALMON",
+        "needed": 35,
+        "level": 4
+      },
+      {
+        "id": 432,
+        "type": "CRAFT_ITEM",
+        "material": "FISHING_ROD",
+        "needed": 214,
+        "level": 4
+      },
+      {
+        "id": 433,
+        "type": "PASS_ITEM",
+        "material": "COD",
+        "needed": 273,
+        "level": 4
+      },
+      {
+        "id": 434,
+        "type": "FISH_ITEM",
+        "material": "PUFFERFISH",
+        "needed": 37,
+        "level": 4
+      },
+      {
+        "id": 435,
+        "type": "PASS_ITEM",
+        "material": "INK_SAC",
+        "needed": 285,
+        "level": 4
+      },
+      {
+        "id": 436,
+        "type": "PASS_ITEM",
+        "material": "COD",
+        "needed": 297,
+        "level": 4
+      },
+      {
+        "id": 437,
+        "type": "KILL_MOB",
+        "material": "SALMON_SPAWN_EGG",
+        "entityType": "SALMON",
+        "needed": 24,
+        "level": 4
+      },
+      {
+        "id": 438,
+        "type": "PASS_ITEM",
+        "material": "PRISMARINE_SHARD",
+        "needed": 318,
+        "level": 4
+      },
+      {
+        "id": 439,
+        "type": "FISH_ITEM",
+        "material": "PUFFERFISH",
+        "needed": 40,
+        "level": 4
+      },
+      {
+        "id": 440,
+        "type": "PASS_ITEM",
+        "material": "SALMON",
+        "needed": 340,
+        "level": 4
+      }
+    ],
+    "5": [
+      {
+        "id": 501,
+        "type": "BREAK_BLOCK",
+        "material": "POLISHED_GRANITE",
+        "needed": 73,
+        "level": 5
+      },
+      {
+        "id": 502,
+        "type": "BREAK_BLOCK",
+        "material": "GOLD_ORE",
+        "needed": 78,
+        "level": 5
+      },
+      {
+        "id": 503,
+        "type": "BREAK_BLOCK",
+        "material": "DIORITE",
+        "needed": 90,
+        "level": 5
+      },
+      {
+        "id": 504,
+        "type": "PASS_ITEM",
+        "material": "STONE_AXE",
+        "needed": 41,
+        "level": 5
+      },
+      {
+        "id": 505,
+        "type": "BREAK_BLOCK",
+        "material": "IRON_ORE",
+        "needed": 116,
+        "level": 5
+      },
+      {
+        "id": 506,
+        "type": "PASS_ITEM",
+        "material": "COBBLESTONE",
+        "needed": 56,
+        "level": 5
+      },
+      {
+        "id": 507,
+        "type": "BREAK_BLOCK",
+        "material": "COAL_ORE",
+        "needed": 133,
+        "level": 5
+      },
+      {
+        "id": 508,
+        "type": "PASS_ITEM",
+        "material": "STONE_AXE",
+        "needed": 68,
+        "level": 5
+      },
+      {
+        "id": 509,
+        "type": "PASS_ITEM",
+        "material": "COAL_BLOCK",
+        "needed": 75,
+        "level": 5
+      },
+      {
+        "id": 510,
+        "type": "PASS_ITEM",
+        "material": "POLISHED_DIORITE",
+        "needed": 82,
+        "level": 5
+      },
+      {
+        "id": 511,
+        "type": "BREAK_BLOCK",
+        "material": "COAL_BLOCK",
+        "needed": 185,
+        "level": 5
+      },
+      {
+        "id": 512,
+        "type": "BREAK_BLOCK",
+        "material": "POLISHED_ANDESITE",
+        "needed": 211,
+        "level": 5
+      },
+      {
+        "id": 513,
+        "type": "PASS_ITEM",
+        "material": "POLISHED_GRANITE",
+        "needed": 105,
+        "level": 5
+      },
+      {
+        "id": 514,
+        "type": "BREAK_BLOCK",
+        "material": "DIAMOND_ORE",
+        "needed": 233,
+        "level": 5
+      },
+      {
+        "id": 515,
+        "type": "BREAK_BLOCK",
+        "material": "COBBLESTONE",
+        "needed": 247,
+        "level": 5
+      },
+      {
+        "id": 516,
+        "type": "BREAK_BLOCK",
+        "material": "DIAMOND_ORE",
+        "needed": 264,
+        "level": 5
+      },
+      {
+        "id": 517,
+        "type": "BREAK_BLOCK",
+        "material": "POLISHED_ANDESITE",
+        "needed": 274,
+        "level": 5
+      },
+      {
+        "id": 518,
+        "type": "PASS_ITEM",
+        "material": "GOLDEN_PICKAXE",
+        "needed": 147,
+        "level": 5
+      },
+      {
+        "id": 519,
+        "type": "BREAK_BLOCK",
+        "material": "COAL_BLOCK",
+        "needed": 316,
+        "level": 5
+      },
+      {
+        "id": 520,
+        "type": "PASS_ITEM",
+        "material": "NETHER_QUARTZ_ORE",
+        "needed": 167,
+        "level": 5
+      },
+      {
+        "id": 521,
+        "type": "BREAK_BLOCK",
+        "material": "COBBLESTONE",
+        "needed": 328,
+        "level": 5
+      },
+      {
+        "id": 522,
+        "type": "PASS_ITEM",
+        "material": "REDSTONE",
+        "needed": 150,
+        "level": 5
+      },
+      {
+        "id": 523,
+        "type": "BREAK_BLOCK",
+        "material": "REDSTONE_BLOCK",
+        "needed": 365,
+        "level": 5
+      },
+      {
+        "id": 524,
+        "type": "PASS_ITEM",
+        "material": "LAPIS_LAZULI",
+        "needed": 150,
+        "level": 5
+      },
+      {
+        "id": 525,
+        "type": "BREAK_BLOCK",
+        "material": "COAL_ORE",
+        "needed": 395,
+        "level": 5
+      },
+      {
+        "id": 526,
+        "type": "BREAK_BLOCK",
+        "material": "POLISHED_DIORITE",
+        "needed": 414,
+        "level": 5
+      },
+      {
+        "id": 527,
+        "type": "PASS_ITEM",
+        "material": "IRON_INGOT",
+        "needed": 150,
+        "level": 5
+      },
+      {
+        "id": 528,
+        "type": "BREAK_BLOCK",
+        "material": "EMERALD_ORE",
+        "needed": 436,
+        "level": 5
+      },
+      {
+        "id": 529,
+        "type": "BREAK_BLOCK",
+        "material": "DIORITE",
+        "needed": 450,
+        "level": 5
+      },
+      {
+        "id": 530,
+        "type": "PASS_ITEM",
+        "material": "GOLDEN_PICKAXE",
+        "needed": 251,
+        "level": 5
+      },
+      {
+        "id": 531,
+        "type": "PASS_ITEM",
+        "material": "POLISHED_ANDESITE",
+        "needed": 257,
+        "level": 5
+      },
+      {
+        "id": 532,
+        "type": "PASS_ITEM",
+        "material": "GRANITE",
+        "needed": 267,
+        "level": 5
+      },
+      {
+        "id": 533,
+        "type": "BREAK_BLOCK",
+        "material": "POLISHED_ANDESITE",
+        "needed": 540,
+        "level": 5
+      },
+      {
+        "id": 534,
+        "type": "PASS_ITEM",
+        "material": "DIAMOND_BLOCK",
+        "needed": 292,
+        "level": 5
+      },
+      {
+        "id": 535,
+        "type": "PASS_ITEM",
+        "material": "POLISHED_GRANITE",
+        "needed": 289,
+        "level": 5
+      },
+      {
+        "id": 536,
+        "type": "PASS_ITEM",
+        "material": "IRON_ORE",
+        "needed": 293,
+        "level": 5
+      },
+      {
+        "id": 537,
+        "type": "BREAK_BLOCK",
+        "material": "DIORITE",
+        "needed": 594,
+        "level": 5
+      },
+      {
+        "id": 538,
+        "type": "BREAK_BLOCK",
+        "material": "IRON_ORE",
+        "needed": 608,
+        "level": 5
+      },
+      {
+        "id": 539,
+        "type": "BREAK_BLOCK",
+        "material": "NETHER_QUARTZ_ORE",
+        "needed": 650,
+        "level": 5
+      },
+      {
+        "id": 540,
+        "type": "BREAK_BLOCK",
+        "material": "IRON_ORE",
+        "needed": 650,
+        "level": 5
+      }
+    ],
+    "6": [
+      {
+        "id": 601,
+        "type": "CRAFT_ITEM",
+        "material": "STICK",
+        "needed": 10,
+        "level": 6
+      },
+      {
+        "id": 602,
+        "type": "PASS_ITEM",
+        "material": "STONE_AXE",
+        "needed": 30,
+        "level": 6
+      },
+      {
+        "id": 603,
+        "type": "CRAFT_ITEM",
+        "material": "SPRUCE_PLANKS",
+        "needed": 19,
+        "level": 6
+      },
+      {
+        "id": 604,
+        "type": "BREAK_BLOCK",
+        "material": "JUNGLE_WOOD",
+        "needed": 97,
+        "level": 6
+      },
+      {
+        "id": 605,
+        "type": "PASS_ITEM",
+        "material": "ACACIA_LOG",
+        "needed": 47,
+        "level": 6
+      },
+      {
+        "id": 606,
+        "type": "CRAFT_ITEM",
+        "material": "DARK_OAK_PLANKS",
+        "needed": 36,
+        "level": 6
+      },
+      {
+        "id": 607,
+        "type": "PASS_ITEM",
+        "material": "DIAMOND_AXE",
+        "needed": 62,
+        "level": 6
+      },
+      {
+        "id": 608,
+        "type": "BREAK_BLOCK",
+        "material": "OAK_LOG",
+        "needed": 150,
+        "level": 6
+      },
+      {
+        "id": 609,
+        "type": "BREAK_BLOCK",
+        "material": "SPRUCE_LOG",
+        "needed": 165,
+        "level": 6
+      },
+      {
+        "id": 610,
+        "type": "PASS_ITEM",
+        "material": "BIRCH_PLANKS",
+        "needed": 83,
+        "level": 6
+      },
+      {
+        "id": 611,
+        "type": "BREAK_BLOCK",
+        "material": "ACACIA_LOG",
+        "needed": 195,
+        "level": 6
+      },
+      {
+        "id": 612,
+        "type": "CRAFT_ITEM",
+        "material": "SPRUCE_PLANKS",
+        "needed": 73,
+        "level": 6
+      },
+      {
+        "id": 613,
+        "type": "CRAFT_ITEM",
+        "material": "DIAMOND_AXE",
+        "needed": 77,
+        "level": 6
+      },
+      {
+        "id": 614,
+        "type": "PASS_ITEM",
+        "material": "STICK",
+        "needed": 110,
+        "level": 6
+      },
+      {
+        "id": 615,
+        "type": "CRAFT_ITEM",
+        "material": "DIAMOND_AXE",
+        "needed": 95,
+        "level": 6
+      },
+      {
+        "id": 616,
+        "type": "CRAFT_ITEM",
+        "material": "JUNGLE_PLANKS",
+        "needed": 99,
+        "level": 6
+      },
+      {
+        "id": 617,
+        "type": "PASS_ITEM",
+        "material": "SPRUCE_PLANKS",
+        "needed": 137,
+        "level": 6
+      },
+      {
+        "id": 618,
+        "type": "PASS_ITEM",
+        "material": "IRON_AXE",
+        "needed": 151,
+        "level": 6
+      },
+      {
+        "id": 619,
+        "type": "CRAFT_ITEM",
+        "material": "SPRUCE_PLANKS",
+        "needed": 117,
+        "level": 6
+      },
+      {
+        "id": 620,
+        "type": "CRAFT_ITEM",
+        "material": "STICK",
+        "needed": 132,
+        "level": 6
+      },
+      {
+        "id": 621,
+        "type": "CRAFT_ITEM",
+        "material": "WOODEN_AXE",
+        "needed": 139,
+        "level": 6
+      },
+      {
+        "id": 622,
+        "type": "BREAK_BLOCK",
+        "material": "BIRCH_LOG",
+        "needed": 347,
+        "level": 6
+      },
+      {
+        "id": 623,
+        "type": "BREAK_BLOCK",
+        "material": "STRIPPED_SPRUCE_LOG",
+        "needed": 375,
+        "level": 6
+      },
+      {
+        "id": 624,
+        "type": "PASS_ITEM",
+        "material": "ACACIA_WOOD",
+        "needed": 201,
+        "level": 6
+      },
+      {
+        "id": 625,
+        "type": "CRAFT_ITEM",
+        "material": "GOLDEN_AXE",
+        "needed": 170,
+        "level": 6
+      },
+      {
+        "id": 626,
+        "type": "CRAFT_ITEM",
+        "material": "WOODEN_AXE",
+        "needed": 171,
+        "level": 6
+      },
+      {
+        "id": 627,
+        "type": "CRAFT_ITEM",
+        "material": "GOLDEN_AXE",
+        "needed": 173,
+        "level": 6
+      },
+      {
+        "id": 628,
+        "type": "BREAK_BLOCK",
+        "material": "OAK_WOOD",
+        "needed": 446,
+        "level": 6
+      },
+      {
+        "id": 629,
+        "type": "BREAK_BLOCK",
+        "material": "DARK_OAK_LOG",
+        "needed": 472,
+        "level": 6
+      },
+      {
+        "id": 630,
+        "type": "PASS_ITEM",
+        "material": "BIRCH_LOG",
+        "needed": 251,
+        "level": 6
+      },
+      {
+        "id": 631,
+        "type": "CRAFT_ITEM",
+        "material": "DIAMOND_AXE",
+        "needed": 201,
+        "level": 6
+      },
+      {
+        "id": 632,
+        "type": "BREAK_BLOCK",
+        "material": "OAK_LOG",
+        "needed": 525,
+        "level": 6
+      },
+      {
+        "id": 633,
+        "type": "CRAFT_ITEM",
+        "material": "GOLDEN_AXE",
+        "needed": 221,
+        "level": 6
+      },
+      {
+        "id": 634,
+        "type": "CRAFT_ITEM",
+        "material": "IRON_AXE",
+        "needed": 239,
+        "level": 6
+      },
+      {
+        "id": 635,
+        "type": "PASS_ITEM",
+        "material": "STRIPPED_BIRCH_LOG",
+        "needed": 287,
+        "level": 6
+      },
+      {
+        "id": 636,
+        "type": "CRAFT_ITEM",
+        "material": "STONE_AXE",
+        "needed": 242,
+        "level": 6
+      },
+      {
+        "id": 637,
+        "type": "CRAFT_ITEM",
+        "material": "ACACIA_PLANKS",
+        "needed": 266,
+        "level": 6
+      },
+      {
+        "id": 638,
+        "type": "BREAK_BLOCK",
+        "material": "ACACIA_LOG",
+        "needed": 640,
+        "level": 6
+      },
+      {
+        "id": 639,
+        "type": "BREAK_BLOCK",
+        "material": "STRIPPED_ACACIA_LOG",
+        "needed": 632,
+        "level": 6
+      },
+      {
+        "id": 640,
+        "type": "PASS_ITEM",
+        "material": "ACACIA_WOOD",
+        "needed": 331,
+        "level": 6
+      }
+    ],
+    "7": [
+      {
+        "id": 701,
+        "type": "BREAK_BLOCK",
+        "material": "MELON",
+        "needed": 71,
+        "level": 7
+      },
+      {
+        "id": 702,
+        "type": "BREAK_BLOCK",
+        "material": "CAKE",
+        "needed": 76,
+        "level": 7
+      },
+      {
+        "id": 703,
+        "type": "CRAFT_ITEM",
+        "material": "COOKIE",
+        "needed": 19,
+        "level": 7
+      },
+      {
+        "id": 704,
+        "type": "PLACE_BLOCK",
+        "material": "WHEAT",
+        "needed": 44,
+        "level": 7
+      },
+      {
+        "id": 705,
+        "type": "BREAK_BLOCK",
+        "material": "MELON",
+        "needed": 108,
+        "level": 7
+      },
+      {
+        "id": 706,
+        "type": "CRAFT_ITEM",
+        "material": "CAKE",
+        "needed": 36,
+        "level": 7
+      },
+      {
+        "id": 707,
+        "type": "PASS_ITEM",
+        "material": "SUGAR_CANE",
+        "needed": 61,
+        "level": 7
+      },
+      {
+        "id": 708,
+        "type": "PASS_ITEM",
+        "material": "CACTUS",
+        "needed": 66,
+        "level": 7
+      },
+      {
+        "id": 709,
+        "type": "BREAK_BLOCK",
+        "material": "BAMBOO",
+        "needed": 168,
+        "level": 7
+      },
+      {
+        "id": 710,
+        "type": "CRAFT_ITEM",
+        "material": "COMPOSTER",
+        "needed": 61,
+        "level": 7
+      },
+      {
+        "id": 711,
+        "type": "PLACE_BLOCK",
+        "material": "WHEAT",
+        "needed": 87,
+        "level": 7
+      },
+      {
+        "id": 712,
+        "type": "BREAK_BLOCK",
+        "material": "CACTUS",
+        "needed": 213,
+        "level": 7
+      },
+      {
+        "id": 713,
+        "type": "CRAFT_ITEM",
+        "material": "WOODEN_HOE",
+        "needed": 79,
+        "level": 7
+      },
+      {
+        "id": 714,
+        "type": "PASS_ITEM",
+        "material": "COMPOSTER",
+        "needed": 114,
+        "level": 7
+      },
+      {
+        "id": 715,
+        "type": "CRAFT_ITEM",
+        "material": "WOODEN_HOE",
+        "needed": 92,
+        "level": 7
+      },
+      {
+        "id": 716,
+        "type": "PASS_ITEM",
+        "material": "MELON_SEEDS",
+        "needed": 134,
+        "level": 7
+      },
+      {
+        "id": 717,
+        "type": "BREAK_BLOCK",
+        "material": "CACTUS",
+        "needed": 288,
+        "level": 7
+      },
+      {
+        "id": 718,
+        "type": "PLACE_BLOCK",
+        "material": "NETHER_WART",
+        "needed": 135,
+        "level": 7
+      },
+      {
+        "id": 719,
+        "type": "CRAFT_ITEM",
+        "material": "COOKIE",
+        "needed": 124,
+        "level": 7
+      },
+      {
+        "id": 720,
+        "type": "PLACE_BLOCK",
+        "material": "BAMBOO",
+        "needed": 147,
+        "level": 7
+      },
+      {
+        "id": 721,
+        "type": "CRAFT_ITEM",
+        "material": "BONE_MEAL",
+        "needed": 135,
+        "level": 7
+      },
+      {
+        "id": 722,
+        "type": "BREAK_BLOCK",
+        "material": "WHEAT",
+        "needed": 342,
+        "level": 7
+      },
+      {
+        "id": 723,
+        "type": "PLACE_BLOCK",
+        "material": "SUGAR_CANE",
+        "needed": 166,
+        "level": 7
+      },
+      {
+        "id": 724,
+        "type": "PLACE_BLOCK",
+        "material": "CACTUS",
+        "needed": 183,
+        "level": 7
+      },
+      {
+        "id": 725,
+        "type": "PASS_ITEM",
+        "material": "NETHER_WART",
+        "needed": 202,
+        "level": 7
+      },
+      {
+        "id": 726,
+        "type": "BREAK_BLOCK",
+        "material": "PUMPKIN",
+        "needed": 433,
+        "level": 7
+      },
+      {
+        "id": 727,
+        "type": "PASS_ITEM",
+        "material": "COCOA_BEANS",
+        "needed": 224,
+        "level": 7
+      },
+      {
+        "id": 728,
+        "type": "BREAK_BLOCK",
+        "material": "MELON",
+        "needed": 441,
+        "level": 7
+      },
+      {
+        "id": 729,
+        "type": "PLACE_BLOCK",
+        "material": "WHEAT",
+        "needed": 214,
+        "level": 7
+      },
+      {
+        "id": 730,
+        "type": "CRAFT_ITEM",
+        "material": "STONE_HOE",
+        "needed": 207,
+        "level": 7
+      },
+      {
+        "id": 731,
+        "type": "PLACE_BLOCK",
+        "material": "COMPOSTER",
+        "needed": 224,
+        "level": 7
+      },
+      {
+        "id": 732,
+        "type": "BREAK_BLOCK",
+        "material": "CAKE",
+        "needed": 530,
+        "level": 7
+      },
+      {
+        "id": 733,
+        "type": "BREAK_BLOCK",
+        "material": "WHEAT",
+        "needed": 523,
+        "level": 7
+      },
+      {
+        "id": 734,
+        "type": "PASS_ITEM",
+        "material": "STONE_HOE",
+        "needed": 286,
+        "level": 7
+      },
+      {
+        "id": 735,
+        "type": "PLACE_BLOCK",
+        "material": "WHEAT",
+        "needed": 256,
+        "level": 7
+      },
+      {
+        "id": 736,
+        "type": "PASS_ITEM",
+        "material": "GOLDEN_HOE",
+        "needed": 309,
+        "level": 7
+      },
+      {
+        "id": 737,
+        "type": "BREAK_BLOCK",
+        "material": "MELON",
+        "needed": 609,
+        "level": 7
+      },
+      {
+        "id": 738,
+        "type": "PASS_ITEM",
+        "material": "PUMPKIN_SEEDS",
+        "needed": 310,
+        "level": 7
+      },
+      {
+        "id": 739,
+        "type": "CRAFT_ITEM",
+        "material": "STONE_HOE",
+        "needed": 270,
+        "level": 7
+      },
+      {
+        "id": 740,
+        "type": "PLACE_BLOCK",
+        "material": "WHEAT",
+        "needed": 299,
+        "level": 7
+      }
+    ],
+    "8": [
+      {
+        "id": 801,
+        "type": "BREW_POTION",
+        "material": "BREWING_STAND",
+        "potionType": "INSTANT_HEAL",
+        "needed": 5,
+        "level": 8
+      },
+      {
+        "id": 802,
+        "type": "CRAFT_ITEM",
+        "material": "BLAZE_POWDER",
+        "needed": 13,
+        "level": 8
+      },
+      {
+        "id": 803,
+        "type": "CRAFT_ITEM",
+        "material": "BREWING_STAND",
+        "needed": 18,
+        "level": 8
+      },
+      {
+        "id": 804,
+        "type": "PASS_ITEM",
+        "material": "GLISTERING_MELON_SLICE",
+        "needed": 39,
+        "level": 8
+      },
+      {
+        "id": 805,
+        "type": "CRAFT_ITEM",
+        "material": "BREWING_STAND",
+        "needed": 30,
+        "level": 8
+      },
+      {
+        "id": 806,
+        "type": "CRAFT_ITEM",
+        "material": "GOLDEN_CARROT",
+        "needed": 35,
+        "level": 8
+      },
+      {
+        "id": 807,
+        "type": "BREW_POTION",
+        "material": "BREWING_STAND",
+        "potionType": "INVISIBILITY",
+        "needed": 6,
+        "level": 8
+      },
+      {
+        "id": 808,
+        "type": "CRAFT_ITEM",
+        "material": "BLAZE_POWDER",
+        "needed": 49,
+        "level": 8
+      },
+      {
+        "id": 809,
+        "type": "CRAFT_ITEM",
+        "material": "GOLDEN_CARROT",
+        "needed": 55,
+        "level": 8
+      },
+      {
+        "id": 810,
+        "type": "PASS_ITEM",
+        "material": "MAGMA_CREAM",
+        "needed": 81,
+        "level": 8
+      },
+      {
+        "id": 811,
+        "type": "BREW_POTION",
+        "material": "BREWING_STAND",
+        "potionType": "SPEED",
+        "needed": 8,
+        "level": 8
+      },
+      {
+        "id": 812,
+        "type": "PASS_ITEM",
+        "material": "GUNPOWDER",
+        "needed": 95,
+        "level": 8
+      },
+      {
+        "id": 813,
+        "type": "BREW_POTION",
+        "material": "BREWING_STAND",
+        "potionType": "SLOWNESS",
+        "needed": 8,
+        "level": 8
+      },
+      {
+        "id": 814,
+        "type": "CRAFT_ITEM",
+        "material": "BLAZE_POWDER",
+        "needed": 85,
+        "level": 8
+      },
+      {
+        "id": 815,
+        "type": "BREW_POTION",
+        "material": "BREWING_STAND",
+        "potionType": "STRENGTH",
+        "needed": 8,
+        "level": 8
+      },
+      {
+        "id": 816,
+        "type": "CRAFT_ITEM",
+        "material": "GLISTERING_MELON_SLICE",
+        "needed": 100,
+        "level": 8
+      },
+      {
+        "id": 817,
+        "type": "PASS_ITEM",
+        "material": "GHAST_TEAR",
+        "needed": 134,
+        "level": 8
+      },
+      {
+        "id": 818,
+        "type": "PASS_ITEM",
+        "material": "RABBIT_FOOT",
+        "needed": 145,
+        "level": 8
+      },
+      {
+        "id": 819,
+        "type": "CRAFT_ITEM",
+        "material": "FERMENTED_SPIDER_EYE",
+        "needed": 120,
+        "level": 8
+      },
+      {
+        "id": 820,
+        "type": "PASS_ITEM",
+        "material": "DRAGON_BREATH",
+        "needed": 163,
+        "level": 8
+      },
+      {
+        "id": 821,
+        "type": "PASS_ITEM",
+        "material": "GLISTERING_MELON_SLICE",
+        "needed": 164,
+        "level": 8
+      },
+      {
+        "id": 822,
+        "type": "PASS_ITEM",
+        "material": "BREWING_STAND",
+        "needed": 174,
+        "level": 8
+      },
+      {
+        "id": 823,
+        "type": "CRAFT_ITEM",
+        "material": "GOLDEN_CARROT",
+        "needed": 151,
+        "level": 8
+      },
+      {
+        "id": 824,
+        "type": "BREW_POTION",
+        "material": "BREWING_STAND",
+        "potionType": "STRENGTH",
+        "needed": 11,
+        "level": 8
+      },
+      {
+        "id": 825,
+        "type": "CRAFT_ITEM",
+        "material": "GLISTERING_MELON_SLICE",
+        "needed": 161,
+        "level": 8
+      },
+      {
+        "id": 826,
+        "type": "PASS_ITEM",
+        "material": "SUGAR",
+        "needed": 212,
+        "level": 8
+      },
+      {
+        "id": 827,
+        "type": "PASS_ITEM",
+        "material": "REDSTONE",
+        "needed": 150,
+        "level": 8
+      },
+      {
+        "id": 828,
+        "type": "CRAFT_ITEM",
+        "material": "MAGMA_CREAM",
+        "needed": 180,
+        "level": 8
+      },
+      {
+        "id": 829,
+        "type": "PASS_ITEM",
+        "material": "NETHER_WART",
+        "needed": 246,
+        "level": 8
+      },
+      {
+        "id": 830,
+        "type": "BREW_POTION",
+        "material": "BREWING_STAND",
+        "potionType": "SLOWNESS",
+        "needed": 12,
+        "level": 8
+      },
+      {
+        "id": 831,
+        "type": "CRAFT_ITEM",
+        "material": "BLAZE_POWDER",
+        "needed": 215,
+        "level": 8
+      },
+      {
+        "id": 832,
+        "type": "CRAFT_ITEM",
+        "material": "BREWING_STAND",
+        "needed": 224,
+        "level": 8
+      },
+      {
+        "id": 833,
+        "type": "CRAFT_ITEM",
+        "material": "MAGMA_CREAM",
+        "needed": 223,
+        "level": 8
+      },
+      {
+        "id": 834,
+        "type": "BREW_POTION",
+        "material": "BREWING_STAND",
+        "potionType": "FIRE_RESISTANCE",
+        "needed": 14,
+        "level": 8
+      },
+      {
+        "id": 835,
+        "type": "CRAFT_ITEM",
+        "material": "BLAZE_POWDER",
+        "needed": 249,
+        "level": 8
+      },
+      {
+        "id": 836,
+        "type": "PASS_ITEM",
+        "material": "SUGAR",
+        "needed": 304,
+        "level": 8
+      },
+      {
+        "id": 837,
+        "type": "PASS_ITEM",
+        "material": "NETHER_WART",
+        "needed": 308,
+        "level": 8
+      },
+      {
+        "id": 838,
+        "type": "CRAFT_ITEM",
+        "material": "BLAZE_POWDER",
+        "needed": 265,
+        "level": 8
+      },
+      {
+        "id": 839,
+        "type": "PASS_ITEM",
+        "material": "GLOWSTONE_DUST",
+        "needed": 322,
+        "level": 8
+      },
+      {
+        "id": 840,
+        "type": "BREW_POTION",
+        "material": "BREWING_STAND",
+        "potionType": "FIRE_RESISTANCE",
+        "needed": 16,
+        "level": 8
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+location: world_spawn:59.922:59.141:20.899
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&6&lАФК ЗОНА'
+    height: 0.5
+  - content: '&fНаходитесь в этом бассейне'
+    height: 0.3
+  - content: '&fи получайте каждые &610 минут'
+    height: 0.3
+  - content: '&fпо &650 &fрилликов ꐃ'
+    height: 0.5
+  actions: {}

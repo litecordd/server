@@ -1,0 +1,45 @@
+menu_title: '&fꈁꀀꈂꌔꈂꀁ&0ꈃꄈ'
+open_command: 
+- free
+- domer
+- freedon
+- adminka
+size: 54
+items:
+  'code':
+    material: chest_minecart
+    amount: 1
+    slot: 21
+    display_name: '&#FB9A08&lК&#FA9E07&lи&#F9A307&lт &#F6AB05&lФ&#F5AF04&lр&#F4B404&lи&#F3B803&lи'
+    lore:
+    - ''
+    - ' &7Нажмите, чтобы получить'
+    - ' &7бесплатный кит фрии'
+    - ''
+    left_click_commands:
+    - '[player] kit free'
+  'code2':
+    material: chest_minecart
+    amount: 1
+    slot: 23
+    display_name: '&#FFC400&lК&#FFBB00&lо&#FFB100&lды &#FF9F00&lС&#FF9600&lе&#FF8C00&lр&#FF8300&lв&#FF7A00&lе&#FF7000&lр&#FF6700&lа'
+    lore:
+    - ''
+    - ' &7Нажмите, чтобы получить'
+    - ' &7бесплатную награду от Сервера'
+    - ''
+    left_click_commands:
+    - '[player] codes'   
+  'freereward':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTEyZjI1NWRlOTU5OGQ1ZDJmOGViZmNmYzBlMTgzNTdhMzI4MWM1Y2JlMGEwMjZkYTMxZmE2YzRmMTQzN2M1In19fQ==
+    priority: 2
+    amount: 1
+    slot: 22
+    display_name: '&#E7B200&lБ&#E7AD00&lе&#E8A700&lс&#E8A200&lп&#E99D00&lл&#E99700&lа&#E99200&lт&#EA8D00&lн&#EA8700&lы&#EB8200&lе &#EC7700&lн&#EC7200&lа&#EC6C00&lг&#ED6700&lр&#ED6200&lа&#EE5C00&lд&#EE5700&lы'
+    lore:
+    - ''
+    - ' &7Нажмите, чтобы открыть'
+    - ' &7меню с бесплатными наградами'
+    - ''
+    left_click_commands:
+    - '[openguimenu] free_reward' 

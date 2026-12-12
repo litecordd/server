@@ -1,0 +1,67 @@
+name: plus
+cooldown: 3d
+permission: rwkits.kit.plus
+items:
+  inventory:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ENCHANTED_GOLDEN_APPLE
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: CHORUS_FRUIT
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: RED_SHULKER_BOX
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: RED_SHULKER_BOX
+    meta:
+      ==: ItemMeta
+      meta-type: TILE_ENTITY
+      internal: H4sIAAAAAAAA/8WUUU/CMBDHb3QoDERFENFv4qOGB5/xfSnbbWtW2tndjH57F5YwTEy4hRge+tRfr7//XdMAIIDJi7ZRvjKk6PtdpgPoqRhGZVbpHF24sV9D6L8RbssAAJ6a7QmaKJOGMK4Bmwvov9rKUA14AQiS6RCma7IO41UDbtHQroDXFJhtlcHIyYSeC2cJI1LWCBD6U9eQXy8B/lrbXcnD8s3xcWp1jCaURaHxAO3xUcFH/e75Fm0++VHJUCaJMnWD9xE9gD9beXBtn294wUcv+ejgH+Z6LPSQrxecQW/E1xuf9GpiLCgLS3IqRrc3FMcNr/iGk5MaWJmNQ5krk3bRu+br3Zxhvrd8vSkfveOjs+6hl23oBCVl9a+dSK07DmbOd7znows++tA9+bxN7rAslJO/5s1IveT7PR5DAX4AMKJBHFAHAAA=
+      blockMaterial: RED_SHULKER_BOX
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ENDER_CHEST
+    amount: 2
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ENDER_PEARL
+    amount: 16
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ENDER_PEARL
+    amount: 16
+claim-access-line: '&fДоступен &x&2&4&2&4&2&4&lB&x&3&3&3&3&3&3&lU&x&4&1&4&1&4&1&lN&x&5&0&5&0&5&0&lN&x&5&E&5&E&5&E&lY'

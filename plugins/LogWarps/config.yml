@@ -1,0 +1,64 @@
+warp:
+  default_duration: 604800
+  limit: 3
+
+server-warps:
+  - case
+  - casino
+  - end
+  - farm
+  - fish
+  - les
+  - mine
+  - pvp
+
+menu:
+  main:
+    size: 54
+    name: "&fꈁꀀꈂꌅꈂꀁ&0ꈃꄂ"
+    warps:
+      name: "&7Варп - &6{name}"
+      material: "CHEST"
+      description:
+        - " &7Владелец: &6{owner}"
+        - " &7Истекает через: &6{time}"
+        - ""
+        - " &7Нажми, чтобы телепортироваться"
+    back:
+      name: "&eВ главное меню"
+      material: "OAK_DOOR"
+      model_data: 10004
+      command_on_click: "dm open warps_menu {player}"
+    previous:
+      name: "&6Предыдущая страница"
+      material: "ARROW"
+      model_data: 10002
+    next:
+      name: "&6Следующая страница"
+      material: "ARROW"
+      model_data: 10003
+
+  confirm:
+    size: 54
+    name: "&fꈁꀀꈂꌄꈂꀁ&0ꈃꄂ"
+    items:
+      confirm:
+        name: "&aТелепортироваться"
+        material: "EMERALD_BLOCK"
+      cancel:
+        name: "&cНе телепортироваться"
+        material: "REDSTONE_BLOCK"
+
+messages:
+  warp-set: "&6Варпы &7» &fВарп &6{name} &fсоздан на &6{days} &fдней"
+  warp-deleted: "&6Варпы &7» &fВарп &6{name} &fудален"
+  warp-not-owner: "&6Варпы &7» &cВы не можете удалить данный варп"
+  warp-name-exists: "&6Варпы &7» &cДанный варп уже существует"
+  warp-expired: "&6Варпы &7» &fВаш варп &6{name} &fистек и был удален"
+  no-permission-setwarp: "&6Подписка &7» &fДанная команда доступна только игрокам с подпиской &6RwPlus"
+  no-permission-delwarp: "&6Варпы &7» &fУ вас нет прав на удаление варпа"
+  provide-warp-name: "&6Варпы &7» &cУкажите название варпа"
+  warp-does-not-exist: "&6Варпы &7» &fВарпа с таким именем не существует"
+  warp-teleported: "&6Варпы &7» &fВы телепортированы на варп &6{name}&f!"
+  invalid-location: "&6Варпы &7» &cНельзя создать варп в воздухе, воде или лаве"
+  warp-limit-reached: "&6Варпы &7» &cЛимит на установку варпов: {limit} шт."

@@ -1,0 +1,101 @@
+settings:
+  pvp-time: 30
+  golden-apple-cooldown: 3
+  enchanted-golden-apple-cooldown: 7
+  ender-pearl-cooldown: 5
+  chorus-cooldown: 5
+  firework-cooldown: 5
+  command-whitelist:
+    - spec
+  disabled-worlds:
+    - duels
+pvp-arena:
+  world: world
+  min-x: -2500
+  max-x: 2500
+  min-z: -2500
+  max-z: 2500
+  title: "&4&lPVP началось!"
+  subtitle: "&6Удачи!"
+pvp-gui:
+  warning:
+    size: 45
+    title: "&4&lВНИМАНИЕ!"
+    main-item:
+      slot: 22
+      material: DIAMOND_SWORD
+      name: "  &4&lВнимание!"
+      lore:
+        - ""
+        - ""
+        - "  &6Нажав сюда, вы попадаете в список"
+        - "  &6игроков, которые хотят начать PVP!"
+        - ""
+        - "  &6Вы сможете выбрать любого игрока."
+        - "  &6И любой игрок сможет выбрать вас!"
+        - ""
+        - "  &6После выбора Вы и ваш соперник"
+        - "  &6будет перенесен в случайное место"
+        - "  &6где и начнется ваше PVP!"
+        - ""
+        - "  &7(Нажмите, чтобы войти)"
+        - ""
+    decor1:
+      material: GRAY_STAINED_GLASS_PANE
+      slots: [0, 1, 7, 8, 36, 37, 43, 44]
+    decor2:
+      material: ORANGE_STAINED_GLASS_PANE
+      slots: [2, 3, 4, 5, 6, 38, 39, 40, 41, 42]
+  select:
+    size: 54
+    title: "&0&lPVP &6» &8Ожидание..."
+    start-slot: 9
+    end-slot: 53
+    head:
+      name: "&6%player%"
+      lore:
+        - ""
+        - "&cНажмите, чтобы начать PVP"
+        - ""
+    decor1:
+      material: GRAY_STAINED_GLASS_PANE
+      slots: [0, 1, 7, 8]
+    decor2:
+      material: ORANGE_STAINED_GLASS_PANE
+      slots: [2, 3, 4, 5, 6]
+scoreboard:
+  title: "<#fabc00>&lPVP</#f85a28>"
+  start: '#faa709'
+  end: '#f86126'
+  lines:
+    - ""
+    - "{opponents}"
+    - ""
+    - " {c}ꐁ &fДо окончания PVP"
+    - " {c}ꐀ &fрежима {c}{timer}!"
+    - ""
+    - "    <#fabc00>&lNeiroDev.fun</#f85a28>"
+    - ""
+  opponent_line: " {c}ꐁ &f{player_name}: {c}{health} хп"
+  last_opponent_symbol: " {c}ꐀ &f"
+messages:
+  pvp-started: "&6АнтиРелог &7» &fВы вошли в PVP режим. За выход с сервера - &cсмерть&7."
+  pvp-stopped: "&6АнтиРелог &7» &fPVP режим &aзакончился. &fМожно спокойно выходить"
+  in-pvp-bossbar: "&7До окончания PVP режима &c%time% &7сек."
+  commands-disabled: "&6АнтиРелог &7» &cКоманды недоступны в PVP режиме"
+  flight-disabled: "&6АнтиРелог &7» &cПолет недоступен в PVP режиме"
+  item-cooldown: "&6АнтиРелог &7» &fПредмет будет доступен через &6%time% &fсек."
+  item-cooldown-title: "&c✖"
+  item-cooldown-subtitle: "&fПредмет будет доступен через &6%time% &fсек."
+  item-disabled-in-pvp: "&6АнтиРелог &7» &fИспользование этого предмета во время боя - запрещено."
+  item-disabled-title: "&c✖"
+  item-disabled-subtitle: "&fИспользование этого предмета во время боя - запрещено."
+  usage: "&6АнтиРелог &7» &f/relog reload"
+  no-permission: "&6АнтиРелог &7» &cУ вас нет прав."
+  reload-success: "&6АнтиРелог &7» &aПлагин перезагружен."
+  already-in-pvp: "&6&lPVP &7» &cВы уже находитесь в PVP режиме."
+  cannot-pvp-yourself: "&6&lPVP &7» &cВы не можете выбрать себя!"
+  player-not-found: "&6&lPVP &7» &cИгрок не найден или не в сети."
+  player-left-queue: "&6&lPVP &7» &cИгрок покинул очередь."
+  world-not-found: "&6&lPVP &7» &cМир для PVP не найден."
+  safe-location-not-found: "&6&lPVP &7» &cНе удалось найти безопасное место для телепортации."

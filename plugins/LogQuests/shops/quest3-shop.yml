@@ -1,0 +1,141 @@
+menu:
+  title: "&fꈁꀃ"
+  size: 54
+
+items:
+  farm_sword:
+    slot: 20
+    material: NETHERITE_SWORD
+    name: "&6Фарм Меч"
+    lore:
+      - "&7Добыча V"
+      - "&7Прочность V"
+      - ""
+      - "&7Цена: &6{price}"
+      - "&7Продано: &6{purchased}/{limit}"
+      - ""
+      - "&6Нажмите, чтобы купить предмет"
+    price: 50000
+    limit: 3
+    command: "ib give {player} saved:farm_sword 1"
+
+  luck_kirka:
+    slot: 21
+    material: NETHERITE_PICKAXE
+    name: "&5&lВезунчик"
+    lore:
+      - "&7Удача V"
+      - "&7Починка"
+      - "&7Прочность III"
+      - ""
+      - "&7Цена: &6{price}"
+      - "&7Продано: &6{purchased}/{limit}"
+      - ""
+      - "&6Нажмите, чтобы купить предмет"
+    price: 45000
+    limit: 3
+    command: "ib give {player} saved:lucky_pickaxe 1"
+
+  elytra_angel:
+    slot: 22
+    material: ELYTRA
+    name: "&3&lКрылья Ангела"
+    lore:
+      - "&7Починка"
+      - "&7Шипы III"
+      - "&7Прочность V"
+      - ""
+      - "&7Цена: &6{price}"
+      - "&7Продано: &6{purchased}/{limit}"
+      - ""
+      - "&6Нажмите, чтобы купить предмет"
+    price: 150000
+    limit: 1
+    command: "ib give {player} saved:elytra_angel 1"
+
+  anti_fly:
+    slot: 23
+    material: FIREWORK_STAR
+    name: "&5Анти Полет"
+    lore:
+      - "&7Когда во второй руке"
+      - "&7При нажатии SHIFT:"
+      - "&9Запрещает полеты в радиусе 16 блоков"
+      - ""
+      - "&7Цена: &6{price}"
+      - "&7Продано: &6{purchased}/{limit}"
+      - ""
+      - "&6Нажмите, чтобы купить предмет"
+    price: 100000
+    limit: 2
+    command: "ib give {player} saved:anti_fly 1"
+
+  exp_scroll:
+    slot: 24
+    material: FLOWER_BANNER_PATTERN
+    name: "&eСвиток опыта"
+    lore:
+      - "&7Собирает в себя весь опыт"
+      - "&7Дает вам 5 опыта при ПКМ"
+      - ""
+      - "&7Цена: &6{price}"
+      - "&7Продано: &6{purchased}/{limit}"
+      - ""
+      - "&6Нажмите, чтобы купить предмет"
+    price: 80000
+    limit: 5
+    command: "ib give {player} saved:exp_scroll 1"
+
+  witch_totem:
+    slot: 30
+    material: TOTEM_OF_UNDYING
+    name: "&5Тотем Ведьмы"
+    lore:
+      - "&7Сохраняет эффекты после"
+      - "&7смерти/срабатывания."
+      - ""
+      - "&7Цена: &6{price}"
+      - "&7Продано: &6{purchased}/{limit}"
+      - ""
+      - "&6Нажмите, чтобы купить предмет"
+    price: 25000
+    limit: 3
+    command: "ib give {player} saved:witch_totem 1"
+
+  abyss_potion:
+    slot: 31
+    material: POTION
+    name: "&c&lЗелье Бездны"
+    lore:
+      - "&9Сила III (00:45)"
+      - "&9Скорость III (00:45)"
+      - "&9Огнестойкость III (08:00)"
+      - ""
+      - "&7Цена: &6{price}"
+      - "&7Продано: &6{purchased}/{limit}"
+      - ""
+      - "&6Нажмите, чтобы купить предмет"
+    price: 15000
+    limit: 10
+    command: "ib give {player} saved:abyss_potion 1"
+
+  dragonid_totem:
+    slot: 32
+    material: TOTEM_OF_UNDYING
+    name: "&6Тотем Драконида"
+    lore:
+      - "&7Срабатывает, даже если"
+      - "&7просто лежит в инвентаре."
+      - ""
+      - "&7Цена: &6{price}"
+      - "&7Продано: &6{purchased}/{limit}"
+      - ""
+      - "&6Нажмите, чтобы купить предмет"
+    price: 35000
+    limit: 2
+    command: "ib give {player} saved:dragonid_totem 1"
+
+messages:
+  success_purchase: "&6Квесты &7» &fУспешная покупка!"
+  not_enough_money: "&6Квесты &7» &cУ вас недостаточно монет!"
+  limit_reached: "&6Квесты &7» &cВы достигли лимита покупок этого предмета!"

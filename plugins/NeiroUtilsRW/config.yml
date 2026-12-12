@@ -1,0 +1,316 @@
+# NeiroUtilsRW - настройка других механик
+# Authors: YThome123
+
+modules:
+  anticmds:
+    enabled: true
+
+  broadcast:
+    enabled: true
+
+  cashback:
+    enabled: true
+
+  gamemode:
+    enabled: true
+
+  warppvp:
+    enabled: true
+
+  helper:
+    enabled: true
+
+  pool:
+    enabled: true
+
+  cooldowns:
+    enabled: true
+
+  limits:
+    enabled: true
+
+  shoer:
+    enabled: true
+
+menu:
+  command: "dm open menu %player%"
+  delay-seconds: 2
+
+words:
+  - "dupe"
+  - "дюп"
+  - "dsc.gg/"
+  - "https:"
+  - "http:"
+  - "переезд"
+  - "переходим"
+  - "слив"
+  - "там"
+  - "админ"
+
+antispam:
+  command-cooldown-enable: true
+  command-cooldown: 2
+  command-burst-max: 4
+  command-spam-message: "&6NeiroDev &7» &c&lНе спамь!"
+  blocked-messages:
+    - "mc.dragonsgrief.pw"
+    - "dragonsgrief"
+    - "mc.coolworld.fun"
+    - "coolworld"
+    - "mc.gamegrief.pw"
+    - "mc.gamegrief.ru"
+    - "gamegrief"
+    - "slayerworld"
+    - "mc.mixergrief.su"
+    - "mixergrief"
+    - "mc.winworld.pw"
+    - "winworld"
+    - "moontime.pro"
+    - "moontime"
+    - "play.whiterise.fun"
+    - "whiterise"
+    - "mc.lightgrief.net"
+    - "lightgrief"
+    - "mc.hardworld.fun"
+    - "hardworld"
+    - "mc.cloudworld.pw"
+    - "cloudworld"
+    - "mc.tryrise.fun"
+    - "tryrise"
+    - "mc.legitworld.pw"
+    - "legitworld"
+    - "mc.profigrief.ru"
+    - "profigrief"
+    - "mc.riddleworld.ru"
+    - "riddleworld"
+    - "mc.bosygrief.ru"
+    - "bosygrief"
+    - "mc.fatalityworld.ru"
+    - "fatalityworld"
+    - "mc.wexworld.pw"
+    - "wexworld"
+    - "play.ancyworld.pw"
+    - "ancyworld"
+    - "mc.magicworld.pw"
+    - "magicworld"
+    - "mc.plush-world.online"
+    - "plushworld"
+    - "plush-world"
+    - "speedworld"
+    - "reallyfuns"
+    - "herogrief"
+    - "fidegrief"
+    - "wrld"
+    - ".pw"
+    - ".ru"
+    - ".su"
+    - ".fun"
+    - ".net"
+    - ".org"
+    - ".xyz"
+    - ".online"
+    - ".pro"
+    - "dsc.gg/gydok"
+    - "dsc.gg/gydoksquad"
+    - "discord.gg/squad"
+    - "discord.gg/team"
+    - "gydoksquad"
+    - "gydok"
+    - "gydoksqd"
+    - "gysquad"
+    - "gy_squad"
+    - "squad"
+    - "TGK"
+    - "squads"
+    - "sqad"
+    - "squd"
+    - "эльвира"
+    - ".su"
+    - ".ru"
+    - "cobragrief"
+    - ".space"
+    - ".lol"
+    - ".mom"
+    - ".xyz"
+    - "nikas1337yt"
+    - "elvira"
+    - "m1xss"
+    - "internalup"
+    - "specialgrief"
+    - "special"
+    - "sollyworld"
+    - "solly"
+    - "legendsgrief"
+    - "legendgrief"
+    - "legends grief"
+    - "expensive"
+    - "нурик"
+    - "килка"
+    - "нурсултан"
+    - "nurik"
+    - "nur1k"
+    - "h1nuro"
+    - "хинурик"
+    - "хинуро"
+    - "dragonsgrief"
+    - "dragongrief"
+    - "legendaworld"
+    - "legenda world"
+    - "целка"
+    - "цэлка"
+    - "celestial"
+    - "celest1al"
+    - "celka"
+    - "c3lka"
+    - "nyrik"
+    - "nyr1k"
+    - "даркнесс"
+    - "darknesss"
+    - "darkness"
+    - "febxyz"
+    - "фебхуз"
+    - "фебхузов"
+    - "f3bxyz"
+    - "ф3бхуз"
+    - "ошеан_вотер"
+    - "legenda322"
+    - "легенда322"
+    - "бустанул"
+    - "boostanuul"
+    - "boostanul"
+    - "b00stanul"
+    - "reallyworld"
+    - "фэтэ"
+    - "rogalik"
+    - "рогалик"
+    - "рогалек"
+    - "р0галик"
+    - "r0gal1k"
+    - "r0galik"
+    - "рагалик"
+    - "mc.bingogrief.ru"
+    - "фантайм"
+    - "FunTime"
+    - "Фт"
+  actions:
+    - "mute %player% 1d Упоминание сторонних проектов -s"
+    - "kill %player%"
+  sound:
+    enabled: true
+    type: ENTITY_ENDERMAN_SCREAM
+    volume: 0.5
+    pitch: 1.0
+  title:
+    enabled: true
+    text: "&cПредупреждение!"
+    subtitle: "&7Вы написали запрещенное слово"
+    fade-in: 10
+    stay: 70
+    fade-out: 20
+  blindness:
+    enabled: true
+    level: 1
+    duration: 10
+
+whitelist-spam-slovo:
+  - "NeiroDev"
+  - "NeiroDev.pw"
+  - "t.me/NeiroDevs"
+  - "NeiroDev.fun"
+
+allowed-symbols: "abcdefghijklmnopqrstuvwxyzабвгдеёжзийклмнопрстуфхцчшщъыьэюя0123456789!@#$%^&*()_+-=[]{};':,./<>?"
+
+settings:
+  spam-cmd-check: true
+  cmd-check-spam:
+    - msg
+    - me
+    - pm
+    - m
+
+messages:
+  messages-action-block:
+    - "&8(&6SC&8) &8» &cНайдена реклама! &8(&7%player% &8| &7%blocked_msg%&8 &8| &8IP: &7%ip-player%)"
+  admin-notify-cmd: "&8(&6SC&8) &7Игрок &6%player% &7прописал команду &6%command-block% &8IP: &7%ip-player%"
+
+shoer:
+  prices:
+    iron_sword: 1
+    diamond_sword: 2
+    stone_sword: 1
+    wooden_sword: 1
+    gold_sword: 1
+    iron_pickaxe: 1
+    diamond_pickaxe: 2
+    stone_pickaxe: 1
+    wooden_pickaxe: 1
+    gold_pickaxe: 1
+    iron_axe: 1
+    diamond_axe: 2
+    stone_axe: 1
+    wooden_axe: 1
+    gold_axe: 1
+    iron_shovel: 1
+    diamond_shovel: 2
+    stone_shovel: 1
+    wooden_shovel: 1
+    gold_shovel: 1
+    iron_hoe: 1
+    diamond_hoe: 2
+    stone_hoe: 1
+    wooden_hoe: 1
+    gold_hoe: 1
+    iron_helmet: 1
+    diamond_helmet: 2
+    leather_helmet: 1
+    gold_helmet: 1
+    iron_chestplate: 2
+    diamond_chestplate: 4
+    leather_chestplate: 2
+    gold_chestplate: 2
+    iron_leggings: 2
+    diamond_leggings: 4
+    leather_leggings: 2
+    gold_leggings: 2
+    iron_boots: 1
+    diamond_boots: 2
+    leather_boots: 1
+    gold_boots: 1
+    bow: 1
+    crossbow: 2
+    shield: 1
+    trident: 3
+  messages:
+    not_enough_experience:
+      - "&6Кузнец &7» &fПоломан: &6%things% предмет&f. Стоимость ремонта: &6%experience% уровня&f."
+      - "&6Кузнец &7» &cНедостаточно опыта"
+    not_things:
+      - "&6Кузнец &7» &fПринеси мне сломанные предметы"
+      - "&6Кузнец &7» &fЯ починю их за опыт"
+    yes_experience:
+      - "&6Кузнец &7» &fПоломан: &6%things% предмет&f. Стоимость ремонта: &6%experience% уровня&f."
+      - "&6Кузнец &7» &fУспешный ремонт"
+    not_player: "&cКоманду может использовать только игрок!"
+    no_permission: "&cУ вас нет прав на использование этой команды!"
+
+cashback:
+  enabled: true
+  settings:
+    cashback-percent: 0.10
+    cashback-receive-permission: 'group.plus'
+
+  permissions:
+    give: 'neiroutils.cashback.give'
+    reload: 'neiroutils.cashback.reload'
+
+  messages:
+    success: '&6Кешбек &7» &fВаш кешбек &6{cashback} &fрилликов'
+    player-not-found: '&6Кешбек &7» &cИгрок не найден!'
+    invalid-number: '&6Кешбек &7» &cНекорректное число!'
+    no-permission: '&6Кешбек &7» &cНедостаточно прав!'
+    insufficient-args: '&6Кешбек &7» &cИспользуйте: &6/cashback give <ник> <сумма>'
+    reloaded: '&6Кешбек &7» &aКонфигурация перезагружена!'
+    target-no-receive-permission:
+      - '&6Кешбек &7» &fУ вас сгорел кешбек в размере &6{cashback} &fрилликов'
+      - '&6Кешбек &7» &fПриобретите подписку &6RW+&f что бы получать кешбек'

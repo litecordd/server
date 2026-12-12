@@ -1,0 +1,36 @@
+location: world_spawn:4.500:73.000:0.500
+enabled: true
+display-range: 24
+update-range: 24
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: <#FDBE00>&lNeiroDev</#FB5B29>
+    height: 0.5
+  - content: '&#FB5B29☄ &fПривет, <#FDBE00>%player_name%</#FB5B29>&f!'
+    height: 0.3
+  - content: '&fПриветствуем тебя на режиме <#FDBE00>&lГРИФ #1</#FB5B29>&f!'
+    height: 0.3
+  - content: '&#FB5B29⬇ &fПомощь в развитии &#FB5B29⬇'
+    height: 0.3
+  - content: '&#FB5B29🪓 &fНаграды за игру &7- &#FB5B29&l/free'
+    height: 0.3
+  - content: '&#FB5B29☁ &fМагазин сервера &7- &#FB5B29&l/shop'
+    height: 0.3
+  - content: '&#FB5B29❄ &fПривилегии &7- &#FB5B29&l/donate'
+    height: 0.3
+  - content: '&#FB5B29✈ &fAFK-зона &7- &#FB5B29&l/warp afk'
+    height: 0.3
+  - content: '&fНаш <#FDBE00>сайт</#FB5B29>: &#FB5B29NeiroDev.fun'
+    height: 0.3
+  - content: '&fНаш <#00B2FE>Телеграмм</#0066FE>: &#FB5B29t.me/NeiroDevs'
+    height: 0.3
+  - content: '&fНаш <#5865F2>Дискорд</#3B42A4>: &#FB5B29dsc.gg/NeiroDevv'
+    height: 0.3
+  - content: '&#FB5B29Вайп &fбыл: &#FB5B29(02.07.2026)'
+    height: 0.3
+  - content: '&#FB5B29★ &fПриятной игры! &#FB5B29★'
+    height: 0.3
+  actions: {}

@@ -1,0 +1,13 @@
+region-name: "freezone"
+enter-title: "§6Вы вошли в Афк-Бассейн"  # Title при входе в AFK-зону
+enter-subtitle: "§fСтойте тут и получайте §6награды§f!"  # Subtitle при входе в AFK-зону
+exit-title: "§6Вы вышли из Афк-Бассейна"  # Title при выходе из AFK-зоны
+exit-subtitle: "§fВозвращайся если хочешь получить §6награды§f!"  # Subtitle при выходе из AFK-зоны
+bossbar-message: "§fПолучение награды через: §6%time%"  # Сообщение на BossBar с таймером
+bossbar-color: "YELLOW"  # Цвет BossBar (может быть: BLUE, GREEN, PINK, PURPLE, RED, WHITE, YELLOW)
+bossbar-style: "SOLID"  # Стиль BossBar (может быть: SOLID, SEGMENTED_6, SEGMENTED_10, SEGMENTED_12, SEGMENTED_20)
+timer-interval: 1
+reward-time: 600
+rewards:
+  commands:
+    - "p give %player% 50"

@@ -1,0 +1,14 @@
+location: world_spawn:-8.474:69.789:37.969
+enabled: true
+display-range: 24
+update-range: 24
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&6&lТелепортация в игровой мир'
+    height: 0.3
+  - content: '&#FDBE00&lГ&#FDAA08&lР&#FC9610&lИ&#FC8319&lФ &#FB6F21&l#&#FB5B29&l1'
+    height: 0.3
+  actions: {}

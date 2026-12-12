@@ -1,0 +1,26 @@
+# DonateGamemode — креатив для донатеров с защитой от дюпа
+# Authors: YThome123
+settings:
+  use-permission: neiroutils.donategamemode.use
+  protect-placed-blocks: true
+  block-save-interval: 30
+blacklist-materials:
+- PLAYER_HEAD
+- PLAYER_WALL_HEAD
+- SPAWNER
+- COMMAND_BLOCK
+- CHAIN_COMMAND_BLOCK
+- REPEATING_COMMAND_BLOCK
+- COMMAND_BLOCK_MINECART
+- STRUCTURE_BLOCK
+- STRUCTURE_VOID
+- JIGSAW
+- BARRIER
+- BEDROCK
+- DEBUG_STICK
+- KNOWLEDGE_BOOK
+donategamemode:
+- maksgrieff
+- prohof
+- sabertyu12w3
+- parasnomia

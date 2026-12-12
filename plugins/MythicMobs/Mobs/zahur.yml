@@ -1,0 +1,27 @@
+zahur:
+  Type: VILLAGER
+  Modules:
+    ThreatTable: true
+  AIGoalSelectors:
+  - clear
+  AITargetSelectors:
+  - clear
+  Options:
+    NoAI: true
+    Despawn: false
+    Persistent: true
+    Silent: true
+    PreventOtherDrops: true
+    LockPitch: true
+    Invincible: true
+    Collidable: false
+    PreventRandomEquipment: true
+    PreventJockeyMounts: true
+    MovementSpeed: 0
+    KnockbackResistance: 1
+  Skills:
+  - cancelevent{sync=true} @self ~onAttack
+  - cancelevent{sync=true} @self ~onDamaged
+  - model{mid=zahur;save=true} @self ~onSpawn
+  - model{mid=zahur;save=true} @self ~onLoad
+  - command{c="sudo <trigger.name> codes"} @trigger ~onInteract

@@ -1,0 +1,16 @@
+location: world_spawn:12.363:72.288:6.352
+enabled: true
+display-range: 24
+update-range: 24
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&7[&#FB5B29&lКоды&7]'
+    height: 0.3
+  - content: '&fКликай &#FB5B29&lПКМ &fпо &#FCAA5C&lС&#E4934C&lа&#CD7C3D&lх&#B5642D&lу&#9D4D1D&lр&#9D4D1D&lу&f!'
+    height: 0.3
+  - content: '&fКоды &7нашего &#FB5B29сервера'
+    height: 0.3
+  actions: {}

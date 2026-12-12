@@ -1,0 +1,150 @@
+# Настройки сообщений
+messages:
+  enchantment-not-found: "&6Тёмный маг &8» &cЗачарование не найдено!"
+  player-not-found: "&6Тёмный маг &8» &cИгрок не найден или не в сети!"
+  no-permission: "&6Тёмный маг &8» &cУ вас нет прав для выполнения этой команды!"
+  reloaded: "&6Тёмный маг &8» &aКонфигурация перезагружена!"
+  usage: "&6Тёмный маг &8» &fИспользование:"
+  list-header: "&6Тёмный маг &8» &fДоступные зачарования:"
+  give-usage: "&6Тёмный маг &8» &fИспользование: /neiroenchant give <зачарование> <ник>"
+  give-success: "&6Тёмный маг &8» &aКнига успешно выдана игроку %player%"
+  cant-break-shulker: "&6Телепатия &7» &fЛомать шалкеры &cнельзя"
+
+# Настройки для зачарования Мудрец
+sage-settings:
+  player-exp-percentage: 0.25
+  mob-exp-multiplier: 2.0
+
+# Настройки для зачарования Грабитель
+robber-settings:
+  max-rob-amount: 45000.0
+
+# Конфигурация зачарований
+enchantments:
+  sage:
+    name: "Мудрец"
+    displayName: "&6Чародейская книга"
+    lore:
+      - "&7Мудрец"
+    items:
+      - "WOODEN_SWORD"
+      - "STONE_SWORD"
+      - "IRON_SWORD"
+      - "GOLDEN_SWORD"
+      - "DIAMOND_SWORD"
+      - "NETHERITE_SWORD"
+      - "WOODEN_AXE"
+      - "STONE_AXE"
+      - "IRON_AXE"
+      - "GOLDEN_AXE"
+      - "DIAMOND_AXE"
+      - "NETHERITE_AXE"
+      - "TRIDENT"
+    give-message: "&6Мудрец &7» &fВам выдана книга"
+
+  lumberjack:
+    name: "Лесоруб"
+    displayName: "&6Чародейская книга"
+    lore:
+      - "&7Лесоруб"
+    items:
+      - "WOODEN_AXE"
+      - "STONE_AXE"
+      - "IRON_AXE"
+      - "GOLDEN_AXE"
+      - "DIAMOND_AXE"
+      - "NETHERITE_AXE"
+    give-message: "&6Лесоруб &7» &fВам выдана книга"
+
+  drill:
+    name: "Бур"
+    displayName: "&6Чародейская книга"
+    lore:
+      - "&7Бур (Копает 3x3)"
+    items:
+      - "NETHERITE_PICKAXE"
+      - "NETHERITE_SHOVEL"
+      - "NETHERITE_AXE"
+      - "DIAMOND_PICKAXE"
+      - "DIAMOND_SHOVEL"
+      - "DIAMOND_AXE"
+      - "IRON_PICKAXE"
+      - "IRON_SHOVEL"
+      - "IRON_AXE"
+      - "GOLDEN_PICKAXE"
+      - "GOLDEN_SHOVEL"
+      - "GOLDEN_AXE"
+      - "STONE_PICKAXE"
+      - "STONE_SHOVEL"
+      - "STONE_AXE"
+      - "WOODEN_PICKAXE"
+      - "WOODEN_SHOVEL"
+      - "WOODEN_AXE"
+    give-message: "&6Бур &7» &fВам выдана книга"
+
+  telepathy:
+    name: "Телепатия"
+    displayName: "&6Чародейская книга"
+    lore:
+      - "&7Телепатия (Перемещает сломанные блоки в инвентарь)"
+    items:
+      - "NETHERITE_PICKAXE"
+      - "NETHERITE_SHOVEL"
+      - "NETHERITE_AXE"
+      - "DIAMOND_PICKAXE"
+      - "DIAMOND_SHOVEL"
+      - "DIAMOND_AXE"
+      - "IRON_PICKAXE"
+      - "IRON_SHOVEL"
+      - "IRON_AXE"
+      - "GOLDEN_PICKAXE"
+      - "GOLDEN_SHOVEL"
+      - "GOLDEN_AXE"
+      - "STONE_PICKAXE"
+      - "STONE_SHOVEL"
+      - "STONE_AXE"
+      - "WOODEN_PICKAXE"
+      - "WOODEN_SHOVEL"
+      - "WOODEN_AXE"
+    give-message: "&6Телепатия &7» &fВам выдана книга"
+
+  lightner:
+    name: "Светлячок"
+    displayName: "&6Чародейская книга"
+    lore:
+      - "&7Светлячок (Подсвечивает игрока при ударе)"
+    items:
+      - "NETHERITE_SWORD"
+      - "NETHERITE_AXE"
+      - "DIAMOND_SWORD"
+      - "DIAMOND_AXE"
+      - "IRON_SWORD"
+      - "IRON_AXE"
+      - "GOLDEN_SWORD"
+      - "GOLDEN_AXE"
+      - "STONE_SWORD"
+      - "STONE_AXE"
+      - "WOODEN_SWORD"
+      - "WOODEN_AXE"
+    give-message: "&6Светлячок &7» &fВам выдана книга"
+
+  robber:
+    name: "Грабитель"
+    displayName: "&6Чародейская книга"
+    lore:
+      - "&7Грабитель (Крадет деньги у убитых игроков)"
+    items:
+      - "WOODEN_SWORD"
+      - "STONE_SWORD"
+      - "IRON_SWORD"
+      - "GOLDEN_SWORD"
+      - "DIAMOND_SWORD"
+      - "NETHERITE_SWORD"
+      - "WOODEN_AXE"
+      - "STONE_AXE"
+      - "IRON_AXE"
+      - "GOLDEN_AXE"
+      - "DIAMOND_AXE"
+      - "NETHERITE_AXE"
+      - "TRIDENT"
+    give-message: "&6Грабитель &7» &fВам выдана книга"

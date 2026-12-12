@@ -1,0 +1,425 @@
+menu_title: "§fꈁꀀꈂꌑꈂꀁ§0ꈃꄅ"
+open_command: auto_gen_a09eaed3
+size: 54
+items:
+  'a':
+    material: "basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGYyYTUxNzM4NzkwNDMyOTAxNmE4ZTI1NmM0YjU1MTkyYTZjOWIxNzIwZTQ5YjVhNDQwMTkyNzZjOWMyZmJiMyJ9fX0="
+    slot: 41
+    display_name: "&e&lПасхальное яйцо"
+    lore:
+      - "&cПроклятие утраты "
+      - "&cКогда во второй руке:"
+      - "&e+2.5 к урону"
+      - "&e+6.5 к стойкости"
+      - ""
+      - "&7=========================="
+      - ""
+      - "&7Доступно в наборе: &f&lRABBIT "
+      - ""
+  'b':
+    material: ARROW
+    slot: 45
+    display_name: "&6Назад"
+    model_data: 10002
+    click_commands:
+      - '[openguimenu] shop'
+  'c':
+    material: "basehead-ewogICJ0aW1lc3RhbXAiIDogMTY2NzAwNTExMDk4MCwKICAicHJvZmlsZUlkIiA6ICI1YjcyYmU5MGZiYjg0OGNiODFiZTNhMGVlNmNlOGUzZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJHb3JuZSIsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yZTlhYzBjYzA1ZjUyODA1MTBmOTE2NzIxZDc4ODI5NTVjNjgzMTRjODkxNzBkZTgzNWQzZDMxNjQwNjAzZTliIgogICAgfQogIH0KfQ=="
+    slot: 39
+    display_name: "&c&lГолова Дракулы"
+    lore:
+      - "&cПроклятие утраты "
+      - ""
+      - "&7Вампиризм"
+      - ""
+      - "&7При экипировке в левой руке:"
+      - "&9 +8 Макс. здоровье"
+      - "&9 +4.5 Броня"
+      - "&9 +2 Урон атаки"
+      - ""
+      - "&7=========================="
+      - ""
+      - "&7Доступно в наборе: &4&lDRACULA "
+      - ""
+  'd':
+    material: "basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTg5ZTgwNWJkNmYxNmVjYzI0NTJhZGQxOGU4Zjg2YTIxN2RlNjZmYjRiY2U0MTkwNDZmMWI5NjExYWJkOGYifX19"
+    slot: 42
+    display_name: "&a&lГолова Гидры"
+    lore:
+      - "&cПроклятие утраты "
+      - ""
+      - "&7При экипировке в левой руке:"
+      - "&9 +10 Макс. здоровье"
+      - "&9 +5 Броня"
+      - "&9 +20% Скорость передвижения"
+      - ""
+      - "&7=========================="
+      - ""
+      - "&7Доступно в наборе: &2&lHYDRA "
+      - ""
+  'e':
+    material: PLAYER_HEAD
+    slot: 13
+    display_name: "&9&lШар Воды"
+    lore:
+      - "&cПроклятие утраты "
+      - ""
+      - "&7Когда во второй руке"
+      - "&7При нажатии SHIFT:"
+      - "&7Подводное дыхание (01:00)"
+      - "&7Грация дельфина (00:10)"
+      - ""
+      - "&7При экипировке в левой руке:"
+      - "&9 +12 Макс. здоровье"
+      - "&9 +30% Скорость передвижения"
+      - ""
+      - "&7==================="
+      - ""
+      - "&fЦена: &6319 &fꐃ"
+      - ""
+    model_data: 5005
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '219'
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 319'
+      - '[console] cashback give %player_name% 319'
+      - '[console] ik give шар_воды %player_name%'
+      - '[refresh]'
+  'f':
+    material: PLAYER_HEAD
+    slot: 14
+    display_name: "&6&lШар Земли"
+    lore:
+      - "&cПроклятие утраты "
+      - ""
+      - "&7Когда во второй руке"
+      - "&7При нажатии SHIFT:"
+      - "&7Спешка II (00:08)"
+      - ""
+      - "&7При экипировке в левой руке:"
+      - "&9 +2 Сопротивление отбрасыванию"
+      - "&9 +4 Прочность брони"
+      - "&9 +4.5 Броня"
+      - ""
+      - "&7==================="
+      - ""
+      - "&fЦена: &6399 &fꐃ"
+      - ""
+    model_data: 5002
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '189'
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 399'
+      - '[console] cashback give %player_name% 399'
+      - '[console] ik give шар_земли %player_name%'
+      - '[refresh]'
+  'g':
+    material: "basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjZkNDI3YTg5YzRjYmZkOTk4ODI2YzY0MjViNjNiZmM3ZmJkMmVkZjgxZWI3ZjUyODE4NmJlNjZjNTQ1ZTc5In19fQ=="
+    slot: 48
+    display_name: "&f&lШАР БОГА"
+    lore:
+      - "&cПроклятие утраты "
+      - "&7Когда во второй руке"
+      - "&7При нажатии SHIFT:"
+      - "&7Сопротивление III (00:06)"
+      - ""
+      - "&7При экипировке в левой руке:"
+      - "&9 +3 Броня"
+      - "&9 +2.7 Урон атаки"
+      - "&9 +25% Скорость передвижения"
+      - ""
+      - "&7=========================="
+      - ""
+      - "&7Доступно в наборе: &6&lGOD "
+      - ""
+  'h':
+    material: CLOCK
+    slot: 53
+    display_name: "&6ИНФОРМАЦИЯ"
+    lore:
+      - ""
+      - "&fВаш баланс: &6%playerpoints_points_formatted% &fꐃ"
+      - ""
+      - "&7Пополнить баланс можно"
+      - "&7на сайте: &6NeiroDev.fun"
+    model_data: 10001
+  'i':
+    material: PLAYER_HEAD
+    slot: 12
+    display_name: "&c&lШар Огня"
+    lore:
+      - "&cПроклятие утраты "
+      - ""
+      - "&7Когда в руке"
+      - "&7Огнеупорность"
+      - ""
+      - "&7При экипировке в левой руке:"
+      - "&9 +0.3 Скорость атаки"
+      - "&9 +4 Макс. здоровье"
+      - "&9 +2.5 Урон атаки"
+      - ""
+      - "&7==================="
+      - ""
+      - "&fЦена: &6259 &fꐃ"
+      - ""
+    model_data: 5003
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '199'
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 259'
+      - '[console] cashback give %player_name% 259'
+      - '[console] ik give шар_огня %player_name%'
+      - '[refresh]'
+  'j':
+    material: "basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGNhMDNmN2U2Mzg1MTJjNzBhNDRjNDI5OTQyZTc4YzM2YTNkYWY5ZDBhNTMyOThhOWU4NjYyYzJiNjMyZTEyOSJ9fX0="
+    slot: 40
+    display_name: "&8&lШар BUNNY"
+    lore:
+      - "&cПроклятие утраты "
+      - ""
+      - "&7Огнестойкость"
+      - ""
+      - "&7При экипировке в левой руке:"
+      - "&9 +3.9 Броня"
+      - "&9 +21% Скорость передвижения"
+      - ""
+      - "&7=========================="
+      - ""
+      - "&7Доступно в наборе: &0&lBUNNY "
+      - ""
+  'k':
+    material: "basehead-ewogICJ0aW1lc3RhbXAiIDogMTY0MDM0NTUwMTk5MSwKICAicHJvZmlsZUlkIiA6ICI2MmJiNjAyZjE0Nzk0NzZiYjlkMmQ0MWZiNDc0NDA1YSIsCiAgInByb2ZpbGVOYW1lIiA6ICJTb2NpYWxpc21vIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzJjMTYyYzE2ZTAxNDMzYjNkYTY2NzRkNjQyYzNlYWI0YmU5ZTZkNzFlMjBhMzMyNTU2NGM0ZDAzYTgxMjYwNmEiCiAgICB9LAogICAgIkNBUEUiIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzIzNDBjMGUwM2RkMjRhMTFiMTVhOGIzM2MyYTdlOWUzMmFiYjIwNTFiMjQ4MWQwYmE3ZGVmZDYzNWNhN2E5MzMiCiAgICB9CiAgfQp9"
+    slot: 38
+    display_name: "&6&lТигринная голова"
+    lore:
+      - "&cПроклятие утраты "
+      - "&cКогда во второй руке:"
+      - "&6+2.5 к урону"
+      - "&6+25% к скорости"
+      - "&6+1 здоровье"
+      - ""
+      - "&7=========================="
+      - ""
+      - "&7Доступно в наборе: &6&lTIGER "
+      - ""
+  'l':
+    material: PLAYER_HEAD
+    slot: 31
+    display_name: "&f&lШар Воздуха"
+    lore:
+      - "&cПроклятие утраты "
+      - ""
+      - "&7Когда во второй руке"
+      - "&7При нажатии SHIFT:"
+      - "&7Левитация II (00:08)"
+      - ""
+      - "&7При экипировке в левой руке:"
+      - "&9 +1.5 Отбрасывание атаки"
+      - "&9 +2.3 Урон атаки"
+      - "&9 +35% Скорость передвижения"
+      - ""
+      - "&7==================="
+      - ""
+      - "&fЦена: &6259 &fꐃ"
+      - ""
+    model_data: 5001
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '199'
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 259'
+      - '[console] cashback give %player_name% 259'
+      - '[console] ik give шар_воздуха %player_name%'
+      - '[refresh]'
+  'm':
+    material: PLAYER_HEAD
+    slot: 23
+    display_name: "&5&lШар Хаоса"
+    lore:
+      - "&cПроклятие утраты "
+      - ""
+      - "&7Когда во второй руке"
+      - "&7При нажатии SHIFT:"
+      - "&7В радиусе 8 блоков"
+      - "&7Слабость II (00:10)"
+      - ""
+      - "&7При экипировке в левой руке:"
+      - "&9 +0.4 Скорость атаки"
+      - "&9 -10 Макс. здоровье"
+      - "&9 +2.5 Броня"
+      - "&9 +3 Урон атаки"
+      - ""
+      - "&7==================="
+      - ""
+      - "&fЦена: &6399 &fꐃ"
+      - ""
+    model_data: 5007
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '249'
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 399'
+      - '[console] cashback give %player_name% 399'
+      - '[console] ik give шар_хаоса %player_name%'
+      - '[refresh]'
+  'n':
+    material: "basehead-ewogICJ0aW1lc3RhbXAiIDogMTY1OTg5MTQyNjYxMiwKICAicHJvZmlsZUlkIiA6ICJlMTI0Zjg0ZWExY2Y0YzBmYjUyOTUwMWNmZTYyNzM4ZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJibG94bWFzdGVyMjAwMCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9kMDY1YjQ5NTc3N2JhODQyZDIyZGNhNjYzZTlmNzk2MTdkOGJkOWI5ODNkNDI0ZTM2ZGQ3ZDk5MzA0YmEyNTA4IgogICAgfQogIH0KfQ=="
+    slot: 37
+    display_name: "&6&lШар Д.Хелпера"
+    lore:
+      - "&cПроклятие утраты "
+      - "&7+7.0 к здоровью"
+      - "&7+0.6 к скорости атаки"
+      - "&7+3 к стойкости"
+      - ""
+      - "&7=========================="
+      - ""
+      - "&7Доступно в наборе: &6&lDHELPER "
+      - ""
+  'o':
+    material: "basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWRhMjgxM2Q0ZjVhY2Q2OWVkNTkwYzFkOGE0NDJiNTk1NTE5ZGNiYzBlMTcxOThhZGZhYWFhZjE1Zjg5YjAifX19"
+    slot: 43
+    display_name: "&2&lГолова Кобры"
+    lore:
+      - "&cПроклятие утраты "
+      - ""
+      - "&7Когда во второй руке:"
+      - "&7 &a+3.0 к Урону"
+      - "&7 &a+20% к Скорости атаки"
+      - "&7 &a+2.5 к Стойкости"
+      - "&7 &aОтравляет врагов ядом "
+      - ""
+      - "&7=========================="
+      - ""
+      - "&7Доступно в наборе: &2&lCOBRA "
+      - ""
+  'p':
+    material: "basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmU3OGM0NzYyNjc0ZGRlOGIxYTVhMWU4NzNiMzNmMjhlMTNlN2MxMDJiMTkzZjY4MzU0OWIzOGRjNzBlMCJ9fX0="
+    slot: 50
+    display_name: "&b&lГолова Пегаса"
+    lore:
+      - "&cПроклятие утраты "
+      - "&b&lПри нажатии SHIFT: "
+      - "&b&lВы получаете СКОРОСТЬ III (0:10)"
+      - ""
+      - "&7При экипировке в левой руке:"
+      - "&9 +7 Макс. здоровье"
+      - "&9 +0.2 Скорость атаки"
+      - "&9 +3.5 Броня"
+      - "&9 +2.5 Урон атаки"
+      - ""
+      - "&7=========================="
+      - ""
+      - "&7Доступно в наборе: &6&lPEGAS "
+      - ""
+  'q':
+    material: PLAYER_HEAD
+    slot: 21
+    display_name: "&e&lШар Света"
+    lore:
+      - "&cПроклятие утраты "
+      - ""
+      - "&7Когда во второй руке"
+      - "&7При нажатии SHIFT:"
+      - "&7В радиусе 16 блоков"
+      - "&7Светлячок (01:00)"
+      - ""
+      - "&7При экипировке в левой руке:"
+      - "&9 +3.5 Удача"
+      - "&9 +3 Броня"
+      - "&9 +2 Урон атаки"
+      - ""
+      - "&7==================="
+      - ""
+      - "&fЦена: &6389 &fꐃ"
+      - ""
+    model_data: 5004
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '189'
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 389'
+      - '[console] cashback give %player_name% 389'
+      - '[console] ik give шар_света %player_name%'
+      - '[refresh]'
+  'r':
+    material: PLAYER_HEAD
+    slot: 22
+    display_name: "&d&lШар Порядка"
+    lore:
+      - "&cПроклятие утраты "
+      - ""
+      - "&7Когда во второй руке"
+      - "&7При нажатии SHIFT:"
+      - "&7Регенерация II (00:08)"
+      - ""
+      - "&7При экипировке в левой руке:"
+      - "&9 +20 Макс. здоровье"
+      - "&9 +2 Броня"
+      - "&9 +15% Скорость передвижения"
+      - ""
+      - "&7==================="
+      - ""
+      - "&fЦена: &6299 &fꐃ"
+      - ""
+    model_data: 5006
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '299'
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 299'
+      - '[console] cashback give %player_name% 299'
+      - '[console] ik give шар_порядка %player_name%'
+      - '[refresh]'

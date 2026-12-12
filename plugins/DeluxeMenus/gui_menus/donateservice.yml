@@ -1,0 +1,41 @@
+menu_title: "§fꈁꀀꈂꌆꈂꀁ§0ꈃꄁ"
+open_command: donateservices
+size: 54
+items:
+  'a':
+    material: CHEST
+    slot: 31
+    display_name: "&6Привилегии"
+    click_commands:
+      - '[openguimenu] donate'
+  'b':
+    material: END_CRYSTAL
+    slot: 21
+    display_name: "&6Донат магазин"
+    click_commands:
+      - '[openguimenu] shop'
+  'c':
+    material: ENDER_CHEST
+    slot: 30
+    display_name: "&6Прокачка эндер-честа"
+    click_commands:
+      - '[openguimenu] enderchest'
+  'd':
+    material: ORANGE_SHULKER_BOX
+    slot: 32
+    display_name: "&6Кейсы"
+    click_commands:
+      - '[openguimenu] case'
+  'e':
+    material: SUNFLOWER
+    slot: 23
+    display_name: "&6RW+"
+    click_commands:
+      - '[openguimenu] plusinfo'
+  'f':
+    material: ARROW
+    slot: 45
+    display_name: "&6Назад"
+    model_data: 10002
+    click_commands:
+      - '[openguimenu] menu'

@@ -1,0 +1,50 @@
+# NeiroUtilsRW — хелпер прочего и тд
+# Authors: YThome123
+
+settings:
+  placeholders:
+    grief-number: 1
+    name-format: '<#FDBE00>&lГРИФ #%value%</#FB5B29>'
+  command-blocking:
+    min-tps: 16.5
+    blocked-commands:
+    - fly
+    - god
+    - invsee
+    messages:
+    - '&6NeiroDev &8» &c⚠ На сервер идёт большая нагрузка'
+    - '&6NeiroDev &8» &7Команда временно отключена'
+ntifly:
+  fly-enable: true
+  disabled-message: '&cПолёт отключен на сервере!'
+netherite-knockback:
+  enable: true
+ender-crystal:
+  enable: true
+tps:
+  interval: 280
+  log-to-console: false
+  message-format: '&8(&6SC&8) &6grief-1 (rank)&7CONSOLE &8» &fTPS: &a&l%tps%'
+  no-permission: '&8(&6SC&8) &6grief-1 (rank)&7CONSOLE &8» &cУ вас нет прав на использование
+    этой команды!'
+  tps-thresholds:
+    high: 19.0
+    medium: 18.0
+messages:
+  message-format: '&8(&6SC&8) &6grief-1 &r%vault_prefix% %player% &7» &a%message%'
+  message-deny: '&6StaffChat &7» &cНедостаточно прав на использование данной команды!'
+  message-usage: '&6StaffChat &7» &cИспользуйте: /sc ''сообщение'''
+  message-no-console: '&6StaffChat &7» &cЭту команду могут использовать только игроки!'
+  problem-message: '&6StaffChat &7» &fВ сообщении должно быть хотя бы одно слово или
+    символ.'
+  console-message: '&8(&6SC&8) &6grief-1 &7CONSOLE &7» &a%message%'
+chat:
+  allow-console: false
+  log-messages-to-console: true
+spec-title: '&x&F&F&0&0&0&0&lСРОЧНО'
+spec-subtitle: '&fПосмотри в чат, игрок просит спек!'
+spec-repeatCount: 3
+spec-message: '&6Спек &7» &c%player% просит спек! Наведись на это сообщение и телепортируйся
+  к нему.'
+spec-hoverCommand: '&fТелепортация к &6%player%'
+spec-playerMessage: '&6Спек &7» &aЗаявка на спек успешно отправлена!'

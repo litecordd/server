@@ -1,0 +1,111 @@
+npc-snowman:
+  Type: VILLAGER
+  Modules:
+    ThreatTable: true
+  AIGoalSelectors:
+  - clear
+  AITargetSelectors:
+  - clear
+  Options:
+    NoAI: true
+    Despawn: false
+    Persistent: true
+    Silent: true
+    PreventOtherDrops: true
+    LockPitch: true
+    Invincible: true
+    Collidable: false
+    PreventRandomEquipment: true
+    PreventJockeyMounts: true
+    MovementSpeed: 0
+    KnockbackResistance: 1
+  Skills:
+  - cancelevent{sync=true} @self ~onAttack
+  - cancelevent{sync=true} @self ~onDamaged
+  - model{mid=snowman_nyyy;save=true} @self ~onSpawn
+  - model{mid=snowman_nyyy;save=true} @self ~onLoad
+  - command{c="sudo <trigger.name> quest2"} @trigger ~onInteract
+
+npc-santaclaus:
+  Type: VILLAGER
+  Modules:
+    ThreatTable: true
+  AIGoalSelectors:
+  - clear
+  AITargetSelectors:
+  - clear
+  Options:
+    NoAI: true
+    Despawn: false
+    Persistent: true
+    Silent: true
+    PreventOtherDrops: true
+    LockPitch: true
+    Invincible: true
+    Collidable: false
+    PreventRandomEquipment: true
+    PreventJockeyMounts: true
+    MovementSpeed: 0
+    KnockbackResistance: 1
+  Skills:
+  - cancelevent{sync=true} @self ~onAttack
+  - cancelevent{sync=true} @self ~onDamaged
+  - model{mid=santa_claus;save=true} @self ~onSpawn
+  - model{mid=santa_claus;save=true} @self ~onLoad
+  - command{c="sudo <trigger.name> quest1"} @trigger ~onInteract
+
+npc-pechenka:
+  Type: VILLAGER
+  Modules:
+    ThreatTable: true
+  AIGoalSelectors:
+  - clear
+  AITargetSelectors:
+  - clear
+  Options:
+    NoAI: true
+    Despawn: false
+    Persistent: true
+    Silent: true
+    PreventOtherDrops: true
+    LockPitch: true
+    Invincible: true
+    Collidable: false
+    PreventRandomEquipment: true
+    PreventJockeyMounts: true
+    MovementSpeed: 0
+    KnockbackResistance: 1
+  Skills:
+  - cancelevent{sync=true} @self ~onAttack
+  - cancelevent{sync=true} @self ~onDamaged
+  - model{mid=gingerbread_man;save=true} @self ~onSpawn
+  - model{mid=gingerbread_man;save=true} @self ~onLoad
+  - command{c="sudo <trigger.name> quest3"} @trigger ~onInteract
+
+bone_scaled_x2:
+  Type: VILLAGER
+  Modules:
+    ThreatTable: true
+  AIGoalSelectors:
+  - clear
+  AITargetSelectors:
+  - clear
+  Options:
+    NoAI: true
+    Despawn: false
+    Persistent: true
+    Silent: true
+    PreventOtherDrops: true
+    LockPitch: true
+    Invincible: true
+    Collidable: false
+    PreventRandomEquipment: true
+    PreventJockeyMounts: true
+    MovementSpeed: 0
+    KnockbackResistance: 1
+  Skills:
+  - cancelevent{sync=true} @self ~onAttack
+  - cancelevent{sync=true} @self ~onDamaged
+  - model{mid=bone_scaled_x2;save=true} @self ~onSpawn
+  - model{mid=bone_scaled_x2;save=true} @self ~onLoad
+  - command{c="sudo <trigger.name> growgarden"} @trigger ~onInteract

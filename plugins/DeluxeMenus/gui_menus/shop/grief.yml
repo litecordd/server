@@ -1,0 +1,357 @@
+menu_title: "§fꈁꀀꈂꍆꈂꀁ§0ꈃꄅ"
+size: 54
+items:
+  'назад':
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+      - '[openguimenu] shop'
+
+  'информация':
+    material: CLOCK
+    model_data: 10001
+    slot: 53
+    display_name: '&6ИНФОРМАЦИЯ'
+    lore:
+      - ''
+      - '&f Ваш баланс: &6%playerpoints_points_formatted% &fꐃ'
+      - ''
+      - '&7Пополнить баланс можно'
+      - '&7на сайте: &6NeiroDev.fun'
+  'пульс':
+    material: FIREWORK_STAR
+    slot: 40
+    display_name: '&5&lТёмный Пульс'
+    lore:
+      - ''
+      - '&7Когда во второй руке:'
+      - '&7При нажатии на SHIFT:'
+      - '&9В радиусе 16 блоков'
+      - '&9Будут ослеплены все сущности'
+      - ''
+      - '&fЦена:&6 320 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 320'
+      - '[console] cashback give %player_name% 89'
+      - '[console] nirw give item darkpulse %player_name%'
+      - '[refresh]'
+  'крылья_ангела':
+    material: ELYTRA
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 13
+    display_name: '&3&lКрылья Ангела'
+    lore:
+      - '&7Починка '
+      - '&7Шипы '
+      - '&7Прочность V'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена:&6 609 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 409
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 609'
+      - '[console] cashback give %player_name% 609'
+      - '[console] ik give крылья_ангела %player_name%'
+      - '[refresh]'
+
+  'цыганский_щит':
+    material: SHIELD
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 21
+    display_name: '&6Цыганский щит'
+    lore:
+      - '&7Шипы X'
+      - '&9Неразрушаемый'
+      - ''
+      - '&7========================================'
+      - ''
+      - '&fЦена:&6 279 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 149
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 279'
+      - '[console] cashback give %player_name% 279'
+      - '[console] ik give цыганский_щит %player_name%'
+      - '[refresh]'
+
+  'анти_полет':
+    material: FIREWORK_STAR
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 22
+    display_name: '&5Анти Полет'
+    lore:
+      - ''
+      - '&7Когда во второй руке'
+      - '&7При нажатии SHIFT:'
+      - '&9Запрещает полеты в радиусе 16 блоков'
+      - ''
+      - '&7===================================='
+      - ''
+      - '&fЦена:&6 560 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 400
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 560'
+      - '[console] cashback give %player_name% 560'
+      - '[console] nirw give item anti_fly %player_name%'
+      - '[refresh]'
+
+  'супер_ножницы':
+    material: SHEARS
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 23
+    display_name: '&6&lСупер Ножницы &7- &63 &7использований'
+    lore:
+      - '&7Эффективность 25'
+      - '&7Этими ножницами можно &6ломать &7спавнера'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена:&6 270 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 270'
+      - '[console] cashback give %player_name% 270'
+      - '[console] nirw give item shears %player_name%'
+      - '[refresh]'
+
+  'тотем_ведьмы':
+    material: TOTEM_OF_UNDYING
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 30
+    display_name: '&5Тотем Ведьмы'
+    lore:
+      - ''
+      - '&7Сохраняет эффекты'
+      - ''
+      - '&7============================='
+      - ''
+      - '&fЦена:&6 149 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 99
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 149'
+      - '[console] cashback give %player_name% 149'
+      - '[console] nirw give item witch_totem %player_name%'
+      - '[refresh]'
+
+  'свиток_опыта':
+    material: FLOWER_BANNER_PATTERN
+    item_flags: [HIDE_POTION_EFFECTS]
+    slot: 31
+    display_name: '&eСвиток опыта'
+    lore:
+      - ''
+      - '&7  &7||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||  '
+      - '&7  &70 &fꐇ  '
+      - ''
+      - ''
+      - '&9Когда во второй руке:'
+      - '&7  &eСобирает в себя весь опыт'
+      - ''
+      - '&9Когда в основной руке'
+      - '&9При нажатии ПКМ:'
+      - '&7  &eДает вам 5 опыта'
+      - ''
+      - ''
+      - '&7====================================='
+      - ''
+      - '&fЦена:&6 250 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 250'
+      - '[console] cashback give %player_name% 250'
+      - '[console] nirw give item scroll_of_exp %player_name%'
+      - '[refresh]'
+
+  'тотем_драконида':
+    material: TOTEM_OF_UNDYING
+    item_flags: [HIDE_ENCHANTS]
+    enchantments:
+      - SILK_TOUCH;1
+    slot: 32
+    display_name: '&6Тотем Драконида'
+    lore:
+      - ''
+      - '&7Срабатывает, когда'
+      - '&7лежит в инвентаре'
+      - ''
+      - '&7============================='
+      - ''
+      - '&fЦена:&6 159 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 129
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 159'
+      - '[console] cashback give %player_name% 159'
+      - '[console] nirw give item draconid_totem %player_name%'
+      - '[refresh]'
+
+  'золотое_яблоко':
+    material: GOLDEN_APPLE
+    amount: 32
+    slot: 39
+    display_name: '&bЗолотое яблоко'
+    lore:
+      - ''
+      - '&fЦена:&6 129 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 129
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 129'
+      - '[console] cashback give %player_name% 129'
+      - '[console] give %player_name% golden_apple 32'
+      - '[refresh]'
+
+  'зачарованное_золотое_яблоко':
+    material: ENCHANTED_GOLDEN_APPLE
+    slot: 41
+    display_name: '&6Зачарованное золотое яблоко'
+    lore:
+      - ''
+      - '&fЦена:&6 239 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 129
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 239'
+      - '[console] cashback give %player_name% 239'
+      - '[console] give %player_name% enchanted_golden_apple 1'
+      - '[refresh]'
+
+  'ловушка':
+    material: HEART_OF_THE_SEA
+    slot: 49
+    display_name: '&b&lЛовушка'
+    lore:
+      - '&cПроклятие утраты '
+      - ''
+      - '&7При нажатии ПКМ:'
+      - '&9Ставит ловушку вокруг игрока'
+      - ''
+      - '&7====================='
+      - ''
+      - '&fЦена:&6 75 &fꐃ'
+      - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 49
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 75'
+      - '[console] cashback give %player_name% 75'
+      - '[console] nirw give trap trap %player_name%'
+      - '[refresh]'

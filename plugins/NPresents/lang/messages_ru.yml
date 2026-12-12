@@ -1,0 +1,112 @@
+# ====================================
+#  NPresents - Русский язык (ru)
+# ====================================
+
+# --- Общие ---
+prefix: "&6Лето &7» "
+only-players: "&cЭта команда доступна только игрокам."
+
+# --- Сообщения ---
+rejoin-to-start: "&cПерезайди чтобы начать отсчёт!"
+successfully-cleared: "&aБаза данных успешно очищена!"
+give-usage: "Использование &f/nPresent give <player> <command>"
+usage: "&f/nPresent &egive/edit/clear/reload/setcoords/basehead/search/test/list"
+no-perm: "&cНедостаточно прав"
+reloaded: "&aКонфиг был перезагружен!"
+cant-break: "&fНеобходимо отыграть еще &6%time% &fперед сбором яйца"
+edit-canceled: "&aРедактирование было выключено!"
+edit-enabled: "&aРедактирование включено! Сломай яйцо чтобы удалить."
+present-removed: "&aРакушка удалена!"
+present-placed: "&aРакушка установлена на &fx=%x% y=%y% z=%z%"
+already-collected: "&cВы уже собирали эту ракушку! (%playerPresents%/%totalPresents%)"
+coords-set: "&aРакушка установлена: &fx=%x% y=%y% z=%z%"
+set-coords-enabled: "&aНажмите ПКМ по блоку для установки. Команда: &f%command%"
+set-coords-cancel: "&eУстановка координат отменена."
+head-info: "&fЯйцо: &ex=%x% y=%y% z=%z%"
+final-reward-message:
+  - "&6&l┌"
+  - "&6&l| &6Вы собрали все ракушки!"
+  - "&6&l| &fВаша награда:"
+  - "&6&l|  &e3 летних кейса!"
+  - "&6&l└"
+
+# --- Награда ---
+reward-title: "&6&lВы нашли ракушку!"
+reward-subtitle: "&fСобрано %playerPresents% ракушек из %totalPresents%"
+reward-message:
+  - "&6&l┌"
+  - "&6&l| &6Вы нашли ракушку!"
+  - "&6&l| &fВаша награда:"
+  - "&6&l|  &e50 рилликов!"
+  - "&6&l└"
+
+# --- Предмет ---
+present-name: "&6Ракушка"
+present-lore:
+  - "&fПри ломании будет использована команда:"
+  - "&6%command%"
+  - "&fСчастливого &6Лета&f!"
+
+# --- Формат времени ---
+time-days: "дней"
+time-hours: "часов"
+time-minutes: "минут"
+time-seconds: "секунд"
+
+# --- Команда give ---
+player-not-online: "&cИгрок &f%player% &cне в сети."
+egg-given: "&aЯйцо выдано игроку &f%player% &aс командой: &f%command%"
+
+# --- Команда basehead ---
+basehead-hold: "&cДержите голову игрока (Player Head) в основной руке!"
+basehead-no-texture: "&cУ этой головы нет текстуры."
+basehead-texture: "&aТекстура головы:"
+basehead-match: "&a✔ Текстура совпадает с настроенной."
+basehead-no-match: "&c✘ Текстура НЕ совпадает с настроенной."
+
+# --- Команда search ---
+search-usage: "&cИспользование: /nPresent search [радиус] [minY] [maxY]"
+search-example: "&7Пример: /nPresent search 500 0 255"
+search-min-max-error: "&cminY не может быть больше maxY!"
+search-no-texture: "&cТекстура не задана в config.yml!"
+search-started: "&eПоиск яиц в радиусе &f%radius% &e(Y: &f%minY%&e-&f%maxY%&e)..."
+search-wait: "&7Это может занять некоторое время..."
+search-not-found: "&eЯйца не найдены в указанной области."
+search-found: "&aНайдено &f%count% &aяиц:"
+search-entry: "&f  x=%x% y=%y% z=%z% %status%"
+search-has-cmd: "&a[есть cmd]"
+search-no-cmd: "&c[нет cmd]"
+search-more: "&7... и ещё %count%."
+
+# --- Команда test ---
+test-animation-still-playing: "&7Анимация ещё проигрывается, подождите..."
+test-playing-animation: "&7[ТЕСТ] Проигрывается анимация: &e%type%"
+test-playing-config-animation: "&7[ТЕСТ] Проигрывается анимация из конфига: &e%type%"
+test-title: "&6&l[ТЕСТ]"
+test-subtitle: "&7Предпросмотр анимации"
+test-available-animations: "&aДоступные типы анимаций:"
+test-total-animations: "&7Всего: &f%count% &7анимаций"
+test-disabled: "&cТестовый режим выключен."
+test-already-off: "&7Тестовый режим уже был выключен."
+test-enabled: "&aТестовый режим включен! Анимация: &e%type%"
+test-enabled-config: "&aТестовый режим включен! Используется анимация из конфига."
+test-unknown-animation: "&cНеизвестная анимация: &f%type%"
+test-use-list: "&7Используйте &f/nPresent test list &7чтобы увидеть все типы."
+test-hint-break: "&7Сломайте любое яйцо для теста. Награды не будут выданы."
+test-hint-unlimited: "&7Можно ломать одно яйцо неограниченно."
+
+# --- Команда list ---
+list-header: "&6&l══════ Список яиц ══════"
+list-empty: "&eНет установленных яиц."
+list-entry: "&e%num%. &fx=%x% y=%y% z=%z% &7(%world%)"
+list-footer: "&6&lВсего: &f%count% яиц"
+
+# --- Админ ПКМ ---
+admin-head-base: "&7Текстура: &f%texture%"
+admin-head-command: "&7Команда: &f%command%"
+admin-texture-match: "&a✔ Текстура совпадает с конфигом."
+admin-texture-no-match: "&c✘ Текстура НЕ совпадает с конфигом."
+
+# --- Команда setcoords ---
+setcoords-usage: "&fИспользование: &e/nPresent setcoords <команда>"
+setcoords-hint: "&7Затем нажмите ПКМ по блоку для размещения яйца."

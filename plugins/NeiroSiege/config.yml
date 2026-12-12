@@ -1,0 +1,108 @@
+# ╔═══════════════════════════════════════════════════════════╗
+# ║          NeiroSiege - Configuration File                 ║
+# ║          Minecraft Siege Event Plugin                    ║
+# ║          Based on WhiteMansion Event System              ║
+# ╚═══════════════════════════════════════════════════════════╝
+# 
+# ─── Настройки Миров ──────────────────────────────────────────
+schedule:
+  enabled: true
+  day: SATURDAY
+  time: '17:30'
+  timezone: Europe/Moscow
+settings:
+  world_name: mansion
+  min_players: 1
+  max_players: 140
+  time: {}
+  spawn_cord: {}
+  end_cord:
+    world: world_spawn
+    x: 0.5
+    y: 69.0
+    z: 0.5
+timers:
+  recruit: 60
+  reward_phase: 60
+locations:
+  lobby:
+    world: mansion
+    x: -4.702
+    y: 66.82712
+    z: 1997.02
+    yaw: 0.0
+    pitch: 0.0
+  exit:
+    world: world_spawn
+    x: 0.337
+    y: 65.0
+    z: 0.453
+    yaw: 0.0
+    pitch: 0.0
+bossbar:
+  recruiting:
+    title: '&5Защита Особняка &8| &fНабор игроков &8(&6%joined% &8/ &6%limit_players%&8)
+      &7| &5/siege join'
+    color: PURPLE
+  rewarding:
+    title: '&5Защита особняка &8| &fПолучите свою награду &8| &5/siege'
+    color: PURPLE
+waves:
+  lvl1:
+    title: '&5Защита особняка &8| &fОтразите первую волну гоблинов'
+    bar_color: PURPLE
+    mob_type: HUSK
+    kills_required: 3
+    start_commands:
+    - mm mobs spawn gp2_goblin_archer 3 mansion,-4.702,66.82712,1997.020
+  lvl2:
+    title: '&5Защита особняка &8| &fОтразите вторую волну гоблинов'
+    bar_color: PURPLE
+    mob_type: HUSK
+    kills_required: 5
+    start_commands:
+    - mm mobs spawn gp2_goblin_archer 3 mansion,-4.702,66.82712,1997.020
+    - mm mobs spawn gp2_goblin_shaman 2 mansion,-4.702,66.82712,1997.020
+  lvl3:
+    title: '&5Защита особняка &8| &fОтразите третью волну гоблинов'
+    bar_color: PURPLE
+    mob_type: HUSK
+    kills_required: 5
+    start_commands:
+    - mm mobs spawn gp2_goblin_archer 3 mansion,-4.702,66.82712,1997.020
+    - mm mobs spawn gp2_goblin_shaman 2 mansion,-4.702,66.82712,1997.020
+  boss:
+    title: '&5Защита особняка &8| &fОдолейте Вождя гоблинов в центре'
+    bar_color: PURPLE
+    mob_type: HUSK
+    kills_required: 1
+    start_commands:
+    - mm mobs spawn gp2_goblin_king 1 mansion,-4.702,66.82712,1997.020
+rewards:
+  menu_title: '&5Защита Особняка'
+  menu_size: 54
+  editor_title: '&5&lРедактор предметов'
+messages:
+  usage: '&5Защита Особняка &7» &7Нет доступных наград'
+  usage_admin: '&5Защита Особняка &7» &fИспользование: /siege admin <edit|start|stop|reload>'
+  only_players: '&5Защита Особняка &7» &fТолько игроки могут использовать эту команду.'
+  event_not_running: '&5Защита Особняка &7» &cДождитесь начала ивента!'
+  already_running: '&5Защита Особняка &7» &fИвент защиты особняка уже запущен.'
+  event_full: '&5Защита Особняка &7» &fИвент переполнен игроками.'
+  already_joined: '&5Защита Особняка &7» &cВы уже присоединились к ивенту.'
+  joined_success: '&5Защита Особняка &7» &fВы присоединились к ивенту.'
+  diamond_armor_need: '&5Защита особняка &7» &cВам нужна &bАлмазная Броня или незеритовая&c!'
+  not_enough_players: '&5Защита Особняка &7» &fНедостаточно игроков присоединилось
+    к ивенту.'
+  event_ended: '&5Защита Особняка &7» &fИвент закончился.'
+  event_stopped: '&5Защита Особняка &7» &fИвент был принудительно остановлен.'
+  commands_blocked: '&5Защита Особняка &7» &fКоманды во время ивента отключены!'
+  no_reward_access: '&5Защита Особняка &7» &7Нет доступных наград!'
+  no_reward_dead: '&5Защита Особняка &7» &cИз-за вашей гибели на ивенте, вы не можете
+    получить награду.'
+  already_claimed: '&5Защита Особняка &7» &cВы уже забрали награду!'
+  start_message:
+  - '&5Защита Особняка &7» &fНачалась защита особняка!'
+  - '&5Защита Особняка &7» &6/siege join &fчтобы войти на ивент'
+bossbars: {}
+sailor_cords_round1: {}

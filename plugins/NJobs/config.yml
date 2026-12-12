@@ -1,0 +1,429 @@
+dataBase: "SQLite" # Доступны: SQLite, MySQL, H2, PostgreSQL
+
+host: "localhost"
+port: 3306
+username: "root"
+password: "root"
+jobs: "jobs"
+
+adminMessage:
+  reload: "&6Работы &7» &aКонфиг перезагружен"
+  boostPlayer: "&6Работы &7» &fИгрок &6%player% &fбыл забущен"
+  boostAll: "&6Работы &7» &fВсе игроки были забущены"
+  incTime: "&6Работы &7» &cНеверный формат времени"
+  noOnline: "&6Работы &7» Игрок не онлайн"
+  resetLimits: "&6Работы &7» &aДневные лимиты успешно сброшены"
+
+worldName: "world_spawn"
+mineRegion: "jobs_mine"
+farmRegion: "jobs_farm"
+woodCutterRegion: "jobs_les"
+fishingRegion: "jobs_fish"
+
+woodMessage: "&6Лесопилка &7» &fОсталось &6%left% &fраз"
+notEnoughLevel: "&6Работы &7» &fНеобходим &6%level% уровень &fпрофессии для продажи"
+limitReached: "&6Работы &7» &fВы достигли лимита на продажу предметов"
+notEnoughItems: "&6Работы &7» &fНедостаточно предметов в инвентаре"
+selledItems:
+  - "&6Работы &7» &fВаш текущий опыт работы: &6%exp%"
+  - "&6Работы &7» &fВаш уровень работы: &6%level%"
+  - "&6Работы &7» &fВы продали предметов на сумму &6%price%&f!"
+  - "&6Работы &7» &fВаша премия: &6%bonus%"
+buyerItemDefaultLore:
+  - ""
+  - "  &6Цена продажи &7%price% &fꐂ  "
+  - ""
+
+minBonus: 10
+maxBonus: 25
+
+mineReload: 30
+farmReload: 15
+snowReload: 10
+
+personalBoosterBar: "&aАктивные бустеры: &6x2 &eПерсональный &7(%time%)"
+globalBoosterBar: "&aАктивные бустеры: &6x2 &eГлобальный &7(%time%)"
+
+getMoneyMethod:
+  command: true
+  cmdMessage:
+    - "&6Работы &7» &fВаша зарплата: &6%salary%"
+    - "&6Работы &7» &fВаша премия: &6%bonus%"
+
+
+prices:
+  YAZ_price: 500
+  OKUN_price: 500
+  SHUKA_price: 500
+  PIRANYA_price: 500
+  ERSH_price: 500
+  LESH_price: 500
+  SOM_price: 500
+  KARP_price: 500
+
+  WOOD_price: 4
+
+  COAL_ORE_price: 5
+  DIAMOND_ORE_price: 14
+  EMERALD_ORE_price: 18
+  IRON_ORE_price: 4
+  STONE_price: 0
+  LAPIS_ORE_price: 4
+  REDSTONE_ORE_price: 6
+  GOLD_ORE_price: 8
+
+  WHEAT_price: 2
+  CARROTS_price: 2
+  POTATOES_price: 2
+  BEETROOTS_price: 2
+  MELON_price: 4
+  PUMPKIN_price: 4
+
+mine:
+  title: "<#fabc00>&lГРИФ #1</#f85a28>"
+  scoreboard:
+    - "&r"
+    - " &#f86126ꐁ &fЗолото: &#f86126%gold_ore% шт."
+    - " &#f86823ꐁ &fИзумруды: &#f86823%emerald_ore% шт."
+    - " &#f86f20ꐁ &fАлмазы: &#f86f20%diamond_ore% шт."
+    - " &#f9761dꐁ &fУголь: &#f9761d%coal_ore% шт."
+    - " &#f97d1aꐁ &fЛазурит: &#f97d1a%lapis_ore% шт."
+    - " &#f98317ꐁ &fКамень: &#f98317%stone% шт."
+    - " &#f98b15ꐁ &fЖелезо: &#f98b15 %iron_ore% шт."
+    - " &#f99212ꐀ &fРедстоун: &#f99212 %redstone_ore% шт."
+    - "&7"
+    - " &#f9990fꐁ &fЗарплата: &#f9990f%salary% &fꐂ"
+    - " &#f9a00cꐀ &#f9a00cНе забудь сдать!"
+    - "&7"
+    - "    <#fabc00>&lNeiroDev.fun</#f85a28>"
+    - "&7"
+  items:
+    STONE:
+      material: "STONE"
+      price: 10
+      level: 1
+      slot: 20
+    GRANITE:
+      material: "GRANITE"
+      price: 100
+      level: 2
+      slot: 21
+    DIAMOND:
+      material: "DIAMOND"
+      price: 50
+      level: 3
+      slot: 22
+    LAPIS_ORE:
+      material: "LAPIS_ORE"
+      price: 100
+      level: 4
+      slot: 23
+    IRON_ORE:
+      material: "IRON_ORE"
+      price: 50
+      level: 5
+      slot: 24
+    DIORITE:
+      material: "DIORITE"
+      price: 100
+      level: 1
+      slot: 29
+    OBSIDIAN:
+      material: "OBSIDIAN"
+      price: 50
+      level: 2
+      slot: 30
+    LAPIS_LAZULI:
+      material: "LAPIS_LAZULI"
+      price: 75
+      level: 3
+      slot: 31
+    COAL_ORE:
+      material: "COAL_ORE"
+      price: 50
+      level: 4
+      slot: 32
+    GOLD_ORE:
+      material: "GOLD_ORE"
+      price: 100
+      level: 5
+      slot: 33
+    COAL:
+      material: "COAL"
+      price: 50
+      level: 1
+      slot: 38
+    FLINT:
+      material: "FLINT"
+      price: 100
+      level: 2
+      slot: 39
+    GOLD_INGOT:
+      material: "GOLD_INGOT"
+      price: 270
+      level: 3
+      slot: 40
+    EMERALD_ORE:
+      material: "EMERALD_ORE"
+      price: 50
+      level: 4
+      slot: 41
+    ANCIENT_DEBRIS:
+      material: "ANCIENT_DEBRIS"
+      price: 100
+      level: 5
+      slot: 42
+
+farm:
+  title: "<#fabc00>&lГРИФ #1</#f85a28>"
+  scoreboard:
+    - "&r"
+    - " &#f86126ꐁ &fАрбуз: &#f86126%melon% шт."
+    - " &#f86823ꐁ &fСвекла: &#f86823%beetroots% шт."
+    - " &#f86f20ꐁ &fМорковь: &#f86f20%carrots% шт."
+    - " &#f9761dꐁ &fПшеница: &#f9761d%wheat% шт."
+    - " &#f97d1aꐁ &fКартошка: &#f97d1a%potatoes% шт."
+    - " &#f98317ꐀ &fТыква: &#f98317%pumpkin% шт."
+    - "&7"
+    - " &#f98b15ꐁ &fЗарплата: &#f98b15%salary% &fꐂ"
+    - " &#f99212ꐀ &#f99212Не забудь сдать!"
+    - "&7"
+    - "    <#fabc00>&lNeiroDev.fun</#f85a28>"
+    - "&7"
+  items:
+    GLISTERING_MELON_SLICE:
+      material: "GLISTERING_MELON_SLICE"
+      price: 135
+      level: 1
+      slot: 20
+    MELON:
+      material: "MELON"
+      price: 125
+      level: 2
+      slot: 21
+    POPPED_CHORUS_FRUIT:
+      material: "POPPED_CHORUS_FRUIT"
+      price: 150
+      level: 3
+      slot: 22
+    CAKE:
+      material: "CAKE"
+      price: 400
+      level: 4
+      slot: 23
+    POTATO:
+      material: "POTATO"
+      price: 135
+      level: 5
+      slot: 24
+    POISONOUS_POTATO:
+      material: "POISONOUS_POTATO"
+      price: 500
+      level: 1
+      slot: 29
+    NETHER_WART:
+      material: "NETHER_WART"
+      price: 75
+      level: 2
+      slot: 30
+    PUMPKIN:
+      material: "PUMPKIN"
+      price: 125
+      level: 3
+      slot: 31
+    SUGAR_CANE:
+      material: "SUGAR_CANE"
+      price: 100
+      level: 4
+      slot: 32
+    CARROT:
+      material: "CARROT"
+      price: 85
+      level: 5
+      slot: 33
+    MELON_SEEDS:
+      material: "MELON_SEEDS"
+      price: 32
+      level: 2
+      slot: 39
+    PUMPKIN_SEEDS:
+      material: "PUMPKIN_SEEDS"
+      price: 32
+      level: 3
+      slot: 40
+    BEETROOT_SEEDS:
+      material: "BEETROOT_SEEDS"
+      price: 32
+      level: 4
+      slot: 41
+woodCutter:
+  title: "<#fabc00>&lГРИФ #1</#f85a28>"
+  scoreboard:
+    - "&7"
+    - " &#f86126ꐀ &fДревесина: &#f86126%WOOD% шт."
+    - "&7"
+    - " &#f86823ꐁ &fЗарплата: &#f86823%salary% &fꐂ"
+    - " &#f86f20ꐀ &#f86f20Не забудь сдать!"
+    - "&7"
+    - "    <#fabc00>&lNeiroDev.fun</#f85a28>"
+    - "&7"
+  items:
+    ACACIA_SAPLING:
+      material: "ACACIA_SAPLING"
+      price: 54
+      level: 1
+      slot: 20
+    SPRUCE_SAPLING:
+      material: "SPRUCE_SAPLING"
+      price: 46
+      level: 2
+      slot: 21
+    OAK_SAPLING:
+      material: "OAK_SAPLING"
+      price: 47
+      level: 3
+      slot: 22
+    BIRCH_SAPLING:
+      material: "BIRCH_SAPLING"
+      price: 87
+      level: 4
+      slot: 23
+    JUNGLE_SAPLING:
+      material: "JUNGLE_SAPLING"
+      price: 79
+      level: 5
+      slot: 24
+    ACACIA_LEAVES:
+      material: "ACACIA_LEAVES"
+      price: 13
+      level: 1
+      slot: 29
+    SPRUCE_LEAVES:
+      material: "SPRUCE_LEAVES"
+      price: 11
+      level: 2
+      slot: 30
+    OAK_LEAVES:
+      material: "OAK_LEAVES"
+      price: 9
+      level: 3
+      slot: 31
+    BIRCH_LEAVES:
+      material: "BIRCH_LEAVES"
+      price: 29
+      level: 4
+      slot: 32
+    JUNGLE_LEAVES:
+      material: "JUNGLE_LEAVES"
+      price: 39
+      level: 5
+      slot: 33
+    ACACIA_LOG:
+      material: "ACACIA_LOG"
+      price: 29
+      level: 1
+      slot: 38
+    SPRUCE_LOG:
+      material: "SPRUCE_LOG"
+      price: 23
+      level: 2
+      slot: 39
+    OAK_LOG:
+      material: "OAK_LOG"
+      price: 11
+      level: 3
+      slot: 40
+    BIRCH_LOG:
+      material: "BIRCH_LOG"
+      price: 37
+      level: 4
+      slot: 41
+    JUNGLE_LOG:
+      material: "JUNGLE_LOG"
+      price: 37
+      level: 5
+      slot: 42
+fishing:
+  title: "<#fabc00>&lГРИФ #1</#f85a28>"
+  scoreboard:
+    - "&7"
+    - " &#f86126ꐁ &fОкунь: &#f86126%OKUN% шт."
+    - " &#f86823ꐁ &fПиранья: &#f86823%PIRANYA% шт."
+    - " &#f86f20ꐁ &fЯзь: &#f86f20%YAZ% шт."
+    - " &#f9761dꐁ &fЩука: &#f9761d%SHUKA% шт."
+    - " &#f97d1aꐁ &fЕрш: &#f97d1a%ERSH% шт."
+    - " &#f98317ꐁ &fЛещ: &#f98317%LESH% шт."
+    - " &#f98b15ꐁ &fСом: &#f98b15%SOM% шт."
+    - " &#f99212ꐀ &fКарп: &#f99212%KARP% шт."
+    - "&7"
+    - " &#f9990fꐁ &fЗарплата: &#f9990f%salary% &fꐂ"
+    - " &#f9a00cꐀ &#f9a00cНе забудь сдать!"
+    - "&7"
+    - "    <#fabc00>&lNeiroDev.fun</#f85a28>"
+    - "&7"
+  items:
+    GUNPOWDER:
+      material: "GUNPOWDER"
+      price: 80
+      level: 1
+      slot: 20
+    SPIDER_EYE:
+      material: "SPIDER_EYE"
+      price: 110
+      level: 1
+      slot: 21
+    DRAGON_BREATH:
+      material: "DRAGON_BREATH"
+      price: 1200
+      level: 1
+      slot: 22
+    LIME_WOOL:
+      material: "LIME_WOOL"
+      price: 200
+      level: 1
+      slot: 23
+    PHANTOM_MEMBRANE:
+      material: "PHANTOM_MEMBRANE"
+      price: 150
+      level: 1
+      slot: 24
+    LEATHER:
+      material: "LEATHER"
+      price: 160
+      level: 1
+      slot: 29
+    BLAZE_ROD:
+      material: "BLAZE_ROD"
+      price: 100
+      level: 1
+      slot: 30
+    MAGMA_CREAM:
+      material: "MAGMA_CREAM"
+      price: 120
+      level: 1
+      slot: 31
+    ENDER_EYE:
+      material: "ENDER_EYE"
+      price: 350
+      level: 1
+      slot: 32
+    COBWEB:
+      material: "COBWEB"
+      price: 400
+      level: 1
+      slot: 33
+    BONE:
+      material: "BONE"
+      price: 90
+      level: 1
+      slot: 39
+    NETHER_STAR:
+      material: "NETHER_STAR"
+      price: 10000
+      level: 1
+      slot: 40
+    PUFFERFISH:
+      material: "PUFFERFISH"
+      price: 170
+      level: 1
+      slot: 41

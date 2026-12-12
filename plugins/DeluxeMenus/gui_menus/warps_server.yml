@@ -1,0 +1,58 @@
+menu_title: "§fꈁꀀꈂꌅꈂꀁ§0ꈃꄂ"
+size: 54
+items:
+  'a':
+    material: FISHING_ROD
+    slot: 1
+    display_name: "&7Варп &8- &6fish"
+    click_commands:
+      - '[player] warp fish'
+  'b':
+    material: STONE_AXE
+    slot: 2
+    display_name: "&7Варп &8- &6les"
+    click_commands:
+      - '[player] warp les'
+  'c':
+    material: IRON_PICKAXE
+    slot: 3
+    display_name: "&7Варп &8- &6mine"
+    click_commands:
+      - '[player] warp mine'
+  'd':
+    material: GOLDEN_HOE
+    slot: 4
+    display_name: "&7Варп &8- &6farm"
+    click_commands:
+      - '[player] warp farm'
+  'e':
+    material: SUNFLOWER
+    slot: 5
+    display_name: "&7Варп &8- &6casino"
+    click_commands:
+      - '[player] warp casino'
+  'f':
+    material: CHEST_MINECART
+    slot: 6
+    display_name: "&7Варп &8- &6case"
+    click_commands:
+      - '[player] warp case'
+  'g':
+    material: DIAMOND_SWORD
+    slot: 7
+    display_name: "&7Варп &8- &6pvp"
+    click_commands:
+      - '[player] warp pvp'
+  'h':
+    material: ENDER_EYE
+    slot: 10
+    display_name: "&7Варп &8- &6end"
+    click_commands:
+      - '[player] warp end'
+  'i':
+    material: ARROW
+    slot: 49
+    display_name: "&eВ главное меню"
+    model_data: 10004
+    click_commands:
+      - '[openguimenu] warps'

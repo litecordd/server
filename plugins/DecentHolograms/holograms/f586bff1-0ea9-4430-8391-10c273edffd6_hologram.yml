@@ -1,0 +1,14 @@
+location: world:-972.500:74.600:813.500
+enabled: true
+display-range: 24
+update-range: 24
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '§9§lРедкий Аирдроп: §cЗакрыт'
+    height: 0.3
+  - content: §7Нажмите для активации
+    height: 0.3
+  actions: {}

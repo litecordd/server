@@ -1,0 +1,755 @@
+default_items:
+  gypsy_shield:
+    material: SHIELD
+    name: "&6Цыганский щит"
+    price: 199
+    needLvl: 1
+    count: 1
+    slot: 10
+    commands:
+      - "console;ik give цыганский_щит %player%"
+    lore:
+      - "&7Шипы X"
+      - "&9Неразрушаемый"
+      - " "
+      - "&fЦена:&6 199 &fꐄ"
+      - ""
+    attributes: false
+    enchants: true
+    potions: true
+  sandman_shovel:
+    material: NETHERITE_SHOVEL
+    name: "&6&lЛопата &8Песочника "
+    price: 159
+    needLvl: 1
+    count: 1
+    slot: 11
+    commands:
+      - "console;ik give лопата_песочника %player%"
+    lore:
+      - "&7Эффективность VIII"
+      - "&7Удача III"
+      - "&7Прочность III"
+      - ""
+      - "&fЦена:&6 159 &fꐄ"
+      - ""
+    attributes: true
+    enchants: true
+    potions: true
+  lucky_pickaxe:
+    material: NETHERITE_PICKAXE
+    name: "&5&lВезунчик"
+    price: 149
+    needLvl: 1
+    count: 1
+    slot: 12
+    commands:
+      - "console;ik give кирка_везунчик %player%"
+    lore:
+      - "&7Удача V"
+      - "&7Починка "
+      - "&7Прочность III"
+      - ""
+      - "&fЦена:&6 149 &fꐄ"
+      - ""
+    attributes: true
+    enchants: true
+    potions: true
+  lightner:
+    material: ENCHANTED_BOOK
+    name: "&6Чародейская книга"
+    price: 239
+    needLvl: 1
+    count: 1
+    slot: 13
+    commands:
+      - "console;topkaenchant LIGHTNER_BOOK %player%"
+    lore:
+      - "&7Светлячок (Подсвечивает игрока)"
+      - ""
+      - "&fЦена:&6 239 &fꐄ"
+      - ""
+    attributes: false
+    enchants: true
+    potions: true
+  domer_crossbow:
+    material: CROSSBOW
+    name: "&6Арбалет Домера"
+    price: 249
+    needLvl: 1
+    count: 1
+    slot: 14
+    commands:
+      - "console;ik give арбалет_домера %player%"
+    lore:
+      - "&7Починка "
+      - "&7Тройной выстрел "
+      - "&7Пронзание IV"
+      - "&7Сила V"
+      - "&7Быстрая перезарядка III"
+      - "&7Прочность III"
+      - ""
+      - "&fЦена:&6 249 &fꐄ"
+      - ""
+    attributes: true
+    enchants: true
+    potions: true
+  spider_sense:
+    material: POTION
+    name: "&c&lПаучее Чутьё"
+    price: 259
+    needLvl: 1
+    count: 1
+    slot: 15
+    color: 16711680
+    commands:
+      - "console;ik give паучее_чутьё %player%"
+    lore:
+      - "&9Скорость III (01:00)"
+      - "&9Спешка (00:15)"
+      - "&9Сила III (01:00)"
+      - "&9Тошнота (00:40)"
+      - "&9Огнестойкость (10:00)"
+      - ""
+      - "&fЦена:&6 259 &fꐄ"
+      - ""
+    attributes: false
+    enchants: true
+    potions: true
+  clearic:
+    material: TIPPED_ARROW
+    name: "&f&lКлирик"
+    price: 159
+    needLvl: 1
+    count: 2
+    slot: 16
+    commands:
+      - "console;nitems CLEAR_ARROW %player%"
+      - "console;nitems CLEAR_ARROW %player%"
+    lore:
+      - "&9Очищает все эффекты c врага"
+      - ""
+      - "&fЦена:&6 159 &fꐄ"
+      - ""
+    attributes: false
+    enchants: false
+    potions: true
+  drill:
+    material: ENCHANTED_BOOK
+    name: "&6Чародейская книга"
+    price: 599
+    needLvl: 2
+    count: 1
+    slot: 19
+    commands:
+      - "console;topkaenchant DRILL_BOOK %player%"
+    lore:
+      - "&7Бур (Копает 3х3)"
+      - ""
+      - "&fЦена:&6 599 &fꐄ"
+      - ""
+    attributes: false
+    enchants: true
+    potions: true
+  sekira:
+    material: NETHERITE_AXE
+    name: "&6&lСекира"
+    price: 219
+    needLvl: 2
+    count: 1
+    slot: 20
+    commands:
+      - "console;ik give секира %player%"
+    lore:
+      - "&7Эффективность X"
+      - "&7Удача III"
+      - "&7Прочность III"
+      - ""
+      - "&fЦена:&6 219 &fꐄ"
+      - ""
+    attributes: true
+    enchants: true
+    potions: true
+  anti_fly:
+    material: FIREWORK_STAR
+    name: "&5Анти Полет"
+    price: 739
+    needLvl: 2
+    count: 1
+    slot: 21
+    commands:
+      - "console;nitems ANTI_FLY %player%"
+    lore:
+      - ""
+      - "&7Когда во второй руке"
+      - "&7При нажатии SHIFT:"
+      - "&9Запрещает полеты в радиусе 16 блоков"
+      - ""
+      - "&fЦена:&6 739 &fꐄ"
+      - ""
+    enchants: true
+  bricklayer_pickaxe:
+    material: NETHERITE_PICKAXE
+    name: "&6Кирка Каменщика"
+    price: 149
+    needLvl: 2
+    count: 1
+    slot: 22
+    commands:
+      - "console;ik give кирка_каменщика %player%"
+    lore:
+      - "&7Эффективность X"
+      - "&7Прочность III"
+      - ""
+      - "&fЦена:&6 149 &fꐄ"
+      - ""
+    attributes: true
+    enchants: true
+  bow_cannon:
+    material: BOW
+    name: "&7&lПушечка"
+    price: 359
+    needLvl: 2
+    count: 1
+    slot: 23
+    commands:
+      - "console;ik give пушечка %player%"
+    lore:
+      - "&7Воспламенение "
+      - "&7Бесконечность "
+      - "&7Починка "
+      - "&7Сила V"
+      - "&7Отбрасывание V"
+      - "&7Прочность II"
+      - ""
+      - "&fЦена:&6 359 &fꐄ"
+      - ""
+    enchants: true
+  frostmorn:
+    material: NETHERITE_SWORD
+    name: "&b&lФростморн"
+    price: 1299
+    needLvl: 2
+    count: 1
+    slot: 24
+    commands:
+      - "console;ik give фростморн %player%"
+    lore:
+      - "&7Заговор огня II"
+      - "&7Острота VI"
+      - "&7Прочность III"
+      - "&9Неразрушаемый"
+      - ""
+      - "&fЦена:&6 1299 &fꐄ"
+      - ""
+    attributes: true
+    enchants: true
+  easter_axe:
+    material: NETHERITE_AXE
+    modelData: 101
+    name: "&a&lПасхальный топор"
+    price: 399
+    needLvl: 2
+    count: 1
+    slot: 25
+    commands:
+      - "console;ik give пасхальный_топор %player%"
+    lore:
+      - "&7Заговор огня II"
+      - "&7Острота VI"
+      - "&7Прочность III"
+      - ""
+      - "&fЦена:&6 399 &fꐄ"
+      - ""
+    attributes: true
+    enchants: true
+  farm_ball:
+    material: PLAYER_HEAD
+    headId: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWFmMzI4Yzg3YjA2ODUwOWFjYTk4MzRlZmFjZTE5NzcwNWZlNWQ0ZjA4NzE3MzFiN2IyMWNkOTliOWZkZGMifX19"
+    name: "&aШар огородника"
+    price: 329
+    needLvl: 3
+    count: 1
+    slot: 28
+    commands:
+      - "console;nitems FARM_BALL %player%"
+    lore:
+      - "&7Удача III (На растения)"
+      - ""
+      - "&7Когда во второй руке"
+      - "&7При нажатии SHIFT:"
+      - "&9Выращивает растения вокруг вас"
+      - ""
+      - "&fЦена:&6 329 &fꐄ"
+      - ""
+  enchanted_golden_apple:
+    material: ENCHANTED_GOLDEN_APPLE
+    name: "&6Зачарованное золотое яблоко"
+    price: 129
+    needLvl: 3
+    count: 1
+    slot: 29
+    commands:
+      - "console;give %player% enchanted_golden_apple 1"
+    lore:
+      - ""
+      - "&fЦена:&6 129 &fꐄ"
+      - ""
+  farm_sword:
+    material: NETHERITE_SWORD
+    name: "&6Фарм Меч"
+    price: 379
+    needLvl: 3
+    count: 1
+    slot: 30
+    commands:
+      - "console;ik give фарм_меч %player%"
+    lore:
+      - "&7Добыча V"
+      - "&7Прочность V"
+      - ""
+      - "&fЦена:&6 379 &fꐄ"
+      - ""
+    attributes: true
+    enchants: true
+  water_ball:
+    material: PLAYER_HEAD
+    modelData: 5005
+    name: "&9&lШар Воды"
+    price: 329
+    needLvl: 3
+    count: 1
+    slot: 31
+    commands:
+      - "console;ik give шар_воды %player%"
+    lore:
+      - ""
+      - "&7Когда во второй руке"
+      - "&7При нажатии SHIFT:"
+      - "&7Подводное дыхание (01:00)"
+      - "&7Грация дельфина (00:10)"
+      - ""
+      - "&7При экипировке в левой руке:"
+      - "&9 +30% Скорость передвижения"
+      - "&9 +12 Макс. здоровье"
+      - ""
+      - "&fЦена:&6 329 &fꐄ"
+      - ""
+  furnace_combined:
+    material: FURNACE
+    name: "&5Комбинированая Печь"
+    price: 249
+    needLvl: 3
+    count: 1
+    slot: 32
+    commands:
+      - "console;nfurnace %player% FURNACE COMBINATION"
+    lore:
+      - "&7Имеет &6100% &7шанс удвоить ресурс"
+      - "&7Работает на &630% &7быстрее"
+      - "&7Потребляет &cочень много &7топлива"
+      - ""
+      - "&fЦена:&6 249 &fꐄ"
+      - ""
+    enchants: true
+  scroll_of_experience:
+    material: FLOWER_BANNER_PATTERN
+    name: "&eСвиток опыта"
+    price: 999
+    needLvl: 3
+    count: 1
+    slot: 33
+    commands:
+      - "console;nitems SCROLL_OF_EXPERIENCE %player%"
+    lore:
+      - ""
+      - "&7  &7||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||  "
+      - "&7  &70 &fꐇ  "
+      - ""
+      - ""
+      - "&9Когда во второй руке:"
+      - "&7  &eСобирает в себя весь опыт"
+      - ""
+      - "&9Когда в основной руке"
+      - "&9При нажатии ПКМ:"
+      - "&7  &eДает вам 5 опыта"
+      - ""
+      - ""
+      - "&fЦена:&6 999 &fꐄ"
+      - ""
+    potions: true
+  bunny_ball:
+    material: PLAYER_HEAD
+    headId: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGNhMDNmN2U2Mzg1MTJjNzBhNDRjNDI5OTQyZTc4YzM2YTNkYWY5ZDBhNTMyOThhOWU4NjYyYzJiNjMyZTEyOSJ9fX0="
+    name: "&8&lШар BUNNY"
+    price: 519
+    needLvl: 3
+    count: 1
+    slot: 34
+    commands:
+      - "console;ik give шар_bunny %player%"
+    lore:
+      - ""
+      - "&7Огнестойкость"
+      - ""
+      - "&7При экипировке в левой руке:"
+      - "&9 +21% Скорость передвижения"
+      - "&9 +3.9 Броня"
+      - ""
+      - "&fЦена:&6 519 &fꐄ"
+      - ""
+  harmony_ball:
+    material: PLAYER_HEAD
+    modelData: 5006
+    name: "&d&lШар Порядка"
+    price: 349
+    needLvl: 4
+    count: 1
+    slot: 37
+    commands:
+      - "console;ik give шар_порядка %player%"
+    lore:
+      - ""
+      - "&7Когда во второй руке"
+      - "&7При нажатии SHIFT:"
+      - "&7Регенерация II (00:08)"
+      - ""
+      - "&7При экипировке в левой руке:"
+      - "&9 +15% Скорость передвижения"
+      - "&9 +20 Макс. здоровье"
+      - "&9 +2 Броня"
+      - ""
+      - "&fЦена:&6 349 &fꐄ"
+      - ""
+  draconid_totem:
+    material: TOTEM_OF_UNDYING
+    name: "&6Тотем Драконида"
+    price: 299
+    needLvl: 4
+    count: 1
+    slot: 38
+    commands:
+      - "console;nitems DRACONID_TOTEM %player%"
+    lore:
+      - ""
+      - "&7Срабатывает, когда"
+      - "&7лежит в инвентаре"
+      - ""
+      - "&fЦена:&6 299 &fꐄ"
+      - ""
+    enchants: true
+  earth_ball:
+    material: PLAYER_HEAD
+    modelData: 5002
+    name: "&6&lШар Земли"
+    price: 369
+    needLvl: 4
+    count: 1
+    slot: 39
+    commands:
+      - "console;ik give шар_земли %player%"
+    lore:
+      - ""
+      - "&7Когда во второй руке"
+      - "&7При нажатии SHIFT:"
+      - "&7Спешка II (00:08)"
+      - ""
+      - "&7При экипировке в левой руке:"
+      - "&9 +4.5 Броня"
+      - "&9 +2 Сопротивление отбрасыванию"
+      - "&9 +4 Прочность брони"
+      - ""
+      - "&fЦена:&6 369 &fꐄ"
+      - ""
+  rich_aura:
+    material: GOLD_NUGGET
+    name: "&bАура Богача"
+    price: 639
+    needLvl: 4
+    count: 1
+    slot: 40
+    commands:
+      - "console;naura RICH %player%"
+    lore:
+      - "&7Увеличивает множитель добычи денег"
+      - "&7с мобов на &61.0"
+      - ""
+      - "&8Одновременно работает только одна аура!"
+      - ""
+      - "&fЦена:&6 639 &fꐄ"
+      - ""
+    enchants: true
+  damage_aura:
+    material: CLAY_BALL
+    name: "&bАура Твёрдости Брони"
+    price: 719
+    needLvl: 4
+    count: 1
+    slot: 41
+    commands:
+      - "console;naura DAMAGE %player%"
+    lore:
+      - "&7Уменьшает входящий урон от игрока"
+      - ""
+      - "&8Одновременно работает только одна аура!"
+      - ""
+      - "&fЦена:&6 719 &fꐄ"
+      - ""
+    enchants: true
+  elytra_angel:
+    material: ELYTRA
+    name: "&3&lКрылья Ангела"
+    price: 1899
+    needLvl: 4
+    count: 1
+    slot: 42
+    commands:
+      - "console;ik give крылья_ангела %player%"
+    lore:
+      - "&7Починка "
+      - "&7Шипы "
+      - "&7Прочность V"
+      - ""
+      - "&fЦена:&6 1899 &fꐄ"
+      - ""
+    enchants: true
+  tiger_ball:
+    material: PLAYER_HEAD
+    headId: "ewogICJ0aW1lc3RhbXAiIDogMTY0MDM0NTUwMTk5MSwKICAicHJvZmlsZUlkIiA6ICI2MmJiNjAyZjE0Nzk0NzZiYjlkMmQ0MWZiNDc0NDA1YSIsCiAgInByb2ZpbGVOYW1lIiA6ICJTb2NpYWxpc21vIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzJjMTYyYzE2ZTAxNDMzYjNkYTY2NzRkNjQyYzNlYWI0YmU5ZTZkNzFlMjBhMzMyNTU2NGM0ZDAzYTgxMjYwNmEiCiAgICB9LAogICAgIkNBUEUiIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzIzNDBjMGUwM2RkMjRhMTFiMTVhOGIzM2MyYTdlOWUzMmFiYjIwNTFiMjQ4MWQwYmE3ZGVmZDYzNWNhN2E5MzMiCiAgICB9CiAgfQp9"
+    name: "&6&lТигринная голова"
+    price: 639
+    needLvl: 4
+    count: 1
+    slot: 43
+    commands:
+      - "console;ik give шар_tiger %player%"
+    lore:
+      - "&cКогда во второй руке:"
+      - "&6+2.5 к урону"
+      - "&6+25% к скорости"
+      - "&6+1 здоровье"
+      - ""
+      - "&fЦена:&6 639 &fꐄ"
+      - ""
+special_items:
+  randominstrument:
+    material: TRIDENT
+    name: "&b&lТрезубец Нептуна"
+    price: 1999
+    needLvl: 5
+    count: 1
+    slot: 46
+    modelData: 10001
+    commands:
+      - "console;nitems NEPTUN_TRIDENT %player%"
+    lore:
+      - "&7Громовержец"
+      - "&7Пронзание V"
+      - "&7Верность III "
+      - "&7Починка"
+      - "&7Прочность III"
+      - "&7Даёт рывок к цели, при успешном попадании трезубцем на расстоянии"
+      - ""
+      - ""
+      - "&7====================="
+      - ""
+      - "&fЦена: &61999 &rꐄ"
+      - ""
+    attributes: false
+    enchants: true
+    potions: false
+  randominstrument3:
+    material: TRIDENT
+    name: "&b&lТрезубец Нептуна"
+    price: 1999
+    needLvl: 5
+    count: 1
+    slot: 46
+    modelData: 10001
+    commands:
+      - "console;nitems NEPTUN_TRIDENT %player%"
+    lore:
+      - "&7Громовержец"
+      - "&7Пронзание V"
+      - "&7Верность III "
+      - "&7Починка"
+      - "&7Прочность III"
+      - "&7Даёт рывок к цели, при успешном попадании трезубцем на расстоянии"
+      - ""
+      - ""
+      - "&7====================="
+      - ""
+      - "&fЦена: &61999 &rꐄ"
+      - ""
+    attributes: false
+    enchants: true
+    potions: false
+  randominstrument1:
+    material: NETHERITE_AXE
+    name: "&c&lТопор Кратоса"
+    price: 1319
+    needLvl: 5
+    count: 1
+    slot: 46
+    modelData: 10001
+    commands:
+      - "console;nitems KRATOS_AXE %player%"
+    lore:
+      - "&7Заговор огня II"
+      - "&7Острота VI"
+      - "&7Прочность III"
+      - ""
+      - "&7Когда в руке"
+      - "&cЗамедление II"
+      - ""
+      - "&7====================="
+      - ""
+      - "&fЦена: &61319 &rꐄ"
+      - ""
+    attributes: false
+    enchants: true
+    potions: true
+  randomkniga:
+    material: ENCHANTED_BOOK
+    name: "&6Чародейская книга"
+    price: 1999
+    needLvl: 5
+    count: 1
+    slot: 49
+    modelData: 10001
+    commands:
+      - "console;topkaEnchants WISDOM_BOOK %player%"
+    lore:
+      - "&6Рандом книга"
+      - "&7Мудрец"
+      - ""
+      - "&fЦена: &6349 &rꐄ"
+      - ""
+    attributes: false
+    enchants: true
+    potions: true
+  randomkniga1:
+    material: ENCHANTED_BOOK
+    name: "&6Чародейская книга"
+    price: 349
+    needLvl: 5
+    count: 1
+    slot: 49
+    modelData: 10001
+    commands:
+      - "console;topkaEnchants WOODCUTTER_BOOK %player%"
+    lore:
+      - "&6Рандом книга"
+      - "&7Лесоруб"
+      - ""
+      - "&fЦена: &6349 &rꐄ"
+      - ""
+    attributes: false
+    enchants: true
+    potions: true
+  randomkniga2:
+    material: ENCHANTED_BOOK
+    name: "&6Чародейская книга"
+    price: 249
+    needLvl: 5
+    count: 1
+    slot: 49
+    modelData: 10001
+    commands:
+      - "console;topkaEnchants DRILL_BOOK %player%"
+    lore:
+      - "&6Рандом книга"
+      - "&7Бур (Копает 3x3)"
+      - ""
+      - "&fЦена: &6249 &rꐄ"
+      - ""
+    attributes: false
+    enchants: true
+    potions: true
+  randomshar:
+    material: PLAYER_HEAD
+    name: "&5&lШар Хаоса"
+    price: 649
+    needLvl: 5
+    count: 1
+    slot: 52
+    modelData: 5007
+    commands:
+      - "console;xkit sharchaos %player%"
+    lore:
+      - ""
+      - "&7Когда во второй руке"
+      - "&7При нажатии SHIFT:"
+      - "&7В радиусе 8 блоков"
+      - "&7Слабость II (00:10)"
+      - ""
+      - "&7При экипировке в левой руке:"
+      - "&9 +3 Урон атаки"
+      - "&9 +0.4 Скорость атаки"
+      - "&9 -10 Макс. здоровье"
+      - "&9 +2.5 Броня"
+      - ""
+      - "&7==================="
+      - ""
+      - "&fЦена: &6649 &rꐄ"
+      - ""
+    attributes: false
+    enchants: true
+    potions: true
+  randomshar1:
+    material: PLAYER_HEAD
+    name: "&f&lШар Воздуха"
+    price: 549
+    needLvl: 5
+    count: 1
+    slot: 52
+    modelData: 5001
+    commands:
+      - "console;ik give шар_воздуха %player%"
+    lore:
+      - ""
+      - "&7Когда во второй руке"
+      - "&7При нажатии SHIFT:"
+      - "&7Левитация II (00:08)"
+      - ""
+      - "&7При экипировке в левой руке:"
+      - "&9 +2.3 Урон атаки"
+      - "&9 +35% Скорость передвижения"
+      - "&9 +1.5 Отбрасывание атаки"
+      - ""
+      - "&7==================="
+      - ""
+      - "&fЦена: &6549 &rꐄ"
+      - ""
+    attributes: false
+    enchants: true
+    potions: true
+  randomshar2:
+    material: PLAYER_HEAD
+    name: "&e&lШар Света"
+    price: 389
+    needLvl: 5
+    count: 1
+    slot: 52
+    modelData: 5001
+    commands:
+      - "console;ik give шар_света %player%"
+    lore:
+      - ""
+      - "&7Когда во второй руке"
+      - "&7При нажатии SHIFT:"
+      - "&7В радиусе 16 блоков"
+      - "&7Светлячок (01:00)"
+      - ""
+      - "&7При экипировке в левой руке:"
+      - "&9 +2 Урон атаки"
+      - "&9 +3.5 Удача"
+      - "&9 +3 Броня"
+      - ""
+      - "&7==================="
+      - ""
+      - "&fЦена: &6389 &rꐄ"
+      - ""
+    attributes: false
+    enchants: true
+    potions: true

@@ -1,0 +1,40 @@
+size: 54
+title: "§fꈁꀀꈂꍒꈂꀁ§0ꈃꄃ"
+items:
+  end_shard:
+    slots: [ 11, 13, 29, 30, 31 ]
+    display_name: "&5Осколок Энда"
+    enchantments:
+      - unbreaking;1
+    item_flags:
+      - HIDE_ENCHANTS
+    custom_model_data: 100
+    material: BUBBLE_CORAL
+  back:
+    slot: 8
+    display_name: "&cНазад"
+    material: BARRIER
+  required_chain:
+    slot: 26
+    display_name: "&7Требуется цепочка: &ewood"
+    material: WRITTEN_BOOK
+  beacon:
+    slot: 21
+    material: BEACON
+  netherite_axe:
+    slots: [ 20, 22 ]
+    material: NETHERITE_AXE
+  nether_star:
+    slot: 12
+    material: NETHER_STAR
+  sekira:
+    slot: 24
+    display_name: "&lСекира"
+    lore:
+      - "&7Можно крафтить &e1 раз в сутки"
+      - "&7Нужно пройти цепочку квестов &ewood"
+    enchantments:
+      - efficiency;10
+      - fortune;3
+      - unbreaking;3
+    material: NETHERITE_AXE

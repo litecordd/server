@@ -1,0 +1,32 @@
+# 
+# Start of example Region (You can add any amount of regions)
+# To add, either edit this .yml file or use the provided in-game commands.
+# Note that if in-game commands are used and the first region is created, all the notes below example1: will be erased.
+# 
+# 
+# You're able to add multiple commands for on enter & on leave, just seperate them using "; ". - example below.
+# Unsure about Sound names for your server's version? Take a look at the Spigot API here - https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+regions:
+  rtp:
+    worldName: world_spawn
+    commands:
+      playerEnterCommand: rtp safe
+      consoleEnterCommand: NONE
+      playerLeaveCommand: NONE
+      consoleLeaveCommand: NONE
+    messages:
+      onEnter: NONE
+      onLeave: NONE
+    sounds:
+      onEnter: NONE
+      onLeave: NONE
+    locations:
+      '1':
+        x: -9
+        y: 62
+        z: -28
+      '2':
+        x: -1
+        y: 63
+        z: 38
+

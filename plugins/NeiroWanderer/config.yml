@@ -1,0 +1,173 @@
+# Конфигурация плагина NeiroWanderer
+
+# Настройки осколка
+shard:
+  name: '&5&lОсколок Энда'
+  material: BUBBLE_CORAL
+  custom-model-data: 100
+  lore: []
+
+# Настройки меню
+menu:
+  title: '§fꈁꀀꈂꍓꈂꀁ§0ꈃꄅ&r'
+  size: 54
+
+# Сообщения
+messages:
+  prefix: '&5Странник &7»'
+  not-enough-shards: '{prefix} &cНедостаточно осколков! &7У вас &e{current}&7, нужно &e{required}'
+  purchase-success: '{prefix} &aВы успешно приобрели предмет за &e{cost} &aосколков!'
+  effect-success: '{prefix} &aВы успешно получили эффект за &e{cost} &aосколков!'
+  shard-received: '&6Риллики &7» &fУспешная покупка!'
+  shard-given: '&aВы выдали &e{amount} &aосколков игроку &e{player}'
+  shard-given-all: '&aВы выдали &e{amount} &aосколков &e{count} &aигрокам'
+  no-permission: '&cУ вас нет прав на использование этой команды!'
+  player-not-found: '&cИгрок не найден!'
+  only-players: '&cЭта команда только для игроков!'
+  invalid-amount: '&cНеверное количество!'
+  amount-positive: '&cКоличество должно быть больше 0!'
+
+# Предметы в меню
+items:
+  info:
+    slot: 4
+    material: BUBBLE_CORAL
+    model_data: 100
+    name: '&r&6Информация&r'
+    lore:
+      - '&r'
+      - '&fСобирайте &5Осколки Энда&r'
+      - '&fв новых строениях ЭндерМира — Корабле и Башне.&r'
+      - '&r'
+      - '&fА затем обменивайте их на нужные&r'
+      - '&fВам &5предметы &fили &5зелья.&r'
+      - '&r'
+
+  ender-axe:
+    slot: 21
+    material: NETHERITE_AXE
+    name: '&r&l&d&lЭндер-Топор&r'
+    model_data: 105
+    cost: 25
+    command: 'nirw give item ender_axe %player%'
+    enchantments:
+      FIRE_ASPECT: 2
+      DAMAGE_ALL: 6
+      DURABILITY: 3
+    lore:
+      - '&7Заговор огня II&r'
+      - '&7Острота VI&r'
+      - '&7Прочность III&r'
+      - '&r'
+      - '&7=====================&r'
+      - '&r'
+      - '&fЦена: &e25 &5Осколков Энда&r'
+      - '&r'
+
+  ender-trap:
+    slot: 22
+    material: HEART_OF_THE_SEA
+    name: '&r&l&5Эндер Ловушка&r'
+    model_data: 10104
+    cost: 10
+    command: 'nirw give trap ender_trap %player%'
+    enchantments:
+      VANISHING_CURSE: 1
+    lore:
+      - '&cПроклятие утраты &r'
+      - '&7&r'
+      - '&7При нажатии ПКМ:&r'
+      - '&9Ставит ловушку вокруг игрока&r'
+      - '&9Запрещает телепортацию хорусом и перлами&r'
+      - '&r'
+      - '&7=====================&r'
+      - '&r'
+      - '&fЦена: &e10 &5Осколков Энда&r'
+      - '&r'
+
+  unbreakable-helmet:
+    slot: 23
+    material: GOLDEN_HELMET
+    name: '&r&l&e&lНерушимый Шлем&r'
+    cost: 35
+    command: 'nirw give item unbreakable_helmet %player%'
+    unbreakable: true
+    enchantments:
+      PROTECTION_ENVIRONMENTAL: 5
+      OXYGEN: 3
+      VANISHING_CURSE: 1
+    lore:
+      - '&7Защита V&r'
+      - '&7Подводное дыхание III&r'
+      - '&cПроклятие утраты &r'
+      - '&9Неразрушаемый&r'
+      - '&r'
+      - '&7=====================&r'
+      - '&r'
+      - '&fЦена: &e35 &5Осколков Энда&r'
+      - '&r'
+
+# Эффекты (зелья)
+potions:
+  speed:
+    slot: 37
+    name: '&r&bСкорость II&r'
+    cost: 15
+    effect: SPEED
+    amplifier: 2
+    duration: 3600
+    duration-text: '1 час'
+
+  invisibility:
+    slot: 38
+    name: '&r&bНевидимость&r'
+    cost: 15
+    effect: INVISIBILITY
+    amplifier: 1
+    duration: 3600
+    duration-text: '1 час'
+
+  fire-resistance:
+    slot: 39
+    name: '&r&bОгнестойкость&r'
+    cost: 15
+    effect: FIRE_RESISTANCE
+    amplifier: 1
+    duration: 3600
+    duration-text: '1 час'
+
+  luck:
+    slot: 40
+    name: '&r&bУдача&r'
+    cost: 10
+    effect: LUCK
+    amplifier: 1
+    duration: 3600
+    duration-text: '1 час'
+
+  jump:
+    slot: 41
+    name: '&r&bПрыгучесть&r'
+    cost: 15
+    effect: JUMP
+    amplifier: 1
+    duration: 3600
+    duration-text: '1 час'
+
+  regeneration:
+    slot: 42
+    name: '&r&bРегенерация II&r'
+    cost: 25
+    effect: REGENERATION
+    amplifier: 2
+    duration: 1800
+    duration-text: '30 минут'
+
+  strength:
+    slot: 43
+    name: '&r&bСила II&r'
+    cost: 15
+    effect: INCREASE_DAMAGE
+    amplifier: 2
+    duration: 3600
+    duration-text: '1 час'

@@ -1,0 +1,251 @@
+name: tiger
+cooldown: 7d
+permission: rwkits.kit.tiger
+items:
+  inventory:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHERITE_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        FIRE_ASPECT: 2
+        LOOT_BONUS_MOBS: 3
+        DAMAGE_ALL: 5
+        DURABILITY: 3
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: BOW
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        ARROW_FIRE: 1
+        ARROW_INFINITE: 1
+        MENDING: 1
+        ARROW_DAMAGE: 5
+        ARROW_KNOCKBACK: 2
+        DURABILITY: 2
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHERITE_PICKAXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        DIG_SPEED: 5
+        DURABILITY: 3
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHERITE_AXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        DIG_SPEED: 5
+        DURABILITY: 3
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHERITE_SHOVEL
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        DIG_SPEED: 4
+        DURABILITY: 3
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ENDER_PEARL
+    amount: 16
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_turtle_master
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: GOLDEN_APPLE
+    amount: 24
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: GOLD_BLOCK
+    amount: 25
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: IRON_BLOCK
+    amount: 14
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ORANGE_STAINED_GLASS
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ORANGE_CONCRETE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: DIAMOND_BLOCK
+    amount: 12
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ORANGE_SHULKER_BOX
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ENDER_PEARL
+    amount: 16
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ENDER_PEARL
+    amount: 16
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ENDER_PEARL
+    amount: 16
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: GOLDEN_CARROT
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: NETHERITE_INGOT
+    amount: 3
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TIPPED_ARROW
+    amount: 32
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_harming
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:strong_turtle_master
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TIPPED_ARROW
+    amount: 9
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      potion-type: minecraft:long_slow_falling
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ARROW
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: BIRCH_LOG
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: OAK_LOG
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: CHORUS_FRUIT
+    amount: 64
+  armor:
+    helmet:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: PLAYER_HEAD
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"Тигринная
+          голова"}],"text":""}'
+        lore:
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"red","text":"Когда
+          во второй руке:"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"+2.5
+          к урону"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"+25%
+          к скорости"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"+1
+          здоровье"}],"text":""}'
+        enchants:
+          VANISHING_CURSE: 1
+        attribute-modifiers:
+          GENERIC_ATTACK_DAMAGE:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 2.5
+            name: ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]
+            slot: OFF_HAND
+            uuid: 6f0e340d-c05c-4fe8-8707-50fd07b28022
+            operation: 0
+          GENERIC_MOVEMENT_SPEED:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 0.25
+            name: ResourceKey[minecraft:attribute / minecraft:generic.movement_speed]
+            slot: OFF_HAND
+            uuid: c3a3538b-8a2d-4489-9304-f38de0ffcec4
+            operation: 1
+          GENERIC_MAX_HEALTH:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 2.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+            slot: OFF_HAND
+            uuid: ae6c103b-953b-41f4-ae80-63038c05e83a
+            operation: 0
+        ItemFlags:
+        - HIDE_ATTRIBUTES
+        internal: H4sIAAAAAAAA/61UyY6jRhgmo4nU48kx9zxAHwx4jxQpmM2AqzCLKeAyYTNbYdxgluKZcswlyltEeaC4e1pRcs+hVNL/lb7tl2pGUU/UrBm+5Pek+jGPqVmbBc2Xe54mzYz6zio7jE9Nfclx8kR9hEGVUDOrjvIA521Vz6jZA7wlzT1P2k/U0z0Z712TtDOKor55oj5ZeXoNXicffu24xXHEdLJnxqnW9YQ0N45GnGI8F/lm8rtyyLY0sboxujW9lSQlmuK4dSotG4lAXgq5ABG63kZnh+Aqtxtmvr0uT/2ajjY52m6FgABWyYqY02vuSuKNWbmDGkgsEldT9tLRKeRQovvZTbSN9cVyETpr1VHgT42oiulc3S4d0SMT2afelssyhj2nVR9Ggr0OboMKzVV0GtvpctQN4o529ixrZKFnwiX1UTfdtf1Yg9Ywtn3YLKStjEuszXfzXp7cmF3XsUnv5sYyKCRm0rgasWteHVentcaIEj7l9Xwx58/7IcHZfKpZWLKrFyA6Q5HfRvkF5ew95eWd9bJrEVzeLtfcZ48CtzT6aV6cOsKNUVVwy4610sXGgqhTn6OjMgzMTvItaWdKdtH1RONX09nbnMP44t9TEquuP+h1lWsew5jcSjlErY4PXpkzwT2EexFfF+aBRcZ8tW3LlzKYhNA5jZpN/M015SKiOUu+ro6avRw0xB/nsuxqYcxfw6Bv7rchlqKgtFrRjFdjn8bdYQ/YsinY9GKLL4fmJPc6a0z60WM3hbl2jCVRNKypEh9yYnGga2Z+v7m1EtKWzoRGvOFVVzV2863rd3G6Lb1qg40HDZHUY27ex34kcGjZoUK1MIiakGoDxGZckV1ycAyyV8iixcJpkV9Z8Mw0IJb2Qx8UF5RE/FIC8n1U54w0TDg02p+eqG+dAHfJBzcZ6lThVTpADI4WZha6XK4IdQpsjwYCoKF9HoBdroA1aArP5dFB7f0Kt/4Zl0rOrRVeYUGl5rDgiF+INJzKx/Fzr8AlqAwaID+HQkRDgWM8S2n5nEuV656ErH8LZUf3HrpfeVQ7ZOHNQ+MtYpleyd/1WHwNK4mOXRWfK2eMESY+Mt48xgeV8d99xbKzjA8O8V3whn3N9dDC8Gidl/+dvb531fZdt44P5qDn2/5fHF2IcOcjSDzk08dqhWN+R/tu9ubjOKnFox/iTSLr29wIBTB5BSw922PhZJawMB4YxB5SaK86r3zbL+EkYVDsMzAB8uiUhTKgfYGbPDsdQeENsBLzt274/e7Ivfss4f4snv9n78oEhX0B5MdeWbMEhZkBW8qB7WS6rEyABcSzY6yj8wQq6bFHZYCveGEsATIGrxIXvuxUvvBIiGAGWXH1yPSP99f7Ytx2FPWZ+qDEj2/yY/jHL/PviVz+/udfP/x2/9mnqL8BHvQMD5QFAAA=
+        PublicBukkitValues:
+          nshards:tiger_ball: ''
+        skull-owner: Socialismo
+    chestplate:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: NETHERITE_CHESTPLATE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        enchants:
+          MENDING: 1
+          PROTECTION_ENVIRONMENTAL: 4
+          DURABILITY: 3
+    leggings:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: NETHERITE_LEGGINGS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        enchants:
+          MENDING: 1
+          PROTECTION_ENVIRONMENTAL: 4
+          DURABILITY: 3
+    boots:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: DIAMOND_BOOTS
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        enchants:
+          DEPTH_STRIDER: 3
+          PROTECTION_FALL: 2
+          MENDING: 1
+          PROTECTION_ENVIRONMENTAL: 4
+          THORNS: 1
+          DURABILITY: 3
+claim-access-line: '&fДоступен &x&f&c&5&c&0&e&lT&x&f&a&6&4&0&b&lI&x&f&8&6&c&0&7&lG&x&f&5&7&4&0&4&lE&x&f&3&7&c&0&0&lR'

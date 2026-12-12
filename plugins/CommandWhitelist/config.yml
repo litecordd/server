@@ -1,0 +1,350 @@
+
+# Messages use MiniMessage formatting (https://docs.adventure.kyori.net/minimessage/format)
+messages:
+  prefix: '<gold>NeiroDev <gray>» '
+  command_denied: <white>Команда не найдена
+  subcommand_denied: <white>Команда не найдена
+  no_permission: <red>You don't have permission to do this.
+  no_such_subcommand: <red>No subcommand by that name.
+  config_reloaded: <white>Конфигурация перезагружена
+  added_to_whitelist: <yellow>Whitelisted command <gold>%s <yellow>for permission
+    <gold>%s
+  removed_from_whitelist: <yellow>Removed command <gold>%s <yellow>from permission
+    <gold>%s
+  group_doesnt_exist: <red>Group doesn't exist or error occured
+
+# Do not enable if you don't have issues with aliased commands.
+# This requires server restart to take effect.
+use_protocollib: false
+groups:
+  default:
+    commands:
+    - delhome
+    - nsalary
+    - mod
+    - tpadeny
+    - shoer
+    - thor
+    - spec
+    - fix
+    - sethome
+    - killer
+    - near
+    - /day
+    - lightning
+    - events
+    - lig
+    - canydesk
+    - tphere
+    - ci
+    - tpacancel
+    - ah
+    - sw
+    - duel
+    - skipquest
+    - pvp
+    - buyer
+    - getitemcase
+    - quest1
+    - quest2
+    - quest3
+    - rg
+    - broadcast
+    - bc
+    - boss
+    - /anvil
+    - anvil
+    - bp
+    - /heal
+    - free
+    - enderchest
+    - /wand
+    - c
+    - tpa
+    - jobs
+    - siege
+    - /tpacancel
+    - menu
+    - tpaccept
+    - m
+    - kits
+    - rtp
+    - call
+    - r
+    - fly
+    - s
+    - v
+    - dealer
+    - clan
+    - report
+    - god
+    - getkitcase
+    - msg
+    - tt
+    - voice
+    - codes
+    - cany
+    - craft
+    - setwarp
+    - /feed
+    - /craft
+    - spec
+    - /broadcast
+    - bet
+    - /ignore
+    - donate
+    - day
+    - ec
+    - donate_warps
+    - pay
+    - check
+    - plus
+    - invsee
+    - /bc
+    - market
+    - feed
+    - grougarden
+    - nenderchest
+    - region
+    - warp
+    - anycheck
+    - repair
+    - shop
+    - tpdeny
+    - code
+    - sorry
+    - kit
+    - bariga
+    - duel
+    - heal
+    - domer
+    - vipe
+    - //wand
+    - /expand
+    - clear
+    - checkmute
+    - home
+    - /fly
+    - spawn
+    - growgarden
+    - potions
+    - pm
+    - repairexp
+    - questdonate
+    - donatequest
+    - questd
+    - sahurquest
+    - ghostquest
+    - salary
+    subcommands:
+    - duel
+    - jobs boost
+    - jobs reload
+    - nenderchest clear
+    - nenderchest give
+    - nenderchest wipe
+    - nenderchest check
+    - nenderchest reload
+  bunny:
+    commands:
+    - home
+    - sethome
+    subcommands: []
+  helper:
+    commands:
+    - /heal
+    - serhome
+    - fly
+    - tempmute
+    - mute
+    - unmute
+    subcommands: []
+  moderator:
+    commands:
+    - reports
+    - anycheck
+    - schat
+    - gim
+    - grimac
+    - /craft
+    - ban
+    - /heal
+    - sc
+    - tempmute
+    - homes
+    - unmute
+    - tempban
+    - checkban
+    - tempmuteip
+    - vanish
+    - soft
+    - thor
+    - tphere
+    - shoer
+    - c
+    - dupeip
+    - banip
+    - staffchat
+    - gm
+    - mute
+    - history
+    - check
+    - checkmute
+    - sloth
+    - getitemcase
+    - fly
+    - unban
+    - s
+    - tempbanip
+    - kick
+    - v
+    - medved
+    - checkoff
+    - tp
+    - grim
+    subcommands: []
+  dadmin:
+    commands:
+    - reports
+    - anycheck
+    - gim
+    - grimac
+    - /craft
+    - gamemode
+    - ban
+    - /heal
+    - sc
+    - tempmute
+    - homes
+    - unmute
+    - tempban
+    - checkban
+    - tempmuteip
+    - vanish
+    - soft
+    - thor
+    - tphere
+    - shoer
+    - c
+    - dupeip
+    - banip
+    - staffchat
+    - gm
+    - mute
+    - history
+    - check
+    - checkmute
+    - sloth
+    - getitemcase
+    - fly
+    - unban
+    - s
+    - tempbanip
+    - kick
+    - v
+    - enchant
+    - medved
+    - checkoff
+    - tp
+    - grim
+    subcommands: []
+  youtube:
+    commands:
+    - reports
+    - anycheck
+    - gim
+    - grimac
+    - shoer
+    - thor
+    - /craft
+    - ban
+    - /heal
+    - tempmute
+    - homes
+    - unmute
+    - tempban
+    - checkban
+    - tempmuteip
+    - vanish
+    - soft
+    - tphere
+    - c
+    - dupeip
+    - banip
+    - gm
+    - mute
+    - history
+    - check
+    - enchant
+    - checkmute
+    - sloth
+    - getitemcase
+    - fly
+    - unban
+    - s
+    - checkoff
+    - tempbanip
+    - kick
+    - v
+    - medved
+    - tp
+    - grim
+    subcommands: []
+  dmoder:
+    commands:
+    - sc
+    - /expand
+    - staffchat
+    - homes
+    - checkmute
+    - getitemcase
+    - grim
+    subcommands: []
+  admin:
+    commands:
+    - tphere
+    - pas
+    - banip
+    - mute
+    - ban
+    - /heal
+    - tempbanip
+    - s
+    - kick
+    - medved
+    - homes
+    - tempban
+    - tp
+    subcommands: []
+  fulladmin:
+    commands:
+    - reports
+    - anycheck
+    - /craft
+    - ban
+    - /heal
+    - tempmute
+    - homes
+    - unmute
+    - checkban
+    - vanish
+    - soft
+    - tphere
+    - c
+    - dupeip
+    - banip
+    - gm
+    - history
+    - check
+    - checkmute
+    - sloth
+    - getitemcase
+    - fly
+    - unban
+    - s
+    - kick
+    - v
+    - medved
+    - tp
+    - grim
+    subcommands: []

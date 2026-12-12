@@ -1,0 +1,145 @@
+market-config:
+  min-price: 1
+  max-price: 1000000
+  refresh-interval: 10
+  item-restrictions:
+    allow-arrows: false
+    allow-potions: false
+    allow-enchanted: false
+    allow-armor: false
+    allow-weapons: false
+    allow-spawn-eggs: false
+    restricted-items:
+      - PLAYER_HEAD
+      - TOTEM_OF_UNDYING
+      - SHIELD
+      - TRIDENT
+      - BOW
+      - CROSSBOW
+      - ENCHANTED_BOOK
+      - SHULKER_BOX
+
+interface-main:
+  size: 54
+  name: '&fꈁꀀꈂꌗꈂꀁꈃ&0ꄙ&r'
+  item-info:
+    - '&7Количество предметов на маркете: &6%amount%'
+    - '&f'
+    - '&7Минимальная цена: &6%minimal-value%'
+    - '&7Средняя цена: &6%srednee-value%'
+    - '&f'
+    - '&cНажмите, чтобы перейти к покупке'
+
+interface-personal:
+  size: 54
+  name: '&fꈁꀀꈂꌗꈂꀁꈃ&0ꄙ&r'
+  item-lore:
+    - '&7Цена за предмет: &6%price%'
+    - '&7Количество: &6%amount%'
+    - '&f'
+    - '&6Нажмите, чтобы забрать с маркета'
+
+interface-purchase:
+  size: 54
+  name: '&fꈁꀀꈂꌉꈂꀁ&0ꈃꄙ'
+  purchase-details:
+    slot: 22
+    lore:
+      - '&f'
+      - '&7▪ &6%items1% &7%items2% по %value1% &7= &6%value2%'
+      - '&f'
+      - '&7Итого: &6%value2%'
+      - '&f'
+      - '%check%'
+      - '&f'
+
+loading-display:
+  lore:
+    - '&f'
+    - '&7Загрузка...'
+    - '&f'
+
+navigation:
+  next-page:
+    name: '&6Следующая страница'
+    material: STRUCTURE_VOID
+    model: 10003
+    slot: 53
+  prev-page:
+    name: '&6Предыдущая страница'
+    material: STRUCTURE_VOID
+    model: 10002
+    slot: 45
+  my-items:
+    name: '&6Ваши товары'
+    material: STRUCTURE_VOID
+    model: 10004
+    slot: 49
+    lore:
+      - '&7'
+      - '&r&6Нажмите, чтобы просмотреть свои товары&r'
+  back:
+    name: '&6Вернуться назад'
+    material: STRUCTURE_VOID
+    model: 10004
+    slot: 49
+  decrease-amount:
+    name: '&6Купить меньше'
+    material: STRUCTURE_VOID
+    model: 10002
+    slot: 20
+    lore:
+      - '&f'
+      - '&7ЛКМ убрать 1'
+      - '&7SHIFT+ЛКМ убрать 16'
+  increase-amount:
+    name: '&6Купить больше'
+    material: STRUCTURE_VOID
+    model: 10003
+    slot: 24
+    lore:
+      - '&f'
+      - '&7ЛКМ добавить 1'
+      - '&7SHIFT+ЛКМ добавить 16'
+
+messages:
+  errors:
+    players-only: '&6Маркет &7» &cДанная команда доступна только для игрока!'
+    no-money: '&6Маркет &7» &cУ вас недостаточно денег для покупки!'
+    inventory-full: '&6Маркет &7» &cВ вашем инвентаре недостаточно места!'
+    nothing-in-hand: '&6Маркет &7» &cВ руке ничего нет.'
+    wrong-price: '&6Маркет &7» &cНеправильная цена'
+    incorrect-format: '&6Маркет &7» &cНеверный формат цены. Используйте целое число.'
+    usage-sell-command: '&6Маркет &7» &fИспользуйте /market sell <цена>'
+    usage-search: '&6Маркет &7» &fИспользуйте /market search &6<запрос>'
+    limit-item: '&6Маркет &7» &cНедостаточно предметов на маркете'
+    blacklist-items: '&6Маркет &7» &cУникальные предметы недоступны для продажи.'
+    item-unavailable: '&6Маркет &7» &cЭтот предмет больше не доступен!'
+    item-not-found: '&6Маркет &7» &cПредмет не найден. Попробуйте обновить страницу.'
+    general-error: '&6Маркет &7» &cВы не можете купить свой же предмет!'
+    transaction-failed: '&6Маркет &7» &cПроизошла ошибка при списании средств!'
+    transaction-in-progress: '&6Маркет &7» &cПодождите, идет обработка транзакции!'
+    item-in-transaction: '&6Маркет &7» &cЭтот предмет сейчас покупается!'
+    sell-cooldown: '&6Маркет &7» &cПодождите немного перед следующей продажей!'
+    no-items: '&6Маркет &8» &cУ вас нет предметов на маркете!'
+    market-usage:
+      - '&6Маркет &7» &cИспользование:'
+      - '&6Маркет &7» &6/market &7- Открыть маркет'
+      - '&6Маркет &7» &6/market my &7- Посмотреть свои товары'
+      - '&6Маркет &7» &6/market sell (цена за штуку) &7- Выставить предмет на продажу'
+  sell:
+    sell-item:
+      - '&6Маркет &7» &fПредмет &6%item% &fв количестве &6%amount% &fвыставлен на продажу за &6%exhibited% &fмонет за штуку.'
+      - '&6Маркет &7» &fОбщая стоимость: &6%all% &fмонет.'
+    sell-item-fallback: '&6Маркет &7» &fПредмет &6%item% &fв количестве &6%amount% &fвыставлен на продажу за &6%exhibited% &fмонет за штуку.'
+    sell-total: '&6Маркет &7» &fОбщая стоимость: &6%all% &fмонет.'
+  purchase:
+    singular-item: 'товар'
+    plural-item: 'товара'
+    plural-item-many: 'товаров'
+    can-buy: '&6Нажмите, чтобы купить'
+    no-money: '&cНедостаточно средств для покупки'
+    buy-success: '&6Маркет &7» &fВы успешно купили &6%bought% &fпредметов за &6%total% &fмонет.'
+    seller-profit: '&6Маркет &7» &7Вы получили &a%received% &7монет с маркета!'
+  my-items:
+    item-removed: '&6Маркет &7» &fПредмет успешно снят с маркета.'

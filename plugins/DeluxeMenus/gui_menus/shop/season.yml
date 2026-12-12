@@ -1,0 +1,417 @@
+menu_title: "§fꈁꀀꈂꍑꈂꀁ§0ꈃꄅ"
+size: 54
+items:
+  'shar_redbull':
+    material: "basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTBlNDVjNDI1NzU2M2FkYTYzNGM3YTdjZjE2NjQxMDk4MjljNjE1ZGZhNDFhZGM2MzE3ZWNjOWYxM2FkIn19fQ=="
+    slot: 12
+    display_name: "&b&lШар Ред&4&lБулла"
+    lore:
+      - "&cПроклятие утраты "
+      - ""
+      - "&7При экипировке в левой руке:"
+      - "&9 -8 Макс. здоровье"
+      - "&9 +3 Урон атаки"
+      - "&9 +2 Броня"
+      - ""
+      - "&fЦена: &6269 &fꐃ"
+      - ""
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 269
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 269'
+      - '[console] cashback give %player_name% 269'
+      - '[console] nirw give sphere red_bull_ball %player_name%'
+      - '[refresh]'
+  'shar_fanta':
+    material: "basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmJlOTUwNWEzOGExNGQxNTEyYzc4OTJmYzQ0ZDNkN2NlNjMzOGIxYmYwZjkxMjM3MjFiMTIxYTE0YjA5NWEzIn19fQ=="
+    slot: 13
+    display_name: "&6&lШар Фанты"
+    lore:
+      - "&cПроклятие утраты "
+      - ""
+      - "&7При экипировке в левой руке:"
+      - "&9 +10 Макс. здоровье"
+      - "&9 +4 Броня"
+      - ""
+      - "&fЦена: &6340 &fꐃ"
+      - ""
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 340
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 340'
+      - '[console] cashback give %player_name% 340'
+      - '[console] nirw give sphere fanta_ball %player_name%'
+      - '[refresh]'
+  'shar_sprite':
+    material: "basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjhhMzRkODZhN2JiMTNkNDVhZmRjNTBkM2RjZTVlZWQ5NWUxODQ0ZmJkZWUwY2NhNzUzYzZkMzM0NmUzMzllIn19fQ=="
+    slot: 14
+    display_name: "&a&lШар Спрайта"
+    lore:
+      - "&cПроклятие утраты "
+      - ""
+      - "&7При экипировке в левой руке:"
+      - "&9 +30% Скорость передвижения"
+      - "&9 +6 Макс. здоровье"
+      - "&9 +2 Урон атаки"
+      - ""
+      - "&fЦена: &6340 &fꐃ"
+      - ""
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 340
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 340'
+      - '[console] cashback give %player_name% 340'
+      - '[console] nirw give sphere sprite_ball %player_name%'
+      - '[refresh]'
+  'chashka_chaya':
+    material: "basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDIxNjhkZmM1MTNjMzFiMWUxYzJkODUzZTgxNjkwMTUzODFjODM3OGVlZTIyNGFlNmRiYjFlMTI0ODVlOWE5OCJ9fX0="
+    slot: 21
+    display_name: "&2&lЧашка Зелёного Чая"
+    lore:
+      - "&cПроклятие утраты "
+      - ""
+      - "&7При экипировке в левой руке:"
+      - "&9 +20% Скорость передвижения"
+      - "&9 +20 Макс. здоровье"
+      - "&9 +10 Удача"
+      - ""
+      - "&fЦена: &6269 &fꐃ"
+      - ""
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 269
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 269'
+      - '[console] cashback give %player_name% 269'
+      - '[console] nirw give sphere green_tea_cup %player_name%'
+      - '[refresh]'
+  'shar_pepsi':
+    material: "basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmJiYWU2ZGY5OWRjODJiZWFmNDlkMDY0ZGY3NGExYmJjMTVlOGUzNzY1MzMyNzY5MTJjOGM4ZmU1OWNiNGY0In19fQ=="
+    slot: 22
+    display_name: "&9&lШар Пепси"
+    lore:
+      - "&cПроклятие утраты "
+      - ""
+      - "&7При экипировке в левой руке:"
+      - "&9 -25% Скорость передвижения"
+      - "&9 +0.3 Скорость атаки"
+      - "&9 +2 Урон атаки"
+      - ""
+      - "&fЦена: &6369 &fꐃ"
+      - ""
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 369
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 369'
+      - '[console] cashback give %player_name% 369'
+      - '[console] nirw give sphere pepsi_ball %player_name%'
+      - '[refresh]'
+  'shar_cola':
+    material: "basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjlmYTMxNjM1YTZiY2JkNjAwNjEzNTYxNTQ5YTMwYzE4ODg4ZWQ2MmZiMDViZjJkYTIzMTM5OGY4ODJlYTNkIn19fQ=="
+    slot: 23
+    display_name: "&c&lШар КокаКолы"
+    lore:
+      - "&cПроклятие утраты "
+      - ""
+      - "&7При экипировке в левой руке:"
+      - "&9 +30% Скорость передвижения"
+      - "&9 +0.3 Скорость атаки"
+      - "&9 +1.5 Урон атаки"
+      - "&9 -1.5 Броня"
+      - ""
+      - "&fЦена: &6389 &fꐃ"
+      - ""
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 389
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 389'
+      - '[console] cashback give %player_name% 389'
+      - '[console] nirw give sphere coca_cola_ball %player_name%'
+      - '[refresh]'
+  'letnee_zelie':
+    material: POTION
+    slot: 30
+    display_name: "&c&lЛетнее Зелье"
+    lore:
+      - "&9Неизготавливаемое зелье"
+      - "&9Скорость II (02:00)"
+      - "&9Сила II (02:00)"
+      - "&9Огнестойкость II (02:00)"
+      - ""
+      - "&fЦена: &690 &fꐃ"
+      - ""
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 90
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 90'
+      - '[console] cashback give %player_name% 90'
+      - '[console] nirw give item summer_potion %player_name%'
+      - '[refresh]'
+  'alyy_lotos':
+    material: NETHERITE_SWORD
+    item_flags: [HIDE_ENCHANTS]
+    slot: 31
+    model_data: 105
+    display_name: "&4&lАлый Лотос"
+    lore:
+      - "&7Заговор огня II"
+      - "&7Добыча III"
+      - "&7Острота VI"
+      - "&7Прочность III"
+      - ""
+      - "&fЦена: &6279 &fꐃ"
+      - ""
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 279
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 279'
+      - '[console] cashback give %player_name% 279'
+      - '[console] nirw give item crimson_lotus %player_name%'
+      - '[refresh]'
+  'oskolok_enda':
+    material: BUBBLE_CORAL
+    slot: 32
+    model_data: 100
+    display_name: "&5Осколок Энда"
+    lore:
+      - ""
+      - "&fЦена: &610 &fꐃ"
+      - ""
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 150
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[console] p take %player_name% 10'
+      - '[console] cashback give %player_name% 10'
+      - '[console] giveshard %player_name% 1'
+      - '[refresh]'
+  'zelie_zeni':
+    material: POTION
+    slot: 38
+    display_name: "&6&lЗелье Зени"
+    lore:
+      - "&9Неизготавливаемое зелье"
+      - "&9Сопротивление III (00:45)"
+      - "&9Прибавка здоровья IV (00:30)"
+      - "&9Слепота III (00:30)"
+      - "&7&lЗелье разработано Зени"
+      - ""
+      - "&fЦена: &6140 &fꐃ"
+      - ""
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 140
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 140'
+      - '[console] cashback give %player_name% 140'
+      - '[console] nirw give item zeni_potion %player_name%'
+      - '[refresh]'
+  'zelie_andreypl':
+    material: POTION
+    slot: 39
+    display_name: "&c&lЗелье АндрейПЛа"
+    lore:
+      - "&9Неизготавливаемое зелье"
+      - "&9Скорость III (01:00)"
+      - "&9Невидимость (01:30)"
+      - "&9Сила (01:00)"
+      - "&9Прибавка здоровья (01:00)"
+      - "&7&lЗелье разработано АндреемПЛ"
+      - ""
+      - "&fЦена: &699 &fꐃ"
+      - ""
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 99
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 99'
+      - '[console] cashback give %player_name% 99'
+      - '[console] nirw give item andreypl_potion %player_name%'
+      - '[refresh]'
+  'zelie_netherplay':
+    material: SPLASH_POTION
+    slot: 40
+    display_name: "&2&lЗелье НезерПлея"
+    lore:
+      - "&9Неизготавливаемое зелье"
+      - "&9Слепота III (00:30)"
+      - "&9Отравление III (00:30)"
+      - "&9Тошнота (00:30)"
+      - "&7&lЗелье разработано НезерПлеем"
+      - ""
+      - "&fЦена: &684 &fꐃ"
+      - ""
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 84
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 84'
+      - '[console] cashback give %player_name% 84'
+      - '[console] nirw give item netherplay_potion %player_name%'
+      - '[refresh]'
+  'zelie_domer':
+    material: POTION
+    slot: 41
+    display_name: "&f&lЗелье Домера"
+    lore:
+      - "&9Неизготавливаемое зелье"
+      - "&9Сила III (01:00)"
+      - "&9Свечение (05:00)"
+      - "&9Скорость III (01:00)"
+      - "&9Иссушение (00:40)"
+      - "&7&lЗелье разработано Домером"
+      - ""
+      - "&fЦена: &6180 &fꐃ"
+      - ""
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 180
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 180'
+      - '[console] cashback give %player_name% 180'
+      - '[console] nirw give item domer_potion %player_name%'
+      - '[refresh]'
+  'zelie_beff':
+    material: SPLASH_POTION
+    slot: 42
+    display_name: "&d&lЗелье Беффа"
+    lore:
+      - "&9Неизготавливаемое зелье"
+      - "&9Прибавка здоровья III (00:30)"
+      - "&9Мгновенное исцеление IV (00:00)"
+      - "&9Регенерация III (00:30)"
+      - "&9Слабость (01:00)"
+      - "&7&lЗелье разработано Беффом"
+      - ""
+      - "&fЦена: &6119 &fꐃ"
+      - ""
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 119
+      deny_commands:
+        - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+        - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6NeiroDev.fun'
+    click_commands:
+      - '[message] &6Риллики &7» &fУспешная покупка!'
+      - '[console] p take %player_name% 119'
+      - '[console] cashback give %player_name% 119'
+      - '[console] nirw give item beff_potion %player_name%'
+      - '[refresh]'
+  'nazad':
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: "&6Назад"
+    click_commands:
+      - '[openguimenu] shop'
+  'informaciya':
+    material: CLOCK
+    model_data: 10001
+    slot: 53
+    display_name: "&6ИНФОРМАЦИЯ"
+    lore:
+      - ""
+      - "&f Ваш баланс: &6%playerpoints_points_formatted% &fꐃ"
+      - ""
+      - "&7Пополнить баланс можно"
+      - "&7на сайте: &6NeiroDev.fun"

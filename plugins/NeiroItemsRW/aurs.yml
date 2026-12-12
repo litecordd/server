@@ -1,0 +1,51 @@
+# NeiroItemsRW - Ауры
+# Источник: NAuras
+
+damage:
+  name: "&bАура Твёрдости Брони"
+  material: CLAY_BALL
+  lore:
+    - "&7Уменьшает входящий урон от игрока"
+  percentage: 15
+
+crystal:
+  name: "&bАура Защиты От Кристаллов"
+  material: GHAST_TEAR
+  lore:
+    - "&7Уменьшает урон от кристаллов на &640%"
+  percentage: 40
+
+fall:
+  name: "&bАура Защиты От Падения"
+  material: WHITE_DYE
+  lore:
+    - "&7Уменьшает входящий урон от падения на &680%"
+  percentage: 80
+
+rich:
+  name: "&6Аура Богача"
+  material: GOLD_NUGGET
+  lore:
+    - "&7Умножает множитель добычи денег с мобов на &61.0"
+  percentage: 80
+
+hunter:
+  name: "&6Аура Охотника"
+  material: SUNFLOWER
+  lore:
+    - "&7Увеличивает количество"
+    - "&7ресурсов с убитого моба"
+    - ""
+    - "&8Одновременно работает только одна аура!"
+  percentage: 50
+
+teleportation:
+  name: "&5&lАура Телепортации"
+  material: POPPED_CHORUS_FRUIT
+  lore:
+    - "&7Увеличивает радиус"
+    - "&7телепортации хоруса"
+    - "&7до &616 блоков"
+    - ""
+    - "&8Одновременно работает только одна аура!"
+  percentage: 80

@@ -1,0 +1,47 @@
+size: 54
+title: "§fꈁꀀꈂꍒꈂꀁ§0ꈃꄃ"
+items:
+  end_shard:
+    slots: [ 12, 20, 22, 30 ]
+    display_name: "&5Осколок Энда"
+    enchantments:
+      - unbreaking;1
+    item_flags:
+      - HIDE_ENCHANTS
+    custom_model_data: 100
+    material: BUBBLE_CORAL
+  back:
+    slot: 8
+    display_name: "&cНазад"
+    material: BARRIER
+  required_chain:
+    slot: 26
+    display_name: "&7Требуется цепочка: &ewood"
+    material: WRITTEN_BOOK
+  topor_kratosa:
+    slot: 24
+    display_name: "&c&lТопор Кратоса"
+    lore:
+      - ""
+      - "&7Когда в руке"
+      - "&cЗамедление II"
+      - ""
+      - "&7Можно крафтить &e1 раз в сутки"
+      - "&7Нужно пройти цепочку квестов &ewood"
+    enchantments:
+      - fire_aspect;2
+      - sharpness;6
+      - unbreaking;3
+    material: NETHERITE_AXE
+  spawner:
+    slot: 21
+    material: SPAWNER
+  netherite_axe:
+    slot: 31
+    material: NETHERITE_AXE
+  netherite_sword:
+    slot: 11
+    material: NETHERITE_SWORD
+  nether_star:
+    slots: [ 13, 29 ]
+    material: NETHER_STAR

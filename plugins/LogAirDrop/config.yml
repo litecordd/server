@@ -1,0 +1,199 @@
+# Кулдауны команд (в секундах)
+cooldowns:
+  open: 120
+  delete: 30
+  waiting: 120
+# Настройка кланов
+clan:
+  enabled: true
+  experience: 200
+  points: 150
+
+# Автоспавн аирдропов
+auto-start:
+  enabled: true
+  force-spawn: true # Удалять активный аирдроп при новом спавне или нет
+  times: # Время в формате HH:mm (указывайте московское время)
+    - "13:35"
+    - "18:00"
+    - "08:23"
+
+# Звук при спавне аирдропа
+airdrop_spawn:
+  sound_enabled: true
+  sound: ENTITY_EXPERIENCE_ORB_PICKUP
+  volume: 1.0
+  pitch: 1.0
+
+# Настройки схематики
+schematic_cleanup:
+  delay_minutes: 2 # через сколько минут удалится схематика
+
+# Все ограничения в радиусе аирдропа
+restrictions:
+  enabled: true
+  radius: 50
+  disable_fly: true
+  blocked_commands: # запрещенные команды
+    - "spawn"
+    - "home"
+    - "tpa"
+    - "tpaccept"
+    - "warp"
+    - "back"
+    - "suicide"
+    - "kill"
+    - "gamemode"
+    - "gm"
+    - "fly"
+
+# Основные настройки аирдропа
+settings:
+  previewRewards: 3 # Сколько предметов показывать в чате
+  minDropItems: 4
+  maxDropItems: 7
+  world: "world" # Мир для спавна
+  xCords: 2000
+  zCords: 2000
+  schematic: "plugins/schematics/schematic.schem" # путь к схематике аирдропа
+  activateMaterial: RESPAWN_ANCHOR # НЕ МЕНЯТЬ!
+  glowItems: true # будут ли подсвечиваться предметы (лучше не меняйте, на рв подсвечиваются)
+  radius: 15
+  build: false
+  use: false
+  worldguard:
+    enabled: true
+    block_entry: false
+    block_exit: false
+    allow_interact: true
+    interact_blocks:
+      - RESPAWN_ANCHOR
+
+  # Типы аирдропов (шанс в %)
+  airDrops:
+    legendary:
+      name: "§6§lЛегендарный Аирдроп"
+      chance: 10
+    mythic:
+      name: "§c§lМифический Аирдроп"
+      chance: 15
+    epic:
+      name: "§d§lЭпический Аирдроп"
+      chance: 20
+    rare:
+      name: "§9§lРедкий Аирдроп"
+      chance: 25
+    common:
+      name: "§a§lОбычный Аирдроп"
+      chance: 30
+
+  dropItems: 5
+
+# Команды когда убил босса (меняйте как хотите)
+win-cmd:
+  clan-ph: "%nClans_clan_name_board%"
+  commands:
+    - "eco give %clan% 50000" # что выдается клану когда они убили босса
+    - "nclan set %clan% points 1000"
+
+# Боссы
+bosses:
+  zombie_brute:
+    name: "§b§lЗомбяра"
+    mythic_name: "Zombie_Brute"
+    command: "mm mobs spawn Zombie_Brute 1 %world%,%x%,%y%,%z%"
+    mob: ZOMBIE
+  wendigo:
+    name: "§8§lОборотень"
+    mythic_name: "Nightharrow_Wendigo"
+    command: "mm mobs spawn Nightharrow_Wendigo 1 %world%,%x%,%y%,%z%"
+    mob: ZOMBIE
+  ghoul:
+    name: "§2§lУпырь"
+    mythic_name: "Ghoul"
+    command: "mm mobs spawn Ghoul 1 %world%,%x%,%y%,%z%"
+    mob: ZOMBIE
+
+# Холограммы
+hologram:
+  height_offset: 1.6
+  center_x: true
+  center_z: true
+
+  airdropClosed:
+    - "%airType%: &cЗакрыт"
+    - "&7Нажмите для активации"
+  killBoss:
+    - "%airType%: &cЗакрыт"
+    - "&7Для открытия победите босса"
+  killedBoss:
+    - "%airType%: &cЗакрыт"
+    - "&7Открытие через &e%timeopen% &7сек"
+  openedAir:
+    - "%airType%: &aОткрыт"
+    - "&7Получите награды"
+
+# Боссбары
+bossbars:
+  spawnName:
+    text: "%airType% §8| &cНе активирован §8| §bx: §7%xCord% §bz: §7%zCord%"
+    color: RED
+    style: SOLID
+  bossDontKilled:
+    text: "%airType% §8| §cБосс не убит §8| §bx: §7%xCord% §bz: §7%zCord%"
+    color: RED
+    style: SOLID
+  tickingName:
+    text: "%airType% §8| §eОткрытие через &7%time% &eсек §8| §bx: §7%xCord% §bz: §7%zCord%"
+    color: YELLOW
+    style: SOLID
+  openedName:
+    text: "%airType% §8| §aОткрыт §8| §bx: §7%xCord% §bz: §7%zCord%"
+    color: GREEN
+    style: SOLID
+
+# Сообщения
+messages:
+  airdropSpawned:
+    - "&6АирДроп &7» &fПоявился %airType%&f!"
+    - "&6АирДроп &7» &fНаграда за открытие:"
+    - "&6АирДроп &7» %reward1% &6x%itemcount1%"
+    - "&6АирДроп &7» %reward2% &6x%itemcount2%"
+    - "&6АирДроп &7» %reward3% &6x%itemcount3%"
+    - "&6АирДроп &7» &fИ еще &6%count% &fнаград!"
+    - "&6АирДроп &7» &fКоординаты: &8[&6%xCord%, %zCord%&8]"
+    - "&6АирДроп &7» &cЗа убийство босса ваш клан"
+    - "&6АирДроп &7» &cполучит клановые &bКоины &cи &bОпыт"
+  airdropActivated: "&6АирДроп &7» &aАирдроп активирован!"
+  airdropOpened: "&6АирДроп &7» &aАирдроп открыт!"
+  bossSpawned: "&6АирДроп &7» &fБосс заспавнен! Победите его!"
+  bossDefeated: "&6АирДроп &7» &fБосс убит &6%player%&f!"
+  bossDefeatReminder: "&6АирДроп &7» &fУбейте босса!"
+  airdropDeleted: "&6АирДроп &7» &fАирдроп удалён!"
+  activationMessage: "&6АирДроп &7» &fИгрок &6%player% &fактивировал аирдроп!"
+  noPermission: "&6АирДроп &7» &cУ вас нет прав!"
+  restrictions:
+    fly_disabled: "&6АирДроп &7» &cПолет отключен!"
+    fly_enabled: "&6АирДроп &7» &aПолет снова доступен!"
+    command_blocked: "&6АирДроп &7» &cКоманда заблокирована в зоне аирдропа!"
+    fly_command_blocked: "&6АирДроп &7» &cПолет недоступен в зоне аирдропа!"
+
+  admin_message:
+    no_permission: "&6АирДроп &7» &cУ вас недостаточно прав."
+    airdrop_already_active: "&6АирДроп &7» &aАирДроп уже запущен."
+    airdrop_not_active: "&6АирДроп &7» &cАирДроп не запущен.!"
+    world_not_found: "&6АирДроп &7» &cМир %world% не найден!"
+    impossible_location: "&6АирДроп &7» &cНе удалось найти подходящую локацию!"
+    schematic_not_found: "&6АирДроп &7» &cСхематика не найдена!"
+    schematic_loaded: "&6АирДроп &7» &aСхематика успешно загружена."
+    airdrop_type_not_found: "&6АирДроп &7» &cТип аирдропа не найден!"
+    config_section_not_found: "&6АирДроп &7» &cОшибка!"
+    command_usage_add: "&6АирДроп &7» &6/airdrop add <тип>"
+    command_usage_remove: "&6АирДроп &7» &6/airdrop remove <тип> <id>"
+    help_message:
+      - "&6&lКоманды &7»"
+      - "&6/airdrop spawn <тип> &7— заспавнить аирдроп"
+      - "&6/airdrop spawn random &7— рандомный аирдроп"
+      - "&6/airdrop stop &7— остановить текущий аирдроп"
+      - "&6/airdrop edit <тип> &7— редактировать награды"
+      - "&6/airdrop tp &7— телепортироваться к аирдропу"

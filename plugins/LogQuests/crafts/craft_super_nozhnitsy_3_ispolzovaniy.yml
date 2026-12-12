@@ -1,0 +1,46 @@
+size: 54
+title: "§fꈁꀀꈂꍒꈂꀁ§0ꈃꄃ"
+items:
+  required_chain:
+    slot: 26
+    display_name: "&7Требуется цепочка: &emine"
+    material: WRITTEN_BOOK
+  super_nozhnitsy_3_ispolzovaniy:
+    slot: 24
+    display_name: "&6&lСупер Ножницы &7- &63 &7использований"
+    lore:
+      - "&7Этими ножницами можно &6ломать &7спавнера"
+      - ""
+      - "&7Можно крафтить &e1 раз в сутки"
+      - "&7Нужно пройти цепочку квестов &emine"
+    enchantments:
+      - efficiency;25
+    material: SHEARS
+  back:
+    slot: 8
+    display_name: "&cНазад"
+    material: BARRIER
+  beacon:
+    slot: 12
+    material: BEACON
+  fishing_rod:
+    slot: 31
+    material: FISHING_ROD
+  netherite_ingot:
+    slot: 20
+    material: NETHERITE_INGOT
+  respawn_anchor:
+    slots: [ 11, 13 ]
+    material: RESPAWN_ANCHOR
+  experience_bottle:
+    slot: 22
+    material: EXPERIENCE_BOTTLE
+  shears:
+    slot: 30
+    material: SHEARS
+  nether_star:
+    slot: 21
+    material: NETHER_STAR
+  fire_charge:
+    slot: 29
+    material: FIRE_CHARGE

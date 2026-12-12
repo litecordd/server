@@ -1,0 +1,53 @@
+settings:
+  symbol: "&6&l+&7"
+  case-amount: 2
+  reward-cmd: "cases give %player% ditems 2"
+
+commands-on-give:
+  - "lp user %player% permission set logwarps.setwarp"
+  - "lp user %player% permission set quests.skipquest"
+  - "lp user %player% permission set logsub.yes"
+  - "lp user %player% permission set plus.enable"
+  - "lp user %player% permission set user.plus"
+  - "lp user %player% permission set clan.discount"
+
+commands-on-take:
+  - "lp user %player% permission unset logwarps.setwarp"
+  - "lp user %player% permission unset quests.skipquest"
+  - "lp user %player% permission unset logsub.yes"
+  - "lp user %player% permission unset plus.enable"
+  - "lp user %player% permission unset user.plus"
+  - "lp user %player% permission unset clan.discount"
+
+placeholders:
+  has:
+    yes-sub: "&aАктивна"
+    no-sub: "&cНеактивна"
+  end:
+    forever: "&6&l+&7"
+    remainder: "&6&l+&7"
+    no-sub: ""
+
+messages:
+  no-permission: "&6Подписка &7» &fУ Вас &c&nнедостаточно&f &fправ!"
+  reload: "&6Подписка &7» &aКонфигурация перезагружена."
+  no-args:
+    - "&6Подписка &7» &fВыдать игроку подписку &6/logsub give <игрок> <1month|3month|6month|forever|дни>"
+    - "&6Подписка &7» &fСнять игроку подписку &6/logsub take <игрок>"
+    - "&6Подписка &7» &fПроверить подписку &6/logsub info <игрок>"
+    - "&6Подписка &7» &fПерезагрузить плагин &6/logsub reload"
+    - "&6Подписка &7» &fОчистить базу данных &6/logsub resetdb"
+  null-player: "&6Подписка &7» &4Игрок не найден."
+  no-exists: "&6Подписка &7» &fУ игрока нет подписки!"
+  give-duration: "&6Подписка &7» &fВы выдали подписку игроку &6%player% &fна &6%duration% дней"
+  give-forever: "&6Подписка &7» &fВы выдали подписку игроку &6%player% &fнавсегда"
+  take: "&6Подписка &7» &fВы забрали подписку у игрока &6%player%"
+  incorrect-date: "&6Подписка &7» &fВы ввели некорректную дату!"
+  no-sub: "&6Подписка &7» &fУ игрока нет подписки!"
+  yes-sub: "&6Подписка &7» &fУ игрока есть подписка!"
+  forever-time: "&6Никогда"
+  resetdb-success: "&6Подписка &7» &aБаза данных очищена!"
+  resetdb-confirm: "&6Подписка &7» &7Повторите команду для подтверждения! (/plus resetdb confirm)"
+  case-success: "&6Подписка &7» &aВы получили кейсы!"
+  case-no-sub: "&6Подписка &7» &cУ вас нет активной подписки!"
+  case-no-cases: "&6Подписка &7» &cУ вас нет доступных кейсов!"

@@ -1,0 +1,12 @@
+location: world_spawn:-15.823:69.049:22.143
+enabled: true
+display-range: 24
+update-range: 24
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&5&l✦ &fТелепортация в &cАдский мир &5&l✦'
+    height: 0.3
+  actions: {}

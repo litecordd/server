@@ -1,0 +1,1066 @@
+shards:
+  fire:
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: PLAYER_HEAD
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"red","text":"Шар
+          Огня"}],"text":""}'
+        lore:
+        - '{"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Когда
+          в руке"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Огнеупорность"}],"text":""}'
+        custom-model-data: 5003
+        enchants:
+          VANISHING_CURSE: 1
+        attribute-modifiers:
+          GENERIC_ATTACK_DAMAGE:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 2.5
+            name: ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]
+            slot: OFF_HAND
+            uuid: 48949184-bf41-44c2-b835-a0c91ff0db66
+            operation: 0
+          GENERIC_ATTACK_SPEED:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 0.3
+            name: ResourceKey[minecraft:attribute / minecraft:generic.attack_speed]
+            slot: OFF_HAND
+            uuid: b0657d5c-e5a8-4d01-a929-768420bdbea0
+            operation: 0
+          GENERIC_MAX_HEALTH:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 4.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+            slot: OFF_HAND
+            uuid: 761625ec-05d6-47ae-8f0b-3f32ca7044a8
+            operation: 0
+        internal: H4sIAAAAAAAA/02PP1KDQBxGfzo6E9HCxtLKC4AxOClSOC5DlsnuCiFLoEtgI3+WmCEQs5zB1sJD2Dlj4Vh5Du8ipd375n3N0wA0OJsWjZQP1dMqk0IDraONqOpMbE+gV4t93VRiqwHAQQ+O+UI2Aj6EcvRonurJ3JGxwma3/akuGc43t3jN1fIem7js/PjOnKjhv++gXgQDGfadNFq7zbLk+qTvSTH2jLic7cIc6wTFz2ErM5qHBgt4QXKekZKmxMfXzLeMKPcKhh4VsaM0KqmkiChq84IF1k3nMmZbBkFhS9GsJSgp8doYrtzRCOAUDnHShRy53++fF3t69fJ6+fZ1/vML8Ad3xzTxCgEAAA==
+        PublicBukkitValues:
+          nshards:fire_ball: ''
+    modelData: 5003
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: fire
+    name: '&c&lШар Огня &7(Осколок)'
+  earth:
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: PLAYER_HEAD
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"Шар
+          Земли"}],"text":""}'
+        lore:
+        - '{"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Когда
+          во второй руке"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"При
+          нажатии SHIFT:"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Спешка
+          II (00:08)"}],"text":""}'
+        custom-model-data: 5002
+        enchants:
+          VANISHING_CURSE: 1
+        attribute-modifiers:
+          GENERIC_ARMOR:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 4.5
+            name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+            slot: OFF_HAND
+            uuid: 8fb2bc99-4b82-4ab4-b2c3-2df2bda9e81d
+            operation: 0
+          GENERIC_KNOCKBACK_RESISTANCE:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 2.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.knockback_resistance]
+            slot: OFF_HAND
+            uuid: 2ded4e2e-ce31-4671-ad50-6855702017a6
+            operation: 0
+          GENERIC_ARMOR_TOUGHNESS:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 4.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.armor_toughness]
+            slot: OFF_HAND
+            uuid: a8d31b6d-1f85-4739-9f98-108520f72e61
+            operation: 0
+        internal: H4sIAAAAAAAA/+NiYOBi4AnOLs3JCSjKT8vMSeVi4AKyClKLSjJTizkZOEpSK0pKi1KLuRgYGBg5GFjDEnNKUxm2pFZ6GURFZBikRHjlJFd6mgH5IcEGOf6eWQXmnnlhlUnOnmaeuUB5D0czn0pLJLWmJYnhpjmRxl4ZUXmBpUm5YQY+xkE5qR5Bhsm5oWWRWZ4Gvi7J5ZFVOZl+WZGG/uFh2b5ZYZm+uX4ZviGeRv4hroZRWUHZ/i7plb7uURlRuX45fi6+lX7uYdn+4a4mQLlMf3dXQ1+XyCo/l9AqX5eUXM88Q8u0QFtbBgZuBibPFKBHWBbEHlbnfOosuULuxorFvx3aGBgA1KMmWQoBAAA=
+        PublicBukkitValues:
+          nshards:water_ball: ''
+          nshards:earth_ball: ''
+    modelData: 5002
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: earth
+    name: '&6&lШар Земли &7(Осколок)'
+  air:
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: PLAYER_HEAD
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"white","text":"Шар
+          Воздуха"}],"text":""}'
+        lore:
+        - '{"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Когда
+          во второй руке"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"При
+          нажатии SHIFT:"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Левитация
+          II (00:08)"}],"text":""}'
+        custom-model-data: 5001
+        enchants:
+          VANISHING_CURSE: 1
+        attribute-modifiers:
+          GENERIC_ATTACK_DAMAGE:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 2.3
+            name: ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]
+            slot: OFF_HAND
+            uuid: cff5868d-479c-4618-824b-915a08d814de
+            operation: 0
+          GENERIC_ATTACK_KNOCKBACK:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 1.5
+            name: ResourceKey[minecraft:attribute / minecraft:generic.attack_knockback]
+            slot: OFF_HAND
+            uuid: 2e313898-c148-4584-bdc4-247f55794c0f
+            operation: 0
+          GENERIC_MOVEMENT_SPEED:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 0.35
+            name: ResourceKey[minecraft:attribute / minecraft:generic.movement_speed]
+            slot: OFF_HAND
+            uuid: 33cfd7ea-fab6-4643-aedd-2e7ee99854a2
+            operation: 1
+        internal: H4sIAAAAAAAA/02PP1KDQBxGfzpmJqJ38ApgDA5FCsdlyGJ21xACgS6BjfzZxQwB41LbeB/v4BmsrbyAXWaktHvfvK95GoAGl4uyFeKxft7mgmug9bTjdZPz/TkMG/7atDXfawBwMoRBsBYthw+uXD1eZXq6ckWisNlvf6ELhovdLa4CtbnHJpa9n96ZM2X9+46bdTgW0cjN4mrebmSgz0ae4FPPSOTyJSqwTlByiDqR0yIyWBiUpAhyImlGfHzNfNuIC69k6EkRJ85iSQVFRFEnKFlo3/QuZ45tEBR1FC07glKJK8PazicTgAs4xWkfcvb1/Xs8fD5Yb1eD7ueovQP8AcICKckKAQAA
+        PublicBukkitValues:
+          nshards:air_ball: ''
+    modelData: 5001
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: air
+    name: '&f&lШар Воздуха &7(Осколок)'
+  light:
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: PLAYER_HEAD
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"yellow","text":"Шар
+          Света"}],"text":""}'
+        lore:
+        - '{"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Когда
+          во второй руке"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"При
+          нажатии SHIFT:"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"В
+          радиусе 16 блоков"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Светлячок
+          (01:00)"}],"text":""}'
+        custom-model-data: 5004
+        enchants:
+          VANISHING_CURSE: 1
+        attribute-modifiers:
+          GENERIC_ATTACK_DAMAGE:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 2.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]
+            slot: OFF_HAND
+            uuid: 1ed49970-8e95-4312-9100-1b939daa6881
+            operation: 0
+          GENERIC_LUCK:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 3.5
+            name: ResourceKey[minecraft:attribute / minecraft:generic.luck]
+            slot: OFF_HAND
+            uuid: 96d14efd-7373-4503-8abc-e6c1d483ee8f
+            operation: 0
+          GENERIC_ARMOR:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 3.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+            slot: OFF_HAND
+            uuid: 638abe58-8a2c-47cb-9604-5f2f3883b353
+            operation: 0
+        internal: H4sIAAAAAAAA/02PT06DQBxGfxo1LXoBL2GY1tJ00YURQod0ZiylUNi1MJU/M9hQqA4bEy/UjcfwEO48gztZuntf3rd5GoAGN8uiEeKpetllgmugdbTnVZ3xQx96NX+rm4ofNAA468GlvxENh0+uHD1ap3qydkSssNFtb6kLhvP9GJe+2j5iA8vOzx6MuZr8+47qTTAS4dBJo3LRbKWvz4eu4DMXxXJ1DHOsEzN+DVuR0TxELPALkvsZkTQlHh4wz0JR7hbMfFbEjtJIUkFNoqjtFyyw7juXMdtCxAxbaq5aYiYSl2iyW0ynANdwjpMu5AId32/HJ/vudPXx8/X92wf4A1GfroQKAQAA
+        PublicBukkitValues:
+          nshards:light_ball: ''
+    modelData: 5004
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: light
+    name: '&e&lШар Света &7(Осколок)'
+  order:
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: PLAYER_HEAD
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"light_purple","text":"Шар
+          Порядка"}],"text":""}'
+        lore:
+        - '{"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Когда
+          во второй руке"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"При
+          нажатии SHIFT:"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Регенерация
+          II (00:08)"}],"text":""}'
+        custom-model-data: 5006
+        enchants:
+          VANISHING_CURSE: 1
+        attribute-modifiers:
+          GENERIC_MAX_HEALTH:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 20.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+            slot: OFF_HAND
+            uuid: 1866ffac-428e-4751-9d5a-00640e13262d
+            operation: 0
+          GENERIC_ARMOR:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 2.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+            slot: OFF_HAND
+            uuid: 05532bea-0912-45e2-8bad-198ea6dd2e2f
+            operation: 0
+          GENERIC_MOVEMENT_SPEED:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 0.15
+            name: ResourceKey[minecraft:attribute / minecraft:generic.movement_speed]
+            slot: OFF_HAND
+            uuid: cc96cff2-f544-4ffe-9d34-a4fb6053645f
+            operation: 1
+        internal: H4sIAAAAAAAA/02PQU6DQBhGf40mFT0MtBbTRRfGIXRIZ8ZSOhR2LUyFYQabFlRIPIN7Y2K8gCsTb+ARXPcosnT3vrxv8wwAAy7mRa3U7e5+kythgNHRVuyqXOzPoFeJp6reib0BAEc9OOUrVQv4Eo1nxsvMTJeeShpsdzuYm4phub3CJW/WN9jGuvOTa3vajP59h9UqHKpo4GVxOavXmpvTga/ExLcSvXiIJDYJSh6jVuVURhYLeUEkz4mmGQlwnwWOFUu/YOiuIW6cxZoqikhDXV6w0LnsXM5cxyIoailatASlGpfWaDMbjwHO4RinXcjJz+G3f5Dk8/vl/fntI3gF+ANHkonvCgEAAA==
+        PublicBukkitValues:
+          nshards:order_ball: ''
+    modelData: 5006
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: order
+    name: '&d&lШар Порядка &7(Осколок)'
+  chaos:
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: PLAYER_HEAD
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"dark_purple","text":"Шар
+          Хаоса"}],"text":""}'
+        lore:
+        - '{"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Когда
+          во второй руке"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"При
+          нажатии SHIFT:"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"В
+          радиусе 8 блоков"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Слабость
+          II (00:10)"}],"text":""}'
+        custom-model-data: 10001
+        enchants:
+          VANISHING_CURSE: 1
+        attribute-modifiers:
+          GENERIC_ATTACK_DAMAGE:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 3.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]
+            slot: OFF_HAND
+            uuid: f6abdb9c-8eae-422e-8a1b-e09744c7a15d
+            operation: 0
+          GENERIC_ATTACK_SPEED:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 0.4
+            name: ResourceKey[minecraft:attribute / minecraft:generic.attack_speed]
+            slot: OFF_HAND
+            uuid: 7cc9e82c-8572-44ce-8180-7c47064a5391
+            operation: 0
+          GENERIC_MAX_HEALTH:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: -10.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+            slot: OFF_HAND
+            uuid: 2419a6ba-602e-4e48-95bb-667d7680b9b7
+            operation: 0
+          GENERIC_ARMOR:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 2.5
+            name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+            slot: OFF_HAND
+            uuid: c897f288-ee2a-48f1-8dbf-2d00d6507ec3
+            operation: 0
+        internal: H4sIAAAAAAAA/02PT06DQBxGfzWaVHTnPcxgLaaLLowQOqQzYykdCrsCU/kzgw2FVriBiQt3XsADuPBO3sGVLN29L+/bPA1Ag8tl0Uj5WD1vMyk00HraiarOxP4chrV4qZtK7DUAGAzhjG9kI+BbtA4K1ylK1o6MW2z021siyXC+u8Mlb6MHbGDV+9m9MW8n/77jeuOPZTBy0rBcNJHiaD5ypZi5eqxWhyDHiJjxMehkRvNAZz4vSM4zomhKPHzDPEsPc7dg5lNL7DANFZXUJC21ecF867Z3GbMtnZhBR81VR8xE4VKfbBfTKcAFnOCkDzn9fa2vBmj+9fH2/hld/xwA/gDXBXGLCgEAAA==
+        PublicBukkitValues:
+          nshards:chaos_ball: ''
+    modelData: 5007
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: chaos
+    name: '&5&lШар Хаоса &7(Осколок)'
+  water:
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: PLAYER_HEAD
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"Шар
+          Воды"}],"text":""}'
+        lore:
+        - '{"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Когда
+          во второй руке"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"При
+          нажатии SHIFT:"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Подводное
+          дыхание (01:00)"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Грация
+          дельфина (00:10)"}],"text":""}'
+        custom-model-data: 5005
+        enchants:
+          VANISHING_CURSE: 1
+        attribute-modifiers:
+          GENERIC_MOVEMENT_SPEED:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 0.3
+            name: ResourceKey[minecraft:attribute / minecraft:generic.movement_speed]
+            slot: OFF_HAND
+            uuid: 9ccfae17-66ea-4717-a74e-b38fb96a1221
+            operation: 1
+          GENERIC_MAX_HEALTH:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 12.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+            slot: OFF_HAND
+            uuid: 511a3673-fb14-43e9-bcc6-3c08a95e1433
+            operation: 0
+        internal: H4sIAAAAAAAA/02PT06DQBxGfxpNKrozXsATgLWYLrowDqFDOoOldCjsKEzlzww2FNThCsYLuHDtAVx4Ac/hETyCsnT3vrxv8zQADU4WZSvEbX2/yQXXQOtpy+sm57sjGDT8qWlrvtMAYG8AhywWLYcPrhw9WmV6unJEorDZb3+hCxcX2ytcMbW+wSaWvZ9emzM1/vcdNXEwEuHQyaJq3q4l02dDT/CpZyRy+RAWWCcoeQw7kdMiNNyAlaRgOZE0Iz6+cH3LiAqvdNGdInaURZIKioiiNivdwLrsXe7alkFQ2FG07AhKJa6M8WY+mQAcwz5O+5CD35e31+cvW32+x+enZ98/AH9aU2QgCgEAAA==
+        PublicBukkitValues:
+          nshards:water_ball: ''
+    modelData: 5005
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: water
+    name: '&9&lШар Воды &7(Осколок)'
+  bunny:
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: PLAYER_HEAD
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"dark_gray","text":"Шар
+          BUNNY"}],"text":""}'
+        lore:
+        - '{"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Огнестойкость"}],"text":""}'
+        enchants:
+          VANISHING_CURSE: 1
+        attribute-modifiers:
+          GENERIC_MOVEMENT_SPEED:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 0.21
+            name: ResourceKey[minecraft:attribute / minecraft:generic.movement_speed]
+            slot: OFF_HAND
+            uuid: 8ae6067f-e16c-4ea0-99d8-c06b916b16c1
+            operation: 1
+          GENERIC_ARMOR:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 3.9
+            name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+            slot: OFF_HAND
+            uuid: 05842bdc-a582-42cb-b991-7bebf0e08f8f
+            operation: 0
+        internal: H4sIAAAAAAAA/02Pu07DMBhGfxBIJSCxsPAWadoEdUDiEkRt1TZNnIuztalLkjqlShOE8wrMsPYleChWJEaQyMj2HZ2zfAaAASf+qlHqoXpa5koaYHRrI6s6l9sj6NXypW4quTUAYK8Hh+FMNRI+pMZmEmfmIsYq1cjpmPumYqjYXKB1qOe3yEFl58fXzkSP/rV2PYtsJQY4S9bTZl6G5mTgKTn2+mkZPLN7mhGXltQKLNI+9gnHBW1vMup6BXWRzfhUJzwdipZYgtOViISduJ3nRDOeZSwKhrQQWrQ4pwXp2jvNfDxaxuYlwDHso0V35GB9/vN79n719fq9270ln6cAf86zSHkKAQAA
+        PublicBukkitValues:
+          nshards:bunny_ball: ''
+    modelData: 5101
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: bunny
+    name: '&8&lШар BUNNY &7(Осколок)'
+  cobra:
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: PLAYER_HEAD
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"dark_green","text":"Голова
+          Кобры"}],"text":""}'
+        lore:
+        - '{"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Когда
+          во второй руке:"}],"text":""}'
+        - '{"extra":[{"text":" "},{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"green","text":"+3.0
+          к Урону"}],"text":""}'
+        - '{"extra":[{"text":" "},{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"green","text":"+20%
+          к Скорости атаки"}],"text":""}'
+        - '{"extra":[{"text":" "},{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"green","text":"+2.5
+          к Стойкости"}],"text":""}'
+        - '{"extra":[{"text":" "},{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"green","text":"Отравляет
+          врагов ядом"}],"text":""}'
+        enchants:
+          VANISHING_CURSE: 1
+        attribute-modifiers:
+          GENERIC_ARMOR:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 2.5
+            name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+            slot: OFF_HAND
+            uuid: f8d2ac6f-49ba-4bae-8d28-d993201c1838
+            operation: 0
+          GENERIC_ATTACK_SPEED:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 0.4
+            name: ResourceKey[minecraft:attribute / minecraft:generic.attack_speed]
+            slot: OFF_HAND
+            uuid: 1d2573a8-31d5-4f9c-adcf-add321c0e0b2
+            operation: 0
+          GENERIC_ATTACK_DAMAGE:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 2.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]
+            slot: OFF_HAND
+            uuid: 1b1d00fe-5249-4739-bf1b-53ae63911ca0
+            operation: 0
+        ItemFlags:
+        - HIDE_ATTRIBUTES
+        internal: H4sIAAAAAAAA/02Py06DQBhGf40mFV268CFcDDRguqxK6RAuQhGYiSa2dNphmF7CRaE+gCvfpTvXvpks3Z2T820+BUCBq1nRSPlU7la5ZAooPe1ZWeesuoBBzdq6KVmlAMDJAM7juWwYHFlnI5pytExtmXXY6D2aIeljsb/D27hbPGADb/o+HRtON/q31et5oksytDndBs1iEyNnGEo2DdVs8/zuJyF3xbp1tQBREXOiBZqfxIUXFR/kMCl8y0Teo533rnqRqVPLy8nhXrpR1voR59SinCQTToWpUrHWiRjnq1QdAVzCKV72J87evK+b3xfn5/j5/Xp9WwmAP33p4g0GAQAA
+        PublicBukkitValues:
+          nshards:cobra_ball: ''
+    modelData: 5102
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: cobra
+    name: '&2&lГолова Кобры &7(Осколок)'
+  dhelper:
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: PLAYER_HEAD
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"Шар
+          Д.Хелпера"}],"text":""}'
+        lore:
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"+7.0
+          к здоровью"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"+0.6
+          к скорости атаки"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"+3
+          к стойкости"}],"text":""}'
+        enchants:
+          VANISHING_CURSE: 1
+        attribute-modifiers:
+          GENERIC_ATTACK_SPEED:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 0.599
+            name: generic.attackSpeed
+            slot: OFF_HAND
+            uuid: 19cd2f72-1f97-4be0-9620-bb997a564367
+            operation: 0
+          GENERIC_MAX_HEALTH:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 7.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+            slot: OFF_HAND
+            uuid: aab0671b-25fc-4c10-81ef-257ef87fc3ae
+            operation: 0
+          GENERIC_ARMOR:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 3.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+            slot: OFF_HAND
+            uuid: 6f1a5c2c-ec1f-41a5-b54b-b44b33433b9b
+            operation: 0
+        ItemFlags:
+        - HIDE_ATTRIBUTES
+        internal: H4sIAAAAAAAA/1WUS66jVhCG6VZHurlpJRvIMJPIAwM2NkTqAQaDwTwMPmA4kxZvA4fH5Q17yCIiZZhp1pE1ZBcZRfHtbiXKqKS/vqr6qwb1jGFP2HMzfky7qPgpDbH37d1rPob3CNVR84y9v+Y9QpemilMUPWHvNK+IsG99VE2F13ZRQ+I4/ow9P4AH3qVR+zX21EVT1zdR+4xh2Jsn7OtrmpTeq/L2N82T2Nq6SQNtb+8bam7i/RV6RdYTRucFEq9Bq/IiUn/p8AgfSkuw17sTW7SR0RcTCzjrxAxHlWqzTA17ue2WZjAFg9r1q8KyyAtZGHloyMfe24kOBAyToGKHr/PAF/LF1QIZH+OwhN6BFOMA0QsUpRMShOIaQHoVa7S9uhrdHa93o94YFlOCF6Qc42rew4JqLspqrO2U2S42jfPzkqteTILJ3FglLinxidpvYyDirD0ulHAyhFqTuzWwjnU0S7QOju6KeRHooCGgXNkpbRHlVveVfG7jwwpPA7DeFxrf97ifZfLLJImpfbhlvQPoEtQHjptQZA600Dm0ShiSZAbXmzMz6HiuJC0yFYMbnDDDffpwKOtzvCYGYJtgdV73NUU62Z05yys8OMabJWCHRFF9DTlIZJtlItjJ0qnLYmo61/r67A9bP03LAzWc+czcNR1zyNO4SxoYt5Ram8ULDapc78txv65kxrdM0Umnin3ZmFM/EuqVIN0EoPnOODBNBJex2I0dHydC9oW93Z9CPdrXx1UjbIFK2QSYANxy7Sq8SYjnXf7s73pOYcTLar4mo7+3XOibUnYQlTNKCN24SguEYKBKxZ2aKJ45Xi7zbJERn7Q3FJQpVZRTYSUV5UqHcCtwcEzUyZk35MXqsk6v2nYD1LZpD4iRd2dBCaJ6WI3NSWmald9w9+U2EoJvfHjCvrI91Edvfo3GKpE4GfduBAo25t132FTiq0QFLqGDhFKBMWuZO6npeJY4Ng1O8gAL1EIL5VLK7h61SAUSDrMEh7fj5JIu7i6Hws2sWQfWqN60AgJ31hZ1Czmp5VI2kcrD7JOw9kVbdx9zv/RJfZHZ+jdhCUV7VjN2VP/ltRqS1D082TO0ZRQ4dh0U9uf5J3MOb9YXzkTRySQeueVzrn31/LofuOJI/7/2ytuzz0mJnrKpdzLxgK8GZfNfD6Ugar+ws6AQipCjeugYw8Pb9pOPK5OrvEu4mUFpINhopHzXeWOGvDRDUbs/brZAgAptyUkVhLkuyrl+kyid13KNf9wLqCQUjQ3kc0pdWNwtjrMG2K2UVJ+8xcYjnvBzbHz4gGHfYG+l8PFy3v35w1/aL38o3/3+4+X7v/32Zwz7B20elDnmBAAA
+        PublicBukkitValues:
+          nshards:dhelper_ball: ''
+        skull-owner: bloxmaster2000
+    modelData: 5103
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: dhelper
+    name: '&6&lШар Д.Хелпера &7(Осколок)'
+  hydra:
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: PLAYER_HEAD
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"green","text":"Голова
+          Гидры"}],"text":""}'
+        enchants:
+          VANISHING_CURSE: 1
+        attribute-modifiers:
+          GENERIC_ARMOR:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 5.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+            slot: OFF_HAND
+            uuid: 9eaa068c-f2fa-4057-8c38-42e755264a67
+            operation: 0
+          GENERIC_MAX_HEALTH:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 10.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+            slot: OFF_HAND
+            uuid: 336d1361-b214-43f6-96d1-b45f8118bec6
+            operation: 0
+          GENERIC_MOVEMENT_SPEED:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 0.2
+            name: ResourceKey[minecraft:attribute / minecraft:generic.movement_speed]
+            slot: OFF_HAND
+            uuid: 5088c033-c39f-4e02-9e25-07f4a7726862
+            operation: 1
+        internal: H4sIAAAAAAAA/02PO07DQBiEfxBIZkH01DQ0SI6DjZIO8XDWStbE8WvdRE68iR+7SeTY2OYYlJyCW1BwEg5AQceWFCPNaD6NNAhAAVQ286xiYpglgPZpXM7TLiljBGezoub8udyuMs4QIOl2rKwytj8BpWJtVZdsjwDgQIFjP+Y1gw/WWWoUpmoSWnzZYUNmd6ZyG+e7W7zxu8U9NrCQ/ejOGHeDf6xexYHOad9Ko820XghfHfcdzkZObym8l8hd61INCayCCNoS4ef0FavElbw5bW3Tu4nytUZd3BLN4SSPBM2djGqeOnGLhjxEYhJgneSPLZUbtkmzVdgbAJzCIU7kiaOfy4vroTv+fPu+en/6Pf8C+APor6MYHwEAAA==
+        PublicBukkitValues:
+          nshards:hydra_ball: ''
+    modelData: 5104
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: hydra
+    name: '&a&lГолова Гидры &7(Осколок)'
+  dracula:
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: PLAYER_HEAD
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"red","text":"Голова
+          Дракулы"}],"text":""}'
+        lore:
+        - '{"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Вампиризм"}],"text":""}'
+        enchants:
+          VANISHING_CURSE: 1
+        attribute-modifiers:
+          GENERIC_MAX_HEALTH:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 8.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+            slot: OFF_HAND
+            uuid: 5128ce42-4a1e-4c54-801c-1a7a7f5736b6
+            operation: 0
+          GENERIC_ARMOR:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 4.5
+            name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+            slot: OFF_HAND
+            uuid: ed700b29-b27c-48c0-8769-251d9d96b24b
+            operation: 0
+          GENERIC_ATTACK_DAMAGE:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 2.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]
+            slot: OFF_HAND
+            uuid: 67c9ea07-408f-422c-a512-8a1571cbec84
+            operation: 0
+        internal: H4sIAAAAAAAA/1WRwY7TMBCGvQikJXDhTZJti/ayBzduE3c3Nkld78a3Jk1TOzapmqZNfF0hnoen4Hk4IyHSRQhxmtHMr+//NeMA4ID3y6rV+tOh3kpdOMAZun1xOMqieQuuj0V3bA9F4wAArq7BG77WbXG1L851if2Fu370dD5KdtkTlBjVZcTSG2LhmbBZF6FqHPnne+xDmYeLkzC6EStdYQk/Yh97qcr71KwmUSBkqkqXBkRSNJeCkV0UcE0M0TRYWeHjxpewxJ+nfXYj9lnAaTr4/uEswmy0aMXyrybRRZh4ueH2ZR82F/9LVrZ0Nf1/dtHzPvNxSSWU6zBxc1SfHkb/GA/G22eGq9zMzcaftOIpPm0CPt6EvBfL214wvUvtVKUWekKteoqgF7GpoWw23AF3AuVjivCEMK6IKm3EEkVR1RE7rQQrLXmMrUBRR1R8JgragSdxWb9k28ZDDd37bXx3B8A78Apvhie8/vXtNPug51++oh8/b93n7wD8Bhgc0FLGAQAA
+        PublicBukkitValues:
+          nshards:dracula_ball: ''
+    modelData: 5105
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: dracula
+    name: '&c&lГолова Дракулы &7(Осколок)'
+  tiger:
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: PLAYER_HEAD
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"Тигринная
+          голова"}],"text":""}'
+        lore:
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"red","text":"Когда
+          во второй руке:"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"+2.5
+          к урону"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"+25%
+          к скорости"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"+1
+          здоровье"}],"text":""}'
+        enchants:
+          VANISHING_CURSE: 1
+        attribute-modifiers:
+          GENERIC_ATTACK_DAMAGE:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 2.5
+            name: ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]
+            slot: OFF_HAND
+            uuid: 6f0e340d-c05c-4fe8-8707-50fd07b28022
+            operation: 0
+          GENERIC_MOVEMENT_SPEED:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 0.25
+            name: ResourceKey[minecraft:attribute / minecraft:generic.movement_speed]
+            slot: OFF_HAND
+            uuid: c3a3538b-8a2d-4489-9304-f38de0ffcec4
+            operation: 1
+          GENERIC_MAX_HEALTH:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 2.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+            slot: OFF_HAND
+            uuid: ae6c103b-953b-41f4-ae80-63038c05e83a
+            operation: 0
+        ItemFlags:
+        - HIDE_ATTRIBUTES
+        internal: H4sIAAAAAAAA/61UyY6jRhgmo4nU48kx9zxAHwx4jxQpmM2AqzCLKeAyYTNbYdxgluKZcswlyltEeaC4e1pRcs+hVNL/lb7tl2pGUU/UrBm+5Pek+jGPqVmbBc2Xe54mzYz6zio7jE9Nfclx8kR9hEGVUDOrjvIA521Vz6jZA7wlzT1P2k/U0z0Z712TtDOKor55oj5ZeXoNXicffu24xXHEdLJnxqnW9YQ0N45GnGI8F/lm8rtyyLY0sboxujW9lSQlmuK4dSotG4lAXgq5ABG63kZnh+Aqtxtmvr0uT/2ajjY52m6FgABWyYqY02vuSuKNWbmDGkgsEldT9tLRKeRQovvZTbSN9cVyETpr1VHgT42oiulc3S4d0SMT2afelssyhj2nVR9Ggr0OboMKzVV0GtvpctQN4o529ixrZKFnwiX1UTfdtf1Yg9Ywtn3YLKStjEuszXfzXp7cmF3XsUnv5sYyKCRm0rgasWteHVentcaIEj7l9Xwx58/7IcHZfKpZWLKrFyA6Q5HfRvkF5ew95eWd9bJrEVzeLtfcZ48CtzT6aV6cOsKNUVVwy4610sXGgqhTn6OjMgzMTvItaWdKdtH1RONX09nbnMP44t9TEquuP+h1lWsew5jcSjlErY4PXpkzwT2EexFfF+aBRcZ8tW3LlzKYhNA5jZpN/M015SKiOUu+ro6avRw0xB/nsuxqYcxfw6Bv7rchlqKgtFrRjFdjn8bdYQ/YsinY9GKLL4fmJPc6a0z60WM3hbl2jCVRNKypEh9yYnGga2Z+v7m1EtKWzoRGvOFVVzV2863rd3G6Lb1qg40HDZHUY27ex34kcGjZoUK1MIiakGoDxGZckV1ycAyyV8iixcJpkV9Z8Mw0IJb2Qx8UF5RE/FIC8n1U54w0TDg02p+eqG+dAHfJBzcZ6lThVTpADI4WZha6XK4IdQpsjwYCoKF9HoBdroA1aArP5dFB7f0Kt/4Zl0rOrRVeYUGl5rDgiF+INJzKx/Fzr8AlqAwaID+HQkRDgWM8S2n5nEuV656ErH8LZUf3HrpfeVQ7ZOHNQ+MtYpleyd/1WHwNK4mOXRWfK2eMESY+Mt48xgeV8d99xbKzjA8O8V3whn3N9dDC8Gidl/+dvb531fZdt44P5qDn2/5fHF2IcOcjSDzk08dqhWN+R/tu9ubjOKnFox/iTSLr29wIBTB5BSw922PhZJawMB4YxB5SaK86r3zbL+EkYVDsMzAB8uiUhTKgfYGbPDsdQeENsBLzt274/e7Ivfss4f4snv9n78oEhX0B5MdeWbMEhZkBW8qB7WS6rEyABcSzY6yj8wQq6bFHZYCveGEsATIGrxIXvuxUvvBIiGAGWXH1yPSP99f7Ytx2FPWZ+qDEj2/yY/jHL/PviVz+/udfP/x2/9mnqL8BHvQMD5QFAAA=
+        PublicBukkitValues:
+          nshards:tiger_ball: ''
+        skull-owner: Socialismo
+    modelData: 5107
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: tiger
+    name: '&6&lТигринная голова &7(Осколок)'
+  vampire:
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: PLAYER_HEAD
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"red","text":"Голова
+          Вампира"}],"text":""}'
+        lore:
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Вампиризм"}],"text":""}'
+        enchants:
+          VANISHING_CURSE: 1
+        attribute-modifiers:
+          GENERIC_ARMOR:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 4.5
+            name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+            slot: OFF_HAND
+            uuid: a3697bb6-e572-4573-ba47-a886837a5dc4
+            operation: 0
+          GENERIC_MAX_HEALTH:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 10.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+            slot: OFF_HAND
+            uuid: b56f00ce-ecb8-48e2-a01d-e4da0cbf4a43
+            operation: 0
+          GENERIC_ATTACK_DAMAGE:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 2.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]
+            slot: OFF_HAND
+            uuid: 0227d6f1-ba5c-49b8-a2c7-3488d0cc0dd6
+            operation: 0
+        internal: H4sIAAAAAAAA/02PMU7DMBiFfxBIxTBwCfbEVYI6MFRQEYc6JalJY29t4shJ7VKlSWmyMXEAjgIHYYbLEDExPOk9fd/yEACCi/m60fqxes4LLRGgvm1lVRdydwaDWh7qppI7BABHAziNl7qR8Clb3xKJsrLE12lL3H6zuaVnpNxek03crm6JS0zPvbE7bUf/XKdeLhzNh74Sm7BZmdiaDiMtvchOzdOelrEKuvHLX3Boc0adwISY3oUO79IDXxAsDLeFide8FCVngaYstSkmneg9UU46bgiesRBzlml6HylR+KM8sW4AzuGYZP2RE3XpfaDJw/vbz+vXt3eVA/wCluqtRwoBAAA=
+        PublicBukkitValues:
+          nshards:vampire_ball: ''
+    modelData: 1
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: vampire
+    name: '&c&lГолова Вампира &7(Осколок)'
+  pegas:
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: PLAYER_HEAD
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"aqua","text":"Голова
+          Пегаса"}],"text":""}'
+        lore:
+        - '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"aqua","text":"При
+          нажатии на SHIFT:"}],"text":""}'
+        - '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"aqua","text":"Вы
+          получаете СКОРОСТЬ III (0:10)"}],"text":""}'
+        enchants:
+          VANISHING_CURSE: 1
+        attribute-modifiers:
+          GENERIC_ARMOR:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 3.5
+            name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+            slot: OFF_HAND
+            uuid: d63cc28a-cb35-41cb-ae76-dcf7713e0f48
+            operation: 0
+          GENERIC_MAX_HEALTH:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 7.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+            slot: OFF_HAND
+            uuid: e8158cd9-6210-412d-a232-6c522881c757
+            operation: 0
+          GENERIC_ATTACK_DAMAGE:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 2.5
+            name: ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]
+            slot: OFF_HAND
+            uuid: 893361ce-a36e-4233-ad30-4c93b67db7d4
+            operation: 0
+          GENERIC_ATTACK_SPEED:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 0.2
+            name: ResourceKey[minecraft:attribute / minecraft:generic.attack_speed]
+            slot: OFF_HAND
+            uuid: 4c9421e2-5acc-417a-8ac2-2104a5be8010
+            operation: 0
+        internal: H4sIAAAAAAAA/02PO07DQBRFHwgkY2hYCQNOjFJQQJCcGTJjcPyvSJyJbOdNiBwb2UOLqFkBa2AD7IMFULMGXNLdo3OaawKYcDJbN4j31dOqQGmC2a+trOpC7o7AqGVbN5XcmQCwZ8BhOMdGwqfsGEnjnCxjhllH7Z79GUGXlttLugm7xZjaVPV+cm1Pu9G/dljPoyEmFsvTzUOzUCGZWh7KiXeeqeA5UYHlOpwInXSizEjqeOg6tE38MOdRMBBaFFwLxcscuS9QXPCW37KC+2udlsmA64C4EdWu45VC3yAfs9EqJlcAx7BPl/2Jg+/ft7PH0zvjK1PvHy8/rwB/9lELzAYBAAA=
+        PublicBukkitValues:
+          nshards:pegas_ball: ''
+    modelData: 1
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: pegas
+    name: '&b&lГолова Пегаса &7(Осколок)'
+  god:
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: PLAYER_HEAD
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"white","text":"ШАР
+          БОГА"}],"text":""}'
+        lore:
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Когда
+          во второй руке"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"При
+          нажатии SHIFT:"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Сопротивление
+          III (00:06)"}],"text":""}'
+        enchants:
+          VANISHING_CURSE: 1
+        attribute-modifiers:
+          GENERIC_ARMOR:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 3.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+            slot: OFF_HAND
+            uuid: accfcdb7-a03e-4101-a1a7-95fb9c03ee6b
+            operation: 0
+          GENERIC_MOVEMENT_SPEED:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 0.25
+            name: ResourceKey[minecraft:attribute / minecraft:generic.movement_speed]
+            slot: OFF_HAND
+            uuid: 378d25aa-b707-4bb2-a9e4-61d2afa07f54
+            operation: 1
+          GENERIC_ATTACK_DAMAGE:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 2.7
+            name: ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]
+            slot: OFF_HAND
+            uuid: 759dc20e-8b88-4703-ac21-0ca92eecb414
+            operation: 0
+        internal: H4sIAAAAAAAA/02PvU6DUBiGP40mFV0cnbwFkILp0MGICYeUg1BKe76tpact5webFprS+/AaXIyTDsbZW/A6vAQZ3d4nz7O8BoABF0NZK/W4eVoUihtgtGvNN1XBt2fQqfi+qjd8awDAUQdOs6mqObzzJjBxsjLnk0DlDXFbToemiohY35Iya2b3xCW69f6dO2h6/1qnmo4dxexghWVcz3RmDuxEcT+xcj3ahQIl9YjN0qXDDolgGmWUym7kkRt2YGYosoIKWqAObdSBDHUmUSz3OCY2ilETeQ9dqgNFBQqaxhamuUNKq7eI+32Aczgm8/bIydf3z9XHr3/5+QrPL9dvCuAPS9LsnwoBAAA=
+        PublicBukkitValues:
+          nshards:god_ball: ''
+    modelData: 5108
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: god
+    name: '&f&lШАР БОГА &7(Осколок)'
+  rabbit:
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: PLAYER_HEAD
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"yellow","text":"Пасхальное
+          яйцо"}],"text":""}'
+        lore:
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"red","text":"Когда
+          во второй руке:"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"yellow","text":"+3
+          к урону"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"yellow","text":"+5.5
+          к стойкости"}],"text":""}'
+        - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"yellow","text":"+6
+          к здоровью"}],"text":""}'
+        enchants:
+          VANISHING_CURSE: 1
+        attribute-modifiers:
+          GENERIC_ARMOR:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 5.5
+            name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+            slot: OFF_HAND
+            uuid: a74dbab0-6691-496f-bd31-31b53a2e3fb0
+            operation: 0
+          GENERIC_ATTACK_DAMAGE:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 3.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]
+            slot: OFF_HAND
+            uuid: 51fa7fdd-5e3f-4a2e-8aef-606f01ff1d2e
+            operation: 0
+          GENERIC_MAX_HEALTH:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 6.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+            slot: OFF_HAND
+            uuid: 4e25483e-6b10-482b-b783-497aa2931e16
+            operation: 0
+        ItemFlags:
+        - HIDE_ATTRIBUTES
+        internal: H4sIAAAAAAAA/02Py06DQBhGf6smlbrwUSAtmJq4aKyxQzqDtECBTQNlGi4zteFSmC59E2N8g27dGLfGV/ApXEt37r6TczafBNAFKa+XSUn5TRJBr4iDfJkHYZiUElzOs4qxx/xpnTAqgdSuLc3LhBYX0C1pU1Y5LSQAOOnCuROwisKBCl323ViOXJ2tBNJatuYyM1C6vUYbR4R3SEO89ZORNhXDf61aBguVeX099jdmFXJHnvZnjE5myorbO+PBE55lN2SPB2Sf1WSMhWGNGsLvB76FFMKx7KW2gq2s7fzUWKC2RbVvmaqXOjEZm/XRkf3RYeFzPcFCH65d+RagBx0UtUfO3l5/Pg9X+P3l6/f747TzDPAHrUqrmiQBAAA=
+        PublicBukkitValues:
+          reallyworld:uuid: 442ffeda-09d3-4c3a-867f-d99210db1b66
+          nshards:rabbit_ball: ''
+          reallyworld:owner: ShuKurinay
+    modelData: 5106
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: rabbit
+    name: '&e&lПасхальное яйцо &7(Осколок)'
+  sponsor:
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: PLAYER_HEAD
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"#0AFC29","text":"Ш"},{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"#09FC30","text":"а"},{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"#08FD37","text":"р
+          "},{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"#07FD3E","text":"С"},{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"#06FD45","text":"п"},{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"#05FE4C","text":"о"},{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"#04FE52","text":"н"},{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"#03FE59","text":"с"},{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"#02FE60","text":"о"},{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"#01FF67","text":"р"},{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"#00FF6E","text":"а"}],"text":""}'
+        enchants:
+          VANISHING_CURSE: 1
+        attribute-modifiers:
+          GENERIC_ATTACK_DAMAGE:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 3.5
+            name: ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]
+            slot: OFF_HAND
+            uuid: 258cd7cd-5b94-42a8-941e-4bbcad88e45d
+            operation: 0
+          GENERIC_ARMOR:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 6.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+            slot: OFF_HAND
+            uuid: bc2d6425-5211-4519-9179-d4df67141f58
+            operation: 0
+          GENERIC_MAX_HEALTH:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 8.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+            slot: OFF_HAND
+            uuid: 8908456c-75b3-4368-bc39-ec06216972f5
+            operation: 0
+          GENERIC_ATTACK_SPEED:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 0.3
+            name: ResourceKey[minecraft:attribute / minecraft:generic.attack_speed]
+            slot: OFF_HAND
+            uuid: 2c29bdf6-8784-4693-ae69-195cd7f031e3
+            operation: 0
+        internal: H4sIAAAAAAAA/02QPVKDQBzF/zo4E9ELWNpYQz5wUlg4kphlsosQYNnt8rEJ4G7MEDBsTuEBcgIbG2/iKbyFlHbvze81v2cCmHA9e62lfCnf1rkUJpht2omyysX+EjqVaKq6FHsTAM46cJHMZS3gW2jP4mlmrVJPLjVy2h7NLOmjYnePtolePCEHqZZPHp2pHv7bDqo5HUjW8zK+DeqFSqxpL5RiEtpLFb/jIskJ5RmLMkncTcMVyX03LJhKFKaxzY6Bxs9Bl0WbhkVckiJThI4O5BgfsDvOsIv6votsRrHG7qjPqSeJ9obr1HoAuIJztGpFDMM4ffz8jm9PX+0Bnzd3AH8K3OKQCgEAAA==
+        PublicBukkitValues:
+          nshards:sponsor_ball: ''
+    modelData: 1
+    material: GHAST_TEAR
+    lore:
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: sponsor
+    name: '&x&0&A&F&9&2&8&lШ&x&0&9&F&9&2&F&lа&x&0&8&F&A&3&6&lр &x&0&7&F&A&3&D&lС&x&0&6&F&A&4&4&lп&x&0&5&F&B&4&B&lо&x&0&4&F&B&5&1&lн&x&0&3&F&B&5&8&lс&x&0&2&F&B&5&F&lо&x&0&1&F&C&6&6&lр&x&0&0&F&C&6&D&lа
+      &7(Осколок)'
+  dadmin:
+    finalBall:
+      ==: org.bukkit.inventory.ItemStack
+      v: 2586
+      type: PLAYER_HEAD
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: '{"text":"§r§4§l§nШар Д.админа"}'
+        enchants:
+          VANISHING_CURSE: 1
+        attribute-modifiers:
+          GENERIC_ARMOR:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 2.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+            slot: OFF_HAND
+            uuid: 5388a6df-8040-486a-ac2d-528ba90282ae
+            operation: 0
+          GENERIC_MAX_HEALTH:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 7.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+            slot: OFF_HAND
+            uuid: e380b57e-4169-4ac3-921b-66c1d08bd211
+            operation: 0
+          GENERIC_ARMOR_TOUGHNESS:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 3.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.armor_toughness]
+            slot: OFF_HAND
+            uuid: 0a432e63-793a-4c40-98e8-3b62742709e5
+            operation: 0
+          GENERIC_ATTACK_DAMAGE:
+          - ==: org.bukkit.attribute.AttributeModifier
+            amount: 4.0
+            name: ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]
+            slot: OFF_HAND
+            uuid: c8bd5ac9-66ef-4cf2-86af-1419f083ec0d
+            operation: 0
+        ItemFlags:
+        - HIDE_DYE
+        internal: H4sIAAAAAAAA/02PTU7CQBhAPw0mpXgBb9FaimHhAiiWaZipQH9nV+iQdjotpD9K2bv3CC6NcenOxHN4HLt0+fLe5skAMlxvskaIx/KwTwWToEeinEF/UtXloYiaWga5c0dW1imr+iDV7FQ3JatkALiQ4MqLRMPgi7WWQoNEiQNL7Fo06tjZKMJG/HiHCq/dztAI5Z1fTEbLdvyv1evI10WoWQktVs0295SlthZssVZ3uftEnZgTH2khxyrxHzLq41vM51p4XunYoYJwd4iN8EQMj9OcpJRnmm1aCc6tzDbwGTuuTkys2s40sY3J0PbnCp5Z432g3AMM4BLF3Ujv7eN38G5OX7+Dn5vP55cQ4A+Za9CcHAEAAA==
+        PublicBukkitValues:
+          nshards:dadmin_ball: ''
+        skull-owner: Astronaut
+    modelData: 1
+    material: RED_DYE
+    lore: 
+    - '&7Осколок разрушенного предмета'
+    - ''
+    - '&b⚡ Соберите &34 осколка&b, чтобы'
+    - '&b⚡ восстановить целый предмет'
+    - ''
+    - '&8Используйте верстак для крафта'
+    meta: dadmin
+    name: §4§n§lШар Д.админа§7 (Осколок предмета)

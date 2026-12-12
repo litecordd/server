@@ -1,0 +1,50 @@
+size: 54
+title: "§fꈁꀀꈂꍒꈂꀁ§0ꈃꄃ"
+items:
+  furnace:
+    slot: 12
+    material: FURNACE
+  kombinirovanaya_pech:
+    slot: 24
+    display_name: "&5Комбинированая Печь"
+    lore:
+      - "&7Имеет &6100% &7шанс удвоить ресурс"
+      - "&7Работает на &630% &7быстрее"
+      - "&7Потребляет &cочень много &7топлива"
+      - ""
+      - "&7Можно крафтить &e1 раз в сутки"
+      - "&7Нужно пройти цепочку квестов &efarm"
+    enchantments:
+      - silk_touch;1
+    item_flags:
+      - HIDE_ENCHANTS
+    material: FURNACE
+  end_shard:
+    slots: [ 29, 30, 31 ]
+    display_name: "&5Осколок Энда"
+    enchantments:
+      - unbreaking;1
+    item_flags:
+      - HIDE_ENCHANTS
+    custom_model_data: 100
+    material: BUBBLE_CORAL
+  daylight_detector:
+    slots: [ 11, 13 ]
+    material: DAYLIGHT_DETECTOR
+  back:
+    slot: 8
+    display_name: "&cНазад"
+    material: BARRIER
+  blast_furnace:
+    slot: 20
+    material: BLAST_FURNACE
+  required_chain:
+    slot: 26
+    display_name: "&7Требуется цепочка: &efarm"
+    material: WRITTEN_BOOK
+  smoker:
+    slot: 22
+    material: SMOKER
+  nether_star:
+    slot: 21
+    material: NETHER_STAR
